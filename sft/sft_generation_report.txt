@@ -1,0 +1,54 @@
+==========================================================================
+ Tigrinya SFT generation report
+==========================================================================
+data-dir   : /workspace/sft_data
+output-dir : SFT_output
+source     : group_d   workers=4   diagnostic=False
+gemini keys: 0/61 validated
+
+TOTAL accepted : 100,000
+TOTAL rejected : 9,046   (8.3% rejection rate)
+
+BY SOURCE
+  english_news            :    20,000
+  gutenberg               :    20,000
+  open_textbooks          :    20,000
+  openstax                :    20,000
+  wikipedia               :    20,000
+
+BY TASK TYPE
+  translation             :   100,000
+
+BY GENERATING MODEL
+
+REJECTIONS BY SOURCE/REASON
+  english_news/untranslated                   :    6,326
+  open_textbooks/low_ethiopic                 :    1,000
+  openstax/low_ethiopic                       :      435
+  wikipedia/low_ethiopic                      :      432
+  gutenberg/low_ethiopic                      :      323
+  gutenberg/amharic_drift                     :      205
+  english_news/low_ethiopic                   :      115
+  wikipedia/amharic_drift                     :      106
+  english_news/amharic_drift                  :       28
+  english_news/too_short                      :       23
+  open_textbooks/untranslated                 :       21
+  openstax/amharic_drift                      :       15
+  open_textbooks/amharic_drift                :       11
+  open_textbooks/too_short                    :        3
+  gutenberg/too_short                         :        2
+  openstax/too_short                          :        1
+
+NOTES FROM THE INVESTIGATION
+  - Group A answers are 86.5% under five words (median 2). Terse
+    records are capped at 40% of Group A and the overflow is
+    expanded into full sentences (ADDITION C2).
+  - Only 1 of 5 Group B files was actually SFT-ready (mmlu_pro).
+    The other four are raw text and were routed through the Group C
+    generator by format auto-detection (ADDITION C3).
+  - Bible_Scripture_synthetic actually contains the QURAN
+    (source: Translated_Tigrinya_Quran). Tagged domain='religious'.
+  - english_news parallel.tsv is 24% one-field (untranslated); those
+    rows are rejected, not treated as pairs.
+  - Amharic drift is invisible to an Ethiopic-ratio check; ADDITION C8
+    is the only filter here that catches it.

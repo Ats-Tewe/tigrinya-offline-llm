@@ -1,0 +1,203 @@
+<title>Tigrinya Model Capabilities</title>
+<style>
+  :root{
+    --bg:#faf9f7; --fg:#1c1a17; --muted:#6b655c; --line:#e2ded6;
+    --card:#ffffff; --accent:#7a3e12; --ok:#2f6b3a; --warn:#8a5a13; --bad:#8c2f2f;
+    --code:#f3f0ea;
+  }
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="light"]){
+      --bg:#16150f; --fg:#eae6dd; --muted:#a09889; --line:#33302a;
+      --card:#1e1d17; --accent:#d8a24f; --ok:#7fb98a; --warn:#d9ab5c; --bad:#d98b8b;
+      --code:#25231d;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#16150f; --fg:#eae6dd; --muted:#a09889; --line:#33302a;
+    --card:#1e1d17; --accent:#d8a24f; --ok:#7fb98a; --warn:#d9ab5c; --bad:#d98b8b;
+    --code:#25231d;
+  }
+  body{background:var(--bg); color:var(--fg);
+    font:16px/1.65 "Iowan Old Style","Palatino Linotype",Georgia,serif;
+    margin:0; padding:0 20px 80px;}
+  .wrap{max-width:820px; margin:0 auto;}
+  header{padding:56px 0 8px; border-bottom:1px solid var(--line);}
+  h1{font-size:30px; line-height:1.2; margin:0 0 8px; letter-spacing:-.01em;}
+  .sub{color:var(--muted); font-size:15px; margin:0;}
+  h2{font-size:20px; margin:44px 0 4px; letter-spacing:-.01em;}
+  h2 .n{color:var(--accent); font-variant-numeric:tabular-nums; margin-right:8px;}
+  .tag{display:inline-block; font:600 11px/1.5 ui-sans-serif,system-ui,sans-serif;
+    letter-spacing:.06em; text-transform:uppercase; padding:2px 8px;
+    border:1px solid var(--line); border-radius:99px; vertical-align:3px;}
+  .t-ok{color:var(--ok); border-color:var(--ok);}
+  .t-un{color:var(--muted);}
+  .t-no{color:var(--bad); border-color:var(--bad);}
+  p{margin:10px 0;}
+  .note{color:var(--muted); font-size:14.5px;}
+  pre{background:var(--code); border:1px solid var(--line); border-radius:8px;
+    padding:12px 14px; overflow-x:auto; margin:12px 0;
+    font:14px/1.7 ui-monospace,"Cascadia Mono",Consolas,monospace;
+    white-space:pre-wrap; word-break:break-word;}
+  .gloss{color:var(--muted); font-size:14px; font-style:italic; margin:-4px 0 12px;}
+  table{border-collapse:collapse; width:100%; margin:14px 0; font-size:14.5px;}
+  th,td{text-align:left; padding:7px 10px; border-bottom:1px solid var(--line);
+    vertical-align:top;}
+  th{font:600 13px/1.5 ui-sans-serif,system-ui,sans-serif; color:var(--muted);
+    letter-spacing:.03em; text-transform:uppercase;}
+  .scroll{overflow-x:auto;}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:10px;
+    padding:16px 18px; margin:20px 0;}
+  hr{border:0; border-top:1px solid var(--line); margin:40px 0;}
+  code{background:var(--code); padding:1px 5px; border-radius:4px;
+    font:13.5px ui-monospace,Consolas,monospace;}
+  footer{color:var(--muted); font-size:13.5px; margin-top:48px;
+    border-top:1px solid var(--line); padding-top:16px;}
+</style>
+
+<div class="wrap">
+<header>
+  <h1>What the Tigrinya model can do</h1>
+  <p class="sub">A working reference for <code>sft_v1_q4km.gguf</code> — every task tried,
+  every task worth trying, with prompts you can paste.</p>
+</header>
+
+<div class="card">
+<p><strong>How to run any of these.</strong> All examples assume
+<code>python run_model_v8.py</code>. Tasks marked <em>grounded</em> need a passage:
+type <code>/context</code>, your Tigrinya text, then <code>END</code>, then the
+instruction — all on one line, or paste across lines.</p>
+<p class="note">Multiple choice is scored rather than generated, so it always
+returns a letter. Everything else is generated with the chat template, temp 0.6,
+repeat-penalty 1.15, 768-token budget.</p>
+</div>
+
+<div class="scroll">
+<table>
+<tr><th>Task</th><th>Status</th><th>How it did</th></tr>
+<tr><td>Multiple choice</td><td><span class="tag t-ok">tested</span></td><td>6 of 8 on ad-hoc questions; 37.23% on 865 held-out items</td></tr>
+<tr><td>Open question answering</td><td><span class="tag t-ok">tested</span></td><td>Fluent; drifts on abstract questions, invents specific facts</td></tr>
+<tr><td>Summarising a passage</td><td><span class="tag t-ok">tested</span></td><td>Best result of the session — real points drawn from the text</td></tr>
+<tr><td>Question generation</td><td><span class="tag t-un">untried</span></td><td>Expected strongest: it is how the training data was built</td></tr>
+<tr><td>Extraction from a passage</td><td><span class="tag t-un">untried</span></td><td>Expected good — operates on text you supply</td></tr>
+<tr><td>Listing to a fixed count</td><td><span class="tag t-un">untried</span></td><td>Tests instruction following rather than knowledge</td></tr>
+<tr><td>Rewriting / simplification</td><td><span class="tag t-un">untried</span></td><td>Expected good — grounded in your text</td></tr>
+<tr><td>Translation</td><td><span class="tag t-un">untried</span></td><td>Uncertain: Stage 1 was 50% translated text</td></tr>
+<tr><td>Text correction</td><td><span class="tag t-un">untried</span></td><td>Genuine unknown; the OCR pipeline may have left traces</td></tr>
+<tr><td>Comparison of two concepts</td><td><span class="tag t-un">untried</span></td><td>Expected weak — needs knowledge in the weights</td></tr>
+<tr><td>Arithmetic</td><td><span class="tag t-no">fails</span></td><td>Echoes the question instead of answering, reproducibly</td></tr>
+<tr><td>Specific factual recall</td><td><span class="tag t-no">fails</span></td><td>Invents plausible answers; not fixable by prompting</td></tr>
+</table>
+</div>
+
+<hr>
+
+<h2><span class="n">1</span> Multiple choice <span class="tag t-ok">tested</span></h2>
+<p>Put the options on the same line. v8 detects them and ranks the letters by
+likelihood, printing the margin.</p>
+<pre>ማይ ኣብ ክንደይ ዲግሪ ሴልሺየስ እዩ ዝፈልሕ?  A) 50  B) 75  C) 100  D) 150
+
+ተኽልታት መግቦም ብምንታይ የዳልዉ?  A) ብምስትንፋስ  B) ብፎቶሲንተሲስ  C) ብምድቃስ  D) ብምንቅስቓስ
+
+ደም ካብ ልቢ ናብ ኣካላት ዝወስድ ኣየናይ እዩ?  A) ቨይን  B) ኣርተሪ  C) ነርቪ  D) ካፒላሪ</pre>
+<p class="gloss">boiling point of water / how plants make food / arteries vs veins</p>
+<p class="note">Watch for <code>[close call]</code>. A confident right answer and a
+coin flip that landed right print the same letter.</p>
+
+<h2><span class="n">2</span> Open question answering <span class="tag t-ok">tested</span></h2>
+<p>Narrow questions work; abstract ones drift. Name a mechanism or a relation
+rather than asking a field to define itself.</p>
+<pre>ፊዚክስ ብዛዕባ ሓይልን ምንቅስቓስን እንታይ ይምህር?
+ማይ ካብ ፈሳሲ ናብ ጋዝ ብኸመይ ይቕየር?
+ተኽሊ ንምዕባዩ እንታይ የድልዮ?
+ሰብ ንጥዕንኡ እንታይ ዓይነት መግቢ ክበልዕ ኣለዎ?
+ሕርሻ ኣብ ቁጠባ ኢትዮጵያ እንታይ ተራ ኣለዎ?</pre>
+<p class="gloss">physics: force and motion / liquid to gas / what a plant needs to grow /
+what to eat for health / agriculture in the economy</p>
+<p class="note">Compare <code>ጂኦግራፊ ብዛዕባ እንታይ እዩ?</code> — the worst answer of the
+run — with the narrowed forms above. The difference is the question, not the model.</p>
+
+<h2><span class="n">3</span> Summarising a passage <span class="tag t-ok">tested</span> <em>grounded</em></h2>
+<p>The strongest confirmed capability. Give it 100–200 words.</p>
+<pre>/context &lt;your passage&gt; END ካብዚ ጽሑፍ ሰለስተ ቀንዲ ነጥብታት ጸሚቕካ ንገረኒ
+
+/context &lt;your passage&gt; END እቲ ቐንዲ ሓሳብ ናይዚ ጽሑፍ እንታይ እዩ?
+
+/context &lt;your passage&gt; END እዚ ጽሑፍ ብሓጺሩ ጸምቕዮ</pre>
+<p class="gloss">three key points / the main idea / summarise it briefly</p>
+
+<h2><span class="n">4</span> Question generation <span class="tag t-un">untried</span> <em>grounded</em></h2>
+<p>Try this first among the untried. Your SFT set was built by showing a passage
+to a generator and asking for question–answer pairs, so the model has seen
+thousands of examples of exactly this.</p>
+<pre>/context &lt;your passage&gt; END ካብዚ ጽሑፍ ሰለስተ ሕቶታት ኣውጽእ
+
+/context &lt;your passage&gt; END ካብዚ ጽሑፍ ናይ ምርጫ ሕቶ ምስ ኣርባዕተ ኣማራጺታት ስራሕ</pre>
+<p class="gloss">generate three questions / make a multiple-choice question with four options</p>
+
+<h2><span class="n">5</span> Extraction <span class="tag t-un">untried</span> <em>grounded</em></h2>
+<pre>/context &lt;your passage&gt; END ኣብዚ ጽሑፍ ዘለዉ ስማት ሰባትን ቦታታትን ዘርዝር
+
+/context &lt;your passage&gt; END ኣብዚ ጽሑፍ ዝተጠቕሱ ዓመታት ወይ ቁጽርታት ዘርዝር</pre>
+<p class="gloss">list the people and places / list the years or numbers mentioned</p>
+
+<h2><span class="n">6</span> Listing to a fixed count <span class="tag t-un">untried</span></h2>
+<p>This tests instruction following rather than knowledge — whether it produces
+exactly the number you asked for.</p>
+<pre>ሓሙሽተ ዓይነት ኣሕምልቲ ዘርዝር
+ኣርባዕተ ጥቕምታት ማይ ምስታይ ዘርዝር
+ሰለስተ ምኽንያታት ትምህርቲ ኣገዳሲ ዝኾነሉ ዘርዝር</pre>
+<p class="gloss">five vegetables / four benefits of drinking water / three reasons education matters</p>
+
+<h2><span class="n">7</span> Rewriting and simplification <span class="tag t-un">untried</span> <em>grounded</em></h2>
+<pre>/context &lt;your passage&gt; END እዚ ጽሑፍ ንተመሃሮ ቀዳማይ ብርኪ ብዝርድኦም ኣገባብ ዳግም ጽሓፎ
+
+/context &lt;your passage&gt; END እዚ ጽሑፍ ብናይ ገዛእ ርእስኻ ቃላት ግለጾ</pre>
+<p class="gloss">rewrite for primary-school pupils / explain it in your own words</p>
+
+<h2><span class="n">8</span> Translation <span class="tag t-un">untried</span></h2>
+<p>Uncertain. Stage 1 continued pre-training was half translated text, so the
+alignment may exist, but no translation instruction data was in the SFT set.</p>
+<pre>ናብ ትግርኛ ተርጉም: Education changes lives.
+ናብ እንግሊዘኛ ተርጉም: ትምህርቲ ንህይወት ይቕይር።</pre>
+<p class="gloss">translate to Tigrinya / translate to English</p>
+
+<h2><span class="n">9</span> Text correction <span class="tag t-un">untried</span></h2>
+<p>The genuine unknown. Your corpus pipeline did OCR correction, so the model may
+have absorbed the shape of the task from corrected text.</p>
+<pre>እዚ ዓረፍተ ነገር ኣርም: ትምህርቲ ንህወትና ዝቕይር ዓቢ ሓይሊ እዮም።</pre>
+<p class="gloss">correct this sentence (it contains a spelling error and an agreement error)</p>
+
+<h2><span class="n">10</span> Comparison <span class="tag t-un">untried</span>, expected weak</h2>
+<pre>ኣብ መንጎ ኣርተርን ቨይንን ዘሎ ፍልልይ እንታይ እዩ?
+ኣብ መንጎ ኣየር ንብረትን ኩነታት ኣየርን እንታይ ይፈላለ?</pre>
+<p class="gloss">difference between artery and vein / between climate and weather</p>
+<p class="note">Needs two concepts held accurately in the weights at once. Expect
+fluent Tigrinya that blurs the distinction.</p>
+
+<hr>
+
+<h2>What it cannot do</h2>
+<p><strong>Arithmetic.</strong> Given a profit-percentage question it echoed the
+prompt and stopped — twice, identically. Worth noting that it declines rather
+than fabricating a letter; nothing trained it to do that.</p>
+<p><strong>Specific factual recall.</strong> It named Kenya as the world's tallest
+mountain and gave Ethiopia 21 regions. A 150M-token corpus of books carries no
+encyclopaedic content, and no prompt or sampling setting recovers what was never
+learned.</p>
+<p><strong>Conversational openers.</strong> <code>ከመይ ኣለኻ?</code> and
+<code>ሽምካ መን እዩ?</code> appear nowhere in the training data. It has no learned
+response and falls back on whatever pattern is nearest.</p>
+
+<div class="card">
+<p><strong>The one rule worth remembering.</strong> The model is strongest when the
+answer is in front of it and weakest when the answer must come from memory. Every
+grounded task above outperforms its ungrounded equivalent. That is what a
+corpus-limited adaptation predicts, and it is what the transcripts show.</p>
+</div>
+
+<footer>
+Companion to <code>run_model_v8.py</code>. Model: Gemma 4 E4B, two-stage continued
+pre-training plus supervised fine-tuning on Tigrinya, quantised to Q4_K_M
+(5,041 MiB, 5.67 bits per weight). Runs on CPU with no network connection.
+</footer>
+</div>

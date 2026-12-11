@@ -1,0 +1,22 @@
+{
+  "base": {
+    "mean_nll": 6.712668710947037,
+    "perplexity": 822.763429959541,
+    "tokens_scored": 40920,
+    "windows": 40,
+    "amharic_drift_rate": 0.0
+  },
+  "cpt_stage1": {
+    "mean_nll": 1.7282012790441512,
+    "perplexity": 5.630517065447547,
+    "tokens_scored": 40920,
+    "windows": 40,
+    "amharic_drift_rate": 0.0
+  },
+  "summary": {
+    "ppl_base": 822.763429959541,
+    "ppl_cpt": 5.630517065447547,
+    "ppl_reduction_frac": 0.9931565783548202,
+    "verdict": "CPT helped"
+  }
+}

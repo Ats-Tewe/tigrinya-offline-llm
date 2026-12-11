@@ -1,0 +1,5202 @@
+{
+ "model": "/workspace/atsbaha_tigrinya/checkpoints/cpt_combined/stage2_final",
+ "testset": "/workspace/atsbaha_tigrinya/sft_data/eval/mcq_split/mcq_test_heldout.jsonl",
+ "n_questions": 865,
+ "n_correct": 0,
+ "accuracy": 0.0,
+ "ci95_pp": 0.0,
+ "random_baseline": 10.0,
+ "unparseable": 864,
+ "predictions": [
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 8"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **B) ናይ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበና ኢንተግራል"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **H) ሊቲ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **C) ቅል"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **D) መጠን ካ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ናይ ቪድዮ መጠን ብሜቢ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **J) እቲ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ቅኑዕ መልሲ **D) 6"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 2"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **D) 5"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **G) ክፍሊ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ትኽክለኛ መልሲ **A) ተ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **D) እቲ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተመርጸ መልሲ **A) "
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ትኽክለኛ መልሲ **E) ሰ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **B) ሓ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ናይ ኣንቴና ባንድ ዊ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **J** እዩ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ናይ መጀመርታ ዝተዋህ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበና ቬክተ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **B) 7"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "history",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 2"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ናይ 1 ኢንች ስሚዕታዊ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "ኣብ ፓራለሎግራም $ABCD$፡"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **G) ተኸ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናይ ኮቫሪያንስ ቀመር ከም"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተዋህበና ናይ ክል"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ቕኑዕ መልሲ **D** እ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **C) $6"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ዕብዳን ዝብል ቃል፡"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ቅኑዕ መልሲ **B) SPx"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ሚዛናዊ ግብረ መልሲ ከ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ ቀመር ከምዚ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "history",
+   "raw": "እቲ ቅኑዕ መልሲ **B) ብቐ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 1"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ትኽክለኛ መልሲ **A) $"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ቅኑዕ መልሲ **B) መብ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ሚዛን CO_2 + 2H"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 9"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ናይ ምርጫ ሕቶ ንምምላ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበና ሓበሬ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **C) እቲ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **C) እቲ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **G) ናይ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **G) ወለ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **G) ናይ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ቅኑዕ መልሲ **A) $2"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ናይ ግብረ መልሲ ኢንትሮ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ትኽክለኛ መልሲ **D) ስ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **F) ኣይ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **I) 8"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **D) ናይ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ ማዕረነት እ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **I** እዩ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **C) ናይ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ትኽክለኛ መልሲ **I) እ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **B) $4"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ቅኑዕ መልሲ **B) 6"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "history",
+   "raw": "እቲ ትኽክለኛ መልሲ **C) ና"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **C) እቲ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተመርጸ መልሲ **A) "
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **B) እቲ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **D) Xን"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **D) እቲ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ትካል ነቲ ዘሎ ደረጃ ስራሕ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተዋህበ ግብረ መልሲ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **B) $1"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **B) ሲዲ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ትኽክለኛ መልሲ **I) ና"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **D) (ሀ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ቅኑዕ መልሲ **C) እቲ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **I) እቲ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናይ ምርጫ ሕቶ፡ ናይ "
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝዓበየ ዕንቊ ኣብ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ ምርጫ ሕቶ ብዛዕባ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ትኽክለኛ መልሲ **D) "
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ ማዕረነት $"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ቅኑዕ መልሲ **C) እቲ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ትኽክለኛ መልሲ **D) ኣብ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ቅኑዕ መልሲ **J) 2"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ዝተዘርገሐ ሰንሰለት"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ ማዕረነት እ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ትኽክለኛ መልሲ **D) ኣብ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ናይ ሃሮድ-ዶማር ሞ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ናይ ጥቕሚ ተግባር $U("
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ናይ ጸቕጢ ምውራድ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "economics",
+   "raw": "ነዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ቅኑዕ መልሲ **C) ~(F"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናይ ምጉዳል ግዜ ምስ ናይ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 9"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ትኽክለኛ መልሲ **I) ኣብ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **A) እቲ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ትኽክለኛ መልሲ **A) ና"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "history",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ልዕ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ኣስታ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **A) $6"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **C) 1"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **H) ፎ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **A) $1"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **E) እወ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ትኽክለኛ መልሲ **E) ሕ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ሕቶ፡ እቲ ዝተመርጸ "
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **C) $1"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ሓ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **H) ኣዕ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ኣብ ሓደ ናይ መስቀላዊ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ትኽክለኛ መልሲ **G) እ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **F) M_"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ቅኑዕ መልሲ **C) ክል"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **D) እቲ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **B) 3"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ናይ ናሙና መጠን ናይ ምርካ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ናይ ቫን ደር ዋልስ ቀ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ቅኑዕ መልሲ **C) 2"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **C) $8"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ትኽክለኛ መልሲ **G) እ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **D) እቲ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ናይ 225 ዶላር"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ናይ ሄሊየም መጠን ኣብ ው"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "history",
+   "raw": "እቲ ቅኑዕ መልሲ **D) ዊ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ቅኑዕ መልሲ **H) ናይ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ኣብ ኮይል ዘሎ ማእከላይ መጠን"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **E) (iii"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **C) ሕጊ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ትኽክለኛ መልሲ **B) እ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ናይ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተመርጸ መልሲ **D) "
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 0"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **A) $1"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ትኽክለኛ መልሲ **H) ማ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናይ ቦታ ቬክተር ብ ግዜ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 1"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ናይ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ ህዋ መርከብ ዝረ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ትኽክለኛ መልሲ **F) እ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ትኽክለኛ መልሲ **F) "
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ፍል"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ ተግባር እዩ:"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ቅኑዕ መልሲ **H) 7"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **E) ኣይ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ብዘይመገዲ ዝተሰነ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ሓፈሻዊ ዋጋ ናይቶ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ትኽክለኛ መልሲ **A) BMI"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ነቲ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **C) P("
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝበለጸ መልሲ **G) እ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **B) 1"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **G) ኣይ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **F) ናይ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ጸገም ብመልክዕ ሓ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ቅኑዕ መልሲ **D) ዲያ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ትኽክለኛ መልሲ **C) ና"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ትኽክለኛ መልሲ **J) ኣብ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝተመርጸ መልሲ **H) $"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **B) (iii"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ቅኑዕ መልሲ **G) 0"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ትካል 24,200 "
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ ሓይሊ ምጥፍፋ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **C) እቲ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ጸገም 4 ቀይሕ፣"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ትኽክለኛ መልሲ **D) "
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝለዓለ ተኽእሎ ዘለ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ናይ መጀመርታ መፍትሒ ና"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ነገር ኣንፈት ዝቕይርሉ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ ናይ ምርጫ ሕ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **B) 2"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ቅኑዕ መልሲ **D) ናይ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ተመሃራይ ንነፍሲ ወ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ቅኑዕ መልሲ **F) 1"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ ዓሳ ሳንዱቕ ናይ ቁ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ ኤክስ-ሬይ ቱ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ ሓፈሻዊ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቀንዲ ንናይ ድሌት ምዕ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ሕቶ ነቲ ኣብ ማዕረነት ዘ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **C) ፍር"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **A** እዩ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 5"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተመረጸ መልሲ **A) "
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ናይ ምርጫ ሕቶ ንምምላ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ቅኑዕ መልሲ **C) C="
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "law",
+   "raw": "መልሲ: **C) እወ፡ ምኽንያ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ናይ ራድዩም ፍርቂ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "health",
+   "raw": "መልሲ: **G) ካልሲየም "
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ተኸታታሊ a_n ን0"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ትጽቢት ዝግበረሉ ዓመ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ቅኑዕ መልሲ **B) ዝተ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **D) እቲ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **C) 9"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ሓፈሻዊ ረብሓን ክ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ናይ ኩርናዕ ሙቐት ን"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ ምርጫ ሕቶ፡ ኣብ 4"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ትኽክለኛ መልሲ **D) ዕ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **C) n ="
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ቅኑዕ መልሲ **H) 0"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **H) E (("
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናይ ቺ-ክሬድ ናይ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝበዝሐ ቁፅሪ ክትሓ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ናይ SOCl2 ምብትታን"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "history",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ሓ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ቅኑዕ መልሲ **D) ካብ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **B) 9"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ትኽክለኛ መልሲ **D) ፍ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ናይ ወለድ መጠን ንምፍላ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ዝበለጸ መልሲ **E) ("
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **D) 8"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **D) (i"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናይ ታንክ መጠን ማይ ንም"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ግብረ መልሲ ከምዚ ዝስ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **C) እቲ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **B) እቲ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ትኽክለኛ መልሲ **B) "
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **G) ብው"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 5"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 2"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ናይ ምጅማር ቅልጣፈ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **C) ናይ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ዝበለጸ መልሲ **D) እ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **J** እዩ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ትኽክለኛ መልሲ **B) ደቂ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ቅኑዕ መልሲ **D) 0"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 4"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ካብ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናይ ቼቢሸቭ ዘይማ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ማዕበል፡"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ትኽክለኛ መልሲ **E) ቀን"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **B) ብዘ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **B) ሊፒ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ናይ ክሎሪን ኦክሳይድ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ሚዛናዊ ግብረ መልሲ ከ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ካብ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ናይ ምትሕልላፍ ተግባር"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ትኽክለኛ መልሲ **I) ኣ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **J) ስው"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **B) ሓ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 5"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ ግሪን ሃውስ ተጽዕ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ናይ ቅብሊት መጠን ንምር"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ትኽክለኛ መልሲ **B) ን"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናይ ማትሪክስ ናይ ሓ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናይ ምርጫ ሕቶ፡ ነቲ ና"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ትኽክለኛ መልሲ **B) "
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **B) 7"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ናይ ሆሞስፈር መጠኑ ንም"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ናይ ፍርቂ ህይወት ግዜ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ትኽክለኛ መልሲ **B) Y"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል፡"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **C) 0"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **H) ሞኖ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **E) እቲ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ጸገም 6 ሰባት ኣብ "
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **A) -7"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ መልሲ **A) 9** እዩ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ቅኑዕ መልሲ **D) ምም"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "history",
+   "raw": "እቲ መልሲ **E** እዩ።\n\n**"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ጸገም ብዛዕባ ናይ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "other",
+   "raw": "ኣብ ናይ ተለፎን ጠርኒፍ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ትኽክለኛ መልሲ **J) ዋ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 1"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **C) ሓ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ብፎቶኤለክትሪክ ዝድገ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተሓተተ ሕቶ፡ ነቲ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "health",
+   "raw": "መጠን ስድራቤት ምስ ዚንኪን"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ዝበለጸ መልሲ **C) "
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ቅኑዕ መልሲ **B) ምስሊ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ትኽክለኛ መልሲ **D) እ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **J) E_"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **C) እቲ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ናይ ሓደ ዓመት ናይ ቅ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ ናይ መስመር ኢን"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ትኽክለኛ መልሲ **I) ኢ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ቅኑዕ መልሲ **C) U("
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ትኽክለኛ መልሲ **B) ኣብ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **D) 5"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **G) ኣብ ነ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **A) እቲ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **A) pH "
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 0"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **B) 8"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝተኸፍለ ናይ ንብረት"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ናይ ተኽእ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ትኽክለኛ መልሲ **H) ኣብ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ትኽክለኛ መልሲ **G) እ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ መግለጺ እ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **D) ኣብ ገ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ትኽክለኛ መልሲ **C) ና"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ስርዓት ናይ $S_3 \\times"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ ናይ ተኸታ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ክፍጠር ዝኽእል ዝበለጸ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **C) ዳር"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **G) 5"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ትኽክለኛ መልሲ **E) እ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተጠማመተ ነዳዲ ኣብ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ስኽ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **H) እቲ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **G) እታ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **H) ናይ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "history",
+   "raw": "እቲ ቅኑዕ መልሲ **C) ናይ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ቅኑዕ መልሲ **C) 8"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **B) ኣዝ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ቅኑዕ መልሲ **I) ናይ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ናይ መከላኸሊ ተጻዋር"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 1"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናይ ማትሪክስ A = [[1"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ትኽክለኛ መልሲ **D) ና"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ናይ ጂን ምልውዋጥ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **E** እዩ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ቅኑዕ መልሲ **A) እቲ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ቅኑዕ መልሲ **A) እቲ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **G) five**"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ትኽክለኛ መልሲ **B) "
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝተሓተ መጠን ግብሪ ንም"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **D) ኣብ "
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ዝበለጸ ትርጉም ናብ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **D) እቲ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **B) 1"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ናይ ሓበሬታ ነጥቢ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ናይ ኒኪስት መስፈሪ ን"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **J) 2"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 1"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ናይ ኒትሮኒል ናይ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 1"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ቅኑዕ መልሲ **H) መም"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **E) Cryptocurrencies"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ሓቅነት እቲ ሓሳብ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **H) ማእ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ቅኑዕ መልሲ **C) ፓሮ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **A) CH3"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **F) ብዝ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ ጸሓይ ብርሃን ብ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **C) ሓ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **H) ናይ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ተግባር እዚ እ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **H** እዩ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ መጀመርታ መጠን ናይ ኣ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ትኽክለኛ መልሲ **G) ብ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ትኽክለኛ መልሲ **B) ኣ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ተኸታታሊ y [n] ከ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ንኣ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ትኽክለኛ መልሲ **H) ኣብ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **D) ምስላ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ትኽክለኛ መልሲ **D) "
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "history",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ትኽክለኛ መልሲ **H) እ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ናይ 25\\angle45°"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ቅኑዕ መልሲ **J) መብ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ትኽክለኛ መልሲ **A) "
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ ሓደ ቀሊል ነጣ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተመርጸ መልሲ **A) ("
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **B) 0"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ቅኑዕ መልሲ **E) ምልክት"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **H) እወ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 0"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **C) $4"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ መልሲ **C) 7** እዩ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ናይ ሓደጋ ናጻ ወለድ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ሰዓ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ ምቅልጣፍ ማዕዘ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተሓተተ መጠን ናይ ኮባል"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ መስትያት ነጸብራ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ዝበለጸ ትርጉም ናብ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ትኽክለኛ መልሲ **A) ስ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 1"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **F) 1"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ትኽክለኛ መልሲ **A) ን"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **C) H3"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **F) ሃሎ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **B) 6"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ትኽክለኛ መልሲ **F) ኣብ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ቅኑዕ መልሲ **D) \\delta"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **C) እቲ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ቅኑዕ መልሲ **C) ሓ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ትኽክለኛ መልሲ **A) "
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ትኽክለኛ መልሲ **F) ኣብ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበና ሓበሬ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ ምርጫ ሕቶ ንምምላ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 2"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ዝተዋህበና ተግባራት ከም"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበና ሓበሬ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **A) -2"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ተከታታይ ከምዚ ዝስ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ትኽክለኛ መልሲ **G) "
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናይዞም ዝስዕቡ ቀረ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ትኽክለኛ መልሲ **E) እ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **B) 5"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **C) እወ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ስርዓት ካብ 21°C ና"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **D) እቲ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 0"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **B) ኣብ ጉዳ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ናይ ኣሚኖ ኣሲድ ግላይ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "history",
+   "raw": "እቲ ዝበለጸ መልሲ **C) እ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **G) ካብ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቁፅሪ ቁፅሩ 19 "
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተዋህበ ግብረ መልሲ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ ተግባር ከምዚ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ትኽክለኛ መልሲ **C) CuO"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ናይ መጀመርታ ዋጋ ናይ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ቅኑዕ መልሲ **A** እዩ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ቅኑዕ መልሲ **B) እቲ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ቅኑዕ መልሲ **B) ክፉ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናይ ሓድሽ ሮለር"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ትኽክለኛ መልሲ **B) ነ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ቅኑዕ መልሲ **C) 1"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ትኽክለኛ መልሲ **A) ና"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ትኽክለኛ መልሲ **A) ኣብ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ናይ ውሕደት መለክዒ ("
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ቅኑዕ መልሲ **G** እዩ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **B) 0"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ፍርቂ ህይወት ናይ ሓ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ትኽክለኛ መልሲ **A) "
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ልቓሕ ዝተበጀወሉ ዕ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **H) ኩሎ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝተሓተተ ዋጋ ናይቲ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ቅኑዕ መልሲ **I) ኒ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ትኽክለኛ መልሲ **H) ሕ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናይ Poisson መስርሕ ናይ ኮቫ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ዝተዋህበ ግራማር እ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ናይ ምቁራጽ ቀዋሚ K"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ ምርጫ ሕቶ፡ እቲ ብ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ዝበለጸ መልሲ **B) B"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ትኽክለኛ መልሲ **C) ል"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **C) 1"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ትኽክለኛ መልሲ **B) ም"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ትኽክለኛ መልሲ **B) ና"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ ዋጋታት ናይ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተሓተተ መጠን ካርቦን"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ቁጠ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ዝተዋህበ ናይ ምርጫ ሕ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **D) ኤለ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ናይ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **C) እቲ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ቅኑዕ መልሲ **C) 2"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ትኽክለኛ መልሲ **A) ኣብ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ትኽክለኛ መልሲ **A) እ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ ኤክስ-ሬይ ቱ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **A) (ii"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ትኽክለኛ መልሲ **D) እ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ቅኑዕ መልሲ **F) H="
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **E) እቲ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "history",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ቅኑዕ መልሲ **E) ናይ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **J) ሞኖ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተሓተተ ዘሎ ሕቶ፡"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ብ y-axis ዝተኸበበ "
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "history",
+   "raw": "እቲ ትኽክለኛ መልሲ **H) "
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **G** እዩ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **C) 0"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ዝበለጸ መረዳእታ ናይ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 0"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **B) እቲ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ ፍርቂ ህይወት ግዜ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **G) ኣብ'"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ናይ ሽዓ ናሙና 1."
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "history",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ኣብ መ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ትካል 24,200 "
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተለቐቐ ፎቶን ና"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተገብረ ስራሕ ንም"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ ኩሎምብ ሕጊ ሓ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ቅኑዕ መልሲ **B) እቲ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **D) ፍሬ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝለዓለ ናይ ስራሕ ሙ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ቅኑዕ መልሲ **C) እቲ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **E) ናይ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ ኤለክትሪክ ሜዳ ኣብ ማ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **H) ናይ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **D) CO2"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ኩባንያ ኣብ ውሽጢ 90"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናይ ምርጫ ሕቶ ነዚ ናይ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ቅኑዕ መልሲ **B) (∃"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበና ሓበሬ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ቅኑዕ መልሲ **A) እቶ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ዝተጠቕሰ ዛንታ፡"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **B) እቲ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ትኽክለኛ መልሲ **A) "
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ትኽክለኛ መልሲ **A) GAP"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ትኽክለኛ መልሲ **C) ኣ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል፡"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ትኽክለኛ መልሲ **I) $"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ትኽክለኛ መልሲ **A) "
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ትኽክለኛ መልሲ **A) ኣብ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **H) እቲ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ውህደት ኣብ ሓደ ቴት"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 0"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝበለጸ ህዝቢ (ናይ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ናይ ምርጫ ሕቶ፡ ነቲ ና"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ትኽክለኛ መልሲ **D) "
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ቅኑዕ መልሲ **C) ካብ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **E) እቲ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ፌ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ላዕ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ቅኑዕ መልሲ **A) እቲ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ትኽክለኛ መልሲ **C) ና"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **B) ናይ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **E** እዩ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 5"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ናይ ምትካኽ ፐርሞ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ትኽክለኛ መልሲ **A) "
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **G) 0"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ትኽክለኛ መልሲ **C) ም"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ናይ ደ ብሮግሊ ማዕበ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ጸገም፡ ሓደ ጥጡ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ናይ ወለድ መጠን ኣብ ዓመት "
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **H) ግብ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ትኽክለኛ መልሲ **C) ሚ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተጠማመተ ናይ ኣየር"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **G) 8"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "ነዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **H) እቲ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበና ናይ ዳይ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅጥዒ ፍጥነት ከምዚ ዝስ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ኣየ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ቅኑዕ መልሲ **D) ኩር"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ትኽክለኛ መልሲ **F) ኣብ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ትኽክለኛ መልሲ **C) ኣብ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ 4, 4, 6, "
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **J) 1"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናይ ትራፕዞይዳል ሕጊ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተወሰነ ግብረ መልሲ ኣብ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 0"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝተገምገመ ዋጋ 6"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 1"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ናይ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **D) 6"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **E) እቲ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝተገምገመ ዋጋ ናይ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ሕቶ፡ ነዚ ሕቶ መሊስ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ሓፈሻዊ ዲግሪ ናይ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ትኽክለኛ መልሲ **D) "
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **C) እቲ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ መልሲ **A) 60** እ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ናይ መጀመርታ ስጉምቲ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **B) ኣይ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ናይ ኬሚካላዊ ለው"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ ምፍንጫል መጠን ምስ ና"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ናይ ሚዛን ፍታሕ ናይ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **C) ዋጋ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ናይ መዕነዊ መዕበዪ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 8"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **D) ናይ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ትኽክለኛ መልሲ **B) "
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "history",
+   "raw": "እቲ ቅኑዕ መልሲ **G) ጥን"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናይ ሳንቲም ናይ ምው"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **C) 2"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ትኽክለኛ መልሲ **J) እ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 2"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **C) እቲ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **B) 5"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ ምርጫ ሕቶ፡ ነቲ ና"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **F) ገበ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **B) ሕማ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 1"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **A) $1"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **J) $3"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **G) 4"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናይ ምርጫ ሕቶ፡ ንወሰን"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ ፋብሪ-ፐሮት ኢን"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተዋህበ ሙቐት ኣብ ሴ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተመርጸ ፊደል **I"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ናይ ምርጫ ሕቶ ብዛዕባ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **I** እዩ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **D** እዩ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **J) እቲ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ዝተሓተተ ዘላቒ ናይ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ትኽክለኛ መልሲ **D) ና"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናይ ምትእምማን ደረጃ "
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ ምርጫ ሕቶ ብዛዕባ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **C) ንባ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ትኽክለኛ መልሲ **F) ሕ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ ሙቐት ፍልልይ ኣብ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ቅኑዕ መልሲ **D) እቲ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ትኽክለኛ መልሲ **I) ሙ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተሓተተ ፊደል **"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ናይ ኒዩሪለማ ክዳ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ብጣ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "history",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ትኽክለኛ መልሲ **G) ሞ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **D) $1"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **A) $6"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ትኽክለኛ መልሲ **B) ምስ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **I) ሕገ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ትኽክለኛ መልሲ **G) ኦ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ትኽክለኛ መልሲ **H) "
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ናይ ሙቐት ምትሕልላ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናይ $y=f(x)$ ግ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ትኽክለኛ መልሲ **J) ኣ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ናይ ምርጫ ሕቶ ንምምላ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **H) 7"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **F) ሕድ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **F) 8"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ናይ 2000kVA "
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **D) $1"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **B) $2"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **G) እቲ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ትኽክለኛ መልሲ **B) "
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **B) እቲ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ናይ ጸሊም ሬድዮ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝተበደለ ገንዘብ ንም"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ናይ ምርጫ ሕቶ ነቲ ናይ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **I) እቲ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ትኽክለኛ መልሲ **I) እ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ትኽክለኛ መልሲ **J) እ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ሞኖፖሊስት ኣብ ቀዋሚ ማ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **C) ውዲ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ትኽክለኛ መልሲ **J) "
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **C) ንኤ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "history",
+   "raw": "መልሲ: **B) ፖርቱጋላ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝተመርጸ ፊደል: **"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **F) እወ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **C) እወ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ቅኑዕ መልሲ **G) ዲፓ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **B) 1"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **C) ምኽ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ናይ ሊሞን ማይ ዓይኒ ኣ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናብ ላዕሊ ዝጓዓዝ ፍ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **C) K2"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **D) (ሀ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝለዓለ ውጽኢታዊ ክፈ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ትኽክለኛ መልሲ **B) "
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ትኽክለኛ መልሲ **I) ቦ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ኣብ ቀዳማይ ኦክታንት"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 5"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ኣብ መንጎ ናይ'ቶም ተግባራት"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **C) ሞለ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ቅኑዕ መልሲ **I) Tympanic"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ናይ ኢንትሮፒ ለውጢ ን"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ትኽክለኛ መልሲ **A) እ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተመርጸ ፊደል **B"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **F) ኣይ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ትኽክለኛ መልሲ **B) ሕ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **D) እቲ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ትኽክለኛ መልሲ **D) ና"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **D) 5"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ኣብ ልዕሊ እቲ ገጽ ዝፍ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **A) $1"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **B) 3"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "history",
+   "raw": "እቲ ትኽክለኛ መልሲ **A) ማ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል፡"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **B) $5"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 8"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "history",
+   "raw": "እቲ ቅኑዕ መልሲ **J) መንግ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ጸገም ንምፍታሕ፡"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ መዝገብ ብ $3.24"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ትኽክለኛ መልሲ **A) ብ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 1"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ኣስታ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 3"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝተዋህበ ማዕረነት እ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናይ መጀመርታ ኩነት $p"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ ትኽክለኛ መልሲ **C) SYN"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተዋህበ ኬሚካላ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **H) ከም"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ቅኑዕ መልሲ **D** እዩ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ትኽክለኛ መልሲ **C** እ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **D) ሓ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **D) እቲ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "biology",
+   "raw": "ኣብ መንጎ ሄርማፍሮዲዝ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **B) እቲ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **C) እቲ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ናይ ዋህዮ ግብረ መልሲ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **D) ኣብ'"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ናይ ኦስሞቲክ ጸቕጢ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **J) ዝተ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **B) 1"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "history",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ቅድ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ቅኑዕ መልሲ **I) ቺ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናይ ምርጫ ሕቶ ነቲ ናይ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ቅኑዕ መልሲ **B) 2"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ናይ ምርጫ ሕቶ፡ ሓደ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ቅኑዕ መልሲ **J) (E"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ተግባር $h(x) = \\sqrt"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ናይ መብራህቲ መብራ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **C) እወ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ትኽክለኛ መልሲ **H** እ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ትኽክለኛ መልሲ **C) "
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 1"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "economics",
+   "raw": "ትርጉም ናይቲ ኣብ ስምምዕ ጋ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ናይ ሸቐጥ ሕደጎዊ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **B) 0"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ዝበለጸ መልሲ **A) "
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ቅኑዕ መልሲ **F) ናይ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝተፈልየ ሚቶኮንድርያ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ጸገም፡ 42 ባሎ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **H) ሓ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 1"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል:"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **A) እቲ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ናይ ተኽእሎ ክፋል ተግባ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝመረጽካዮ ፊደል ግ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝተዋህበ ሓበሬታ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 0"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **D) - "
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ቅኑዕ መልሲ **A) 0"
+  }
+ ]
+}

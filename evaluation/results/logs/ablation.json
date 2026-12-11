@@ -1,0 +1,138 @@
+{
+  "n_questions": 865,
+  "arms": [
+    {
+      "key": "base",
+      "label": "Base",
+      "description": "google/gemma-4-E4B-it, no adaptation of any kind",
+      "model": "google/gemma-4-E4B-it",
+      "n_correct": 1,
+      "n": 865,
+      "accuracy_pct": 0.12,
+      "wilson_lo_pct": 0.02,
+      "wilson_hi_pct": 0.65,
+      "unparseable": 852,
+      "random_baseline_pct": 10.0
+    },
+    {
+      "key": "base_sft",
+      "label": "Base + SFT",
+      "description": "instruction tuning applied directly to the base model",
+      "model": "checkpoints/sft_base_only/final",
+      "n_correct": 286,
+      "n": 865,
+      "accuracy_pct": 33.06,
+      "wilson_lo_pct": 30.01,
+      "wilson_hi_pct": 36.27,
+      "unparseable": 0,
+      "random_baseline_pct": 10.0
+    },
+    {
+      "key": "base_cpt",
+      "label": "Base + CPT",
+      "description": "continued pre-training with no instruction tuning",
+      "model": "/workspace/atsbaha_tigrinya/checkpoints/cpt_combined/stage2_final",
+      "n_correct": 0,
+      "n": 865,
+      "accuracy_pct": 0.0,
+      "wilson_lo_pct": 0.0,
+      "wilson_hi_pct": 0.44,
+      "unparseable": 864,
+      "random_baseline_pct": 10.0
+    },
+    {
+      "key": "cpt_sft",
+      "label": "CPT + SFT",
+      "description": "the system this thesis reports",
+      "model": "/workspace/atsbaha_tigrinya/checkpoints/sft_v1/final",
+      "n_correct": 322,
+      "n": 865,
+      "accuracy_pct": 37.23,
+      "wilson_lo_pct": 34.07,
+      "wilson_hi_pct": 40.5,
+      "unparseable": 0,
+      "random_baseline_pct": 10.0
+    }
+  ],
+  "pairwise": [
+    {
+      "a": "base",
+      "b": "base_sft",
+      "label": "Base vs Base + SFT",
+      "accuracy_diff_pp": 32.95,
+      "a_right_b_wrong": 0,
+      "b_right_a_wrong": 285,
+      "discordant": 285,
+      "p_value": 0.0,
+      "significant_at_05": true,
+      "test": "two-sided exact McNemar on the discordant pairs"
+    },
+    {
+      "a": "base",
+      "b": "base_cpt",
+      "label": "Base vs Base + CPT",
+      "accuracy_diff_pp": -0.12,
+      "a_right_b_wrong": 1,
+      "b_right_a_wrong": 0,
+      "discordant": 1,
+      "p_value": 1.0,
+      "significant_at_05": false,
+      "test": "two-sided exact McNemar on the discordant pairs"
+    },
+    {
+      "a": "base",
+      "b": "cpt_sft",
+      "label": "Base vs CPT + SFT",
+      "accuracy_diff_pp": 37.11,
+      "a_right_b_wrong": 0,
+      "b_right_a_wrong": 321,
+      "discordant": 321,
+      "p_value": 0.0,
+      "significant_at_05": true,
+      "test": "two-sided exact McNemar on the discordant pairs"
+    },
+    {
+      "a": "base_sft",
+      "b": "base_cpt",
+      "label": "Base + SFT vs Base + CPT",
+      "accuracy_diff_pp": -33.06,
+      "a_right_b_wrong": 286,
+      "b_right_a_wrong": 0,
+      "discordant": 286,
+      "p_value": 0.0,
+      "significant_at_05": true,
+      "test": "two-sided exact McNemar on the discordant pairs"
+    },
+    {
+      "a": "base_sft",
+      "b": "cpt_sft",
+      "label": "Base + SFT vs CPT + SFT",
+      "accuracy_diff_pp": 4.16,
+      "a_right_b_wrong": 59,
+      "b_right_a_wrong": 95,
+      "discordant": 154,
+      "p_value": 0.004637,
+      "significant_at_05": true,
+      "test": "two-sided exact McNemar on the discordant pairs"
+    },
+    {
+      "a": "base_cpt",
+      "b": "cpt_sft",
+      "label": "Base + CPT vs CPT + SFT",
+      "accuracy_diff_pp": 37.23,
+      "a_right_b_wrong": 0,
+      "b_right_a_wrong": 322,
+      "discordant": 322,
+      "p_value": 0.0,
+      "significant_at_05": true,
+      "test": "two-sided exact McNemar on the discordant pairs"
+    }
+  ],
+  "excluded_from_pairing": [],
+  "stage_contributions_pp": {
+    "SFT on the base model": 32.95,
+    "CPT on the base model": -0.12,
+    "SFT on top of CPT": 37.23,
+    "CPT on top of SFT": 4.16
+  }
+}

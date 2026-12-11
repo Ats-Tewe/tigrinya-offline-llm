@@ -1,0 +1,15 @@
+# CPT (Continued Pre-Training) requirements
+# Install on the server conda env (ti_llm) after PyTorch is installed
+
+transformers>=4.52
+peft>=0.14
+accelerate>=0.33
+bitsandbytes>=0.43
+datasets
+huggingface_hub
+sentencepiece
+tqdm
+scipy
+
+# Optional — ~2x training speedup if CUDA toolkit matches server
+# flash-attn>=2.6

@@ -1,0 +1,44 @@
+# Exact versions used by the reported runs.
+#
+# requirements.txt is the loose list and is fine for exploring. Use this file
+# to reproduce. One line matters more than the others: transformers 5.14.1.
+# Earlier versions accept group_by_length, which 5.14.1 removed, and the
+# training scripts refuse to start rather than drop a training-relevant
+# argument without saying so.
+#
+# Training host: RTX PRO 6000 Blackwell, CUDA 12.8, Python 3.12.
+
+torch==2.11.0+cu128          # --index-url https://download.pytorch.org/whl/cu128
+transformers==5.14.1
+datasets
+accelerate
+sentencepiece
+protobuf
+
+# Evaluation and analysis
+numpy
+scipy
+matplotlib
+
+# CPU deployment. The prebuilt CPU wheel avoids a source build:
+#   pip install llama-cpp-python --only-binary=:all: \
+#       --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+llama-cpp-python==0.3.35
+psutil
+
+# Corpus construction. Only needed to rebuild the corpus from source.
+google-genai
+beautifulsoup4
+requests
+pandas
+tqdm
+PyPDF2
+pdfplumber
+pdf2image
+pytesseract
+pypdf
+selenium
+webdriver-manager
+
+# Document build
+python-docx

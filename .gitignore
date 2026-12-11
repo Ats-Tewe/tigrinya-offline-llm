@@ -1,0 +1,54 @@
+# ---------------------------------------------------------------------------
+# Credentials. Never commit these. The patterns are deliberately broad.
+# ---------------------------------------------------------------------------
+*.session
+*.session-journal
+.env
+.env.*
+*credentials*.json
+*service-account*.json
+*client_secret*.json
+token.json
+*token.json
+*_token.json
+gemini_keys.txt
+*keys.txt
+*.pem
+*.key
+
+# ---------------------------------------------------------------------------
+# Model weights and large artefacts. These live on Hugging Face, not here.
+# ---------------------------------------------------------------------------
+*.gguf
+*.safetensors
+*.bin
+*.ckpt
+*.pt
+*.tgz
+*.tar.gz
+models/
+checkpoints/
+
+# ---------------------------------------------------------------------------
+# Corpus text and instruction-tuning data. Released per source on Hugging Face.
+# ---------------------------------------------------------------------------
+*_TRAIN.jsonl
+native_val_heldout.jsonl
+
+# ---------------------------------------------------------------------------
+# Environments and caches
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+.venv311/
+venv/
+.vscode/
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# OS noise
+# ---------------------------------------------------------------------------
+Thumbs.db
+desktop.ini
+.DS_Store

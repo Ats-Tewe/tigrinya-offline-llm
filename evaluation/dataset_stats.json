@@ -1,0 +1,574 @@
+{
+ "sft_data/SFT_output/all_sft_combined.jsonl": {
+  "records": 100000,
+  "asst_words_p10": 14,
+  "asst_words_p50": 44,
+  "asst_words_p90": 68,
+  "task_type": {
+   "translation": 100000
+  },
+  "source": {
+   "english_news": 20000,
+   "wikipedia": 20000,
+   "openstax": 20000,
+   "open_textbooks": 20000,
+   "gutenberg": 20000
+  }
+ },
+ "sft_data/SFT_output/cot_regenerated.jsonl": {
+  "records": 684,
+  "asst_words_p10": 100,
+  "asst_words_p50": 172,
+  "asst_words_p90": 266,
+  "task_type": {
+   "cot": 684
+  },
+  "source": {
+   "BBC_Tigrinya": 684
+  }
+ },
+ "sft_data/SFT_output/group_a_tigrigna_qa.jsonl": {
+  "records": 26547,
+  "asst_words_p10": 1,
+  "asst_words_p50": 2,
+  "asst_words_p90": 7,
+  "task_type": {
+   "extractive_qa": 26529,
+   "qa_expanded": 18
+  },
+  "source": {
+   "tigrigna_qa": 26547
+  }
+ },
+ "sft_data/SFT_output/group_b_synthetic_existing.jsonl": {
+  "records": 5772,
+  "asst_words_p10": 3,
+  "asst_words_p50": 3,
+  "asst_words_p90": 3,
+  "task_type": {
+   "mcq": 5772
+  },
+  "source": {
+   "mmlu_pro": 5772
+  }
+ },
+ "sft_data/SFT_output/group_b_with_explanations.jsonl": {
+  "records": 552,
+  "asst_words_p10": 21,
+  "asst_words_p50": 31,
+  "asst_words_p90": 47,
+  "task_type": {
+   "mcq": 552
+  },
+  "source": {
+   "mmlu_pro": 552
+  }
+ },
+ "sft_data/SFT_output/group_b_with_explanations_run3.jsonl": {
+  "records": 2141,
+  "asst_words_p10": 22,
+  "asst_words_p50": 33,
+  "asst_words_p90": 47,
+  "task_type": {
+   "mcq": 2141
+  },
+  "source": {
+   "mmlu_pro": 2141
+  }
+ },
+ "sft_data/SFT_output/group_c_generated_cot.jsonl": {
+  "records": 173,
+  "asst_words_p10": 17,
+  "asst_words_p50": 70,
+  "asst_words_p90": 130,
+  "task_type": {
+   "cot": 173
+  },
+  "source": {
+   "BBC_Tigrinya": 173
+  }
+ },
+ "sft_data/SFT_output/group_c_generated_qa.jsonl": {
+  "records": 12926,
+  "asst_words_p10": 12,
+  "asst_words_p50": 43,
+  "asst_words_p90": 76,
+  "task_type": {
+   "crosslingual_explain": 9988,
+   "cloze": 990,
+   "reorder": 575,
+   "title": 474,
+   "summarization": 394,
+   "qa": 197,
+   "cot": 173,
+   "multiturn": 135
+  },
+  "source": {
+   "BBC_Tigrinya": 2938,
+   "wikipedia": 2000,
+   "openstax": 2000,
+   "open_textbooks": 2000,
+   "gutenberg": 1999,
+   "english_news": 1989
+  }
+ },
+ "sft_data/SFT_output/group_d_translation_pairs.jsonl": {
+  "records": 100000,
+  "asst_words_p10": 14,
+  "asst_words_p50": 44,
+  "asst_words_p90": 68,
+  "task_type": {
+   "translation": 100000
+  },
+  "source": {
+   "english_news": 20000,
+   "wikipedia": 20000,
+   "openstax": 20000,
+   "gutenberg": 20000,
+   "open_textbooks": 20000
+  }
+ },
+ "sft_data/SFT_output/group_e_conversational.jsonl": {
+  "records": 367,
+  "asst_words_p10": 21,
+  "asst_words_p50": 33,
+  "asst_words_p90": 54,
+  "task_type": {
+   "conversational": 367
+  },
+  "source": {
+   "openstax_translated": 197,
+   "open_textbooks_translated": 170
+  }
+ },
+ "sft_data/SFT_output/group_e_conversational_run2.jsonl": {
+  "records": 602,
+  "asst_words_p10": 21,
+  "asst_words_p50": 34,
+  "asst_words_p90": 52,
+  "task_type": {
+   "conversational": 602
+  },
+  "source": {
+   "openstax_translated": 316,
+   "open_textbooks_translated": 286
+  }
+ },
+ "sft_data/SFT_output/group_e_conversational_run3.jsonl": {
+  "records": 5000,
+  "asst_words_p10": 14,
+  "asst_words_p50": 25,
+  "asst_words_p90": 43,
+  "task_type": {
+   "conversational": 5000
+  },
+  "source": {
+   "Chilot_Laws": 1250,
+   "openstax_translated": 681,
+   "wikipedia_translated": 638,
+   "open_textbooks_translated": 569,
+   "GoodTigrignaBooks_s2": 355,
+   "BBC_Tigrinya": 321,
+   "various_left_s2": 311,
+   "Haddas_Ertra_OCR": 261,
+   "news_tigrinya": 188,
+   "ERIPM": 120,
+   "Wikipedia_s2": 96,
+   "various_s2": 84
+  }
+ },
+ "sft_data/SFT_output/group_e_conversational_run4.jsonl": {
+  "records": 98,
+  "asst_words_p10": 14,
+  "asst_words_p50": 25,
+  "asst_words_p90": 41,
+  "task_type": {
+   "conversational": 98
+  },
+  "source": {
+   "Chilot_Laws": 25,
+   "wikipedia_translated": 14,
+   "openstax_translated": 12,
+   "open_textbooks_translated": 11,
+   "BBC_Tigrinya": 9,
+   "GoodTigrignaBooks_s2": 8,
+   "various_left_s2": 6,
+   "Haddas_Ertra_OCR": 5,
+   "news_tigrinya": 4,
+   "TGHAT": 1,
+   "ERIPM": 1,
+   "various_s2": 1
+  }
+ },
+ "sft_data/eval/d_split/group_d_translation_pairs_TEST.jsonl": {
+  "records": 2000,
+  "asst_words_p10": 14,
+  "asst_words_p50": 45,
+  "asst_words_p90": 68,
+  "task_type": {
+   "translation": 2000
+  },
+  "source": {
+   "english_news": 401,
+   "gutenberg": 400,
+   "openstax": 400,
+   "open_textbooks": 400,
+   "wikipedia": 399
+  }
+ },
+ "sft_data/eval/d_split/group_d_translation_pairs_TRAIN.jsonl": {
+  "records": 98000,
+  "asst_words_p10": 14,
+  "asst_words_p50": 44,
+  "asst_words_p90": 68,
+  "task_type": {
+   "translation": 98000
+  },
+  "source": {
+   "wikipedia": 19601,
+   "openstax": 19600,
+   "gutenberg": 19600,
+   "open_textbooks": 19600,
+   "english_news": 19599
+  }
+ },
+ "sft_data/eval/mcq_split/group_b_synthetic_existing_TRAIN.jsonl": {
+  "records": 4907,
+  "asst_words_p10": 3,
+  "asst_words_p50": 3,
+  "asst_words_p90": 3,
+  "task_type": {
+   "mcq": 4907
+  },
+  "source": {
+   "mmlu_pro": 4907
+  }
+ },
+ "sft_data/eval/mcq_split/group_b_with_explanations_TRAIN.jsonl": {
+  "records": 461,
+  "asst_words_p10": 21,
+  "asst_words_p50": 31,
+  "asst_words_p90": 47,
+  "task_type": {
+   "mcq": 461
+  },
+  "source": {
+   "mmlu_pro": 461
+  }
+ },
+ "sft_data/eval/mcq_split/group_b_with_explanations_run3_TRAIN.jsonl": {
+  "records": 1824,
+  "asst_words_p10": 23,
+  "asst_words_p50": 33,
+  "asst_words_p90": 47,
+  "task_type": {
+   "mcq": 1824
+  },
+  "source": {
+   "mmlu_pro": 1824
+  }
+ },
+ "sft_data/eval/mcq_split/mcq_test_heldout.jsonl": {
+  "records": 1273,
+  "asst_words_p10": 3,
+  "asst_words_p50": 3,
+  "asst_words_p90": 36,
+  "task_type": {
+   "mcq": 1273
+  },
+  "source": {
+   "mmlu_pro": 1273
+  }
+ },
+ "sft_data/eval/qa_split/group_a_tigrigna_qa_TEST.jsonl": {
+  "records": 2640,
+  "asst_words_p10": 1,
+  "asst_words_p50": 2,
+  "asst_words_p90": 7,
+  "task_type": {
+   "extractive_qa": 2638,
+   "qa_expanded": 2
+  },
+  "source": {
+   "tigrigna_qa": 2640
+  }
+ },
+ "sft_data/eval/qa_split/group_a_tigrigna_qa_TRAIN.jsonl": {
+  "records": 23907,
+  "asst_words_p10": 1,
+  "asst_words_p50": 2,
+  "asst_words_p90": 7,
+  "task_type": {
+   "extractive_qa": 23891,
+   "qa_expanded": 16
+  },
+  "source": {
+   "tigrigna_qa": 23907
+  }
+ },
+ "sft_data/eval/qa_split/group_c_generated_qa_TEST.jsonl": {
+  "records": 1293,
+  "asst_words_p10": 12,
+  "asst_words_p50": 42,
+  "asst_words_p90": 75,
+  "task_type": {
+   "crosslingual_explain": 999,
+   "cloze": 109,
+   "reorder": 56,
+   "title": 48,
+   "summarization": 36,
+   "cot": 19,
+   "qa": 17,
+   "multiturn": 9
+  },
+  "source": {
+   "BBC_Tigrinya": 294,
+   "openstax": 200,
+   "wikipedia": 200,
+   "open_textbooks": 200,
+   "gutenberg": 200,
+   "english_news": 199
+  }
+ },
+ "sft_data/eval/qa_split/group_c_generated_qa_TRAIN.jsonl": {
+  "records": 11633,
+  "asst_words_p10": 12,
+  "asst_words_p50": 43,
+  "asst_words_p90": 77,
+  "task_type": {
+   "crosslingual_explain": 8989,
+   "cloze": 881,
+   "reorder": 519,
+   "title": 426,
+   "summarization": 358,
+   "qa": 180,
+   "cot": 154,
+   "multiturn": 126
+  },
+  "source": {
+   "BBC_Tigrinya": 2644,
+   "wikipedia": 1800,
+   "openstax": 1800,
+   "open_textbooks": 1800,
+   "gutenberg": 1799,
+   "english_news": 1790
+  }
+ },
+ "_rejections": {
+  "group_b_with_explanations_rejected.jsonl": {
+   "n": 1648,
+   "reasons": {
+    "ollama_error": 1556,
+    "amharic_drift": 68,
+    "explanation_length": 18,
+    "restates_option": 3,
+    "latin_tokens": 3
+   }
+  },
+  "group_b_with_explanations_run2_rejected.jsonl": {
+   "n": 2650,
+   "reasons": {
+    "ollama_error": 2650
+   }
+  },
+  "group_b_with_explanations_run3_rejected.jsonl": {
+   "n": 509,
+   "reasons": {
+    "amharic_drift": 333,
+    "explanation_length": 86,
+    "latin_tokens": 44,
+    "low_ethiopic": 37,
+    "restates_option": 9
+   }
+  },
+  "group_e_conversational_rejected.jsonl": {
+   "n": 6785,
+   "reasons": {
+    "ollama_error": 6704,
+    "amharic_drift": 55,
+    "answer_copied_verbatim": 9,
+    "latin_tokens": 7,
+    "answers_too_short": 4,
+    "low_ethiopic": 4,
+    "unparseable": 2
+   }
+  },
+  "group_e_conversational_run2_rejected.jsonl": {
+   "n": 13747,
+   "reasons": {
+    "ollama_error": 13604,
+    "amharic_drift": 102,
+    "latin_tokens": 18,
+    "answers_too_short": 11,
+    "low_ethiopic": 5,
+    "answer_copied_verbatim": 5,
+    "unparseable": 2
+   }
+  },
+  "group_e_conversational_run3_rejected.jsonl": {
+   "n": 1787,
+   "reasons": {
+    "amharic_drift": 1196,
+    "answer_copied_verbatim": 195,
+    "answers_too_short": 192,
+    "low_ethiopic": 95,
+    "latin_tokens": 64,
+    "unparseable": 45
+   }
+  },
+  "rejected_samples.jsonl": {
+   "n": 2631,
+   "reasons": {
+    "untranslated_english(q=1,a=0)": 750,
+    "qa_unparsed": 534,
+    "user_not_tigrinya": 309,
+    "untranslated_english(q=2,a=0)": 212,
+    "multiturn_unparsed": 199,
+    "too_short": 129,
+    "untranslated_english(q=3,a=0)": 80,
+    "untranslated_english(q=0,a=2)": 22,
+    "untranslated_english(q=4,a=0)": 18,
+    "amharic_drift": 17,
+    "length_band_miss(13!~60-160)": 14,
+    "length_band_miss(17!~140-400)": 12,
+    "untranslated_english(q=1,a=1)": 12,
+    "length_band_miss(16!~60-160)": 11,
+    "length_band_miss(11!~140-400)": 11
+   }
+  }
+ },
+ "_corpus": {
+  "BBC_Amharic_synthetic": {
+   "docs": 37,
+   "chars": 10154
+  },
+  "BBC_Tigrinya": {
+   "docs": 46185,
+   "chars": 20056479
+  },
+  "BBC_s2": {
+   "docs": 847,
+   "chars": 370149
+  },
+  "Bible_Scripture_synthetic": {
+   "docs": 2045,
+   "chars": 877933
+  },
+  "Chilot_Laws": {
+   "docs": 7712,
+   "chars": 3480282
+  },
+  "ERIPM": {
+   "docs": 1961,
+   "chars": 714077
+  },
+  "Educational_Books_synthetic": {
+   "docs": 26719,
+   "chars": 7015776
+  },
+  "GoodTigrignaBooks_s2": {
+   "docs": 11482,
+   "chars": 5219945
+  },
+  "Haddas_Ertra_OCR": {
+   "docs": 32880,
+   "chars": 14322160
+  },
+  "InternetArchive_s2": {
+   "docs": 809,
+   "chars": 376104
+  },
+  "MMLU_Pro_synthetic": {
+   "docs": 5772,
+   "chars": 2950802
+  },
+  "Orthodox_left_s2": {
+   "docs": 2722,
+   "chars": 1234100
+  },
+  "Orthodox_s2": {
+   "docs": 3108,
+   "chars": 1406673
+  },
+  "TGHAT": {
+   "docs": 1184,
+   "chars": 559206
+  },
+  "TigrayGenocide_synthetic": {
+   "docs": 20363,
+   "chars": 2653913
+  },
+  "Wikipedia_s2": {
+   "docs": 658,
+   "chars": 282462
+  },
+  "YouTube_EthioForum_synthetic": {
+   "docs": 7606,
+   "chars": 2414082
+  },
+  "docx_s2": {
+   "docs": 187,
+   "chars": 129717
+  },
+  "english_news_translated": {
+   "docs": 6463,
+   "chars": 5363682
+  },
+  "glocr": {
+   "docs": 506,
+   "chars": 2548082
+  },
+  "gutenberg_tigrinya": {
+   "docs": 979,
+   "chars": 303881491
+  },
+  "gutenberg_translated": {
+   "docs": 134806,
+   "chars": 180634692
+  },
+  "hplt": {
+   "docs": 46061,
+   "chars": 130259809
+  },
+  "masakhanews": {
+   "docs": 1355,
+   "chars": 2989207
+  },
+  "news_tigrinya": {
+   "docs": 4730,
+   "chars": 10430328
+  },
+  "open_textbooks_translated": {
+   "docs": 212118,
+   "chars": 261782937
+  },
+  "openstax_translated": {
+   "docs": 14754,
+   "chars": 16870306
+  },
+  "telegram_s2": {
+   "docs": 14786,
+   "chars": 6647430
+  },
+  "various_left_s2": {
+   "docs": 9580,
+   "chars": 4230972
+  },
+  "various_s2": {
+   "docs": 1565,
+   "chars": 696059
+  },
+  "wikipedia_native": {
+   "docs": 373,
+   "chars": 268311
+  },
+  "wikipedia_translated": {
+   "docs": 12174,
+   "chars": 16615114
+  },
+  "wurayna_s2": {
+   "docs": 1373,
+   "chars": 682550
+  }
+ }
+}

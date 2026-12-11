@@ -1,0 +1,5230 @@
+{
+ "method": "likelihood_calibrated",
+ "calibration_prior": {
+  "A": 0.0042,
+  "B": 0.0004,
+  "C": 0.0013,
+  "D": 0.0005,
+  "E": 0.0136,
+  "F": 0.0002,
+  "G": 0.0641,
+  "H": 0.0003,
+  "I": 0.9153,
+  "J": 0.0001
+ },
+ "model": "google/gemma-4-E4B-it",
+ "testset": "/workspace/atsbaha_tigrinya/sft_data/eval/mcq_split/mcq_test_heldout.jsonl",
+ "chat_template_used": true,
+ "answer_prefix": "ቅኑዕ መልሲ: ",
+ "answer_prefix_coverage": 865,
+ "letter_token_ids": {
+  "A": 236776,
+  "B": 236799,
+  "C": 236780,
+  "D": 236796,
+  "E": 236788,
+  "F": 236811,
+  "G": 236823,
+  "H": 236814,
+  "I": 236777,
+  "J": 236863
+ },
+ "n_questions": 865,
+ "n_correct": 212,
+ "accuracy": 0.2451,
+ "ci95_pp": 2.87,
+ "random_baseline": 10.0,
+ "unparseable": 0,
+ "predictions": [
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>B>J p=0.719 d=0.447"
+  },
+  {
+   "gold": "A",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "B>D>E p=0.552 d=0.270"
+  },
+  {
+   "gold": "F",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>D>J p=0.460 d=0.123"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "business",
+   "raw": "I>D>F p=0.853 d=0.760"
+  },
+  {
+   "gold": "E",
+   "pred": "C",
+   "cat": "physics",
+   "raw": "C>D>B p=0.551 d=0.111"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>H>B p=0.854 d=0.713"
+  },
+  {
+   "gold": "G",
+   "pred": "C",
+   "cat": "physics",
+   "raw": "C>H>D p=0.784 d=0.653"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "math",
+   "raw": "G>J>F p=1.000 d=1.000"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "biology",
+   "raw": "B>D>A p=0.995 d=0.991"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "computer science",
+   "raw": "A>B>D p=0.503 d=0.158"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "law",
+   "raw": "B>D>J p=0.574 d=0.153"
+  },
+  {
+   "gold": "F",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "B>D>C p=0.843 d=0.707"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "B>J>D p=0.427 d=0.148"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>J>H p=0.487 d=0.239"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>C>F p=0.767 d=0.671"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "psychology",
+   "raw": "B>H>D p=0.473 d=0.193"
+  },
+  {
+   "gold": "E",
+   "pred": "G",
+   "cat": "law",
+   "raw": "G>J>D p=0.720 d=0.542"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "B>D>J p=0.999 d=0.999"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "philosophy",
+   "raw": "B>D>J p=0.436 d=0.044"
+  },
+  {
+   "gold": "F",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "B>D>H p=0.520 d=0.162"
+  },
+  {
+   "gold": "A",
+   "pred": "B",
+   "cat": "law",
+   "raw": "B>D>C p=0.786 d=0.573"
+  },
+  {
+   "gold": "A",
+   "pred": "G",
+   "cat": "engineering",
+   "raw": "G>D>B p=0.764 d=0.685"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "biology",
+   "raw": "A>D>F p=0.988 d=0.978"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "biology",
+   "raw": "B>D>J p=0.941 d=0.914"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>B>C p=0.949 d=0.913"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>B>J p=0.650 d=0.476"
+  },
+  {
+   "gold": "F",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "B>J>D p=0.529 d=0.286"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "history",
+   "raw": "B>D>E p=0.669 d=0.519"
+  },
+  {
+   "gold": "A",
+   "pred": "G",
+   "cat": "engineering",
+   "raw": "G>D>B p=0.380 d=0.035"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>J>B p=0.972 d=0.957"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>D>A p=0.986 d=0.979"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>J>B p=0.663 d=0.433"
+  },
+  {
+   "gold": "F",
+   "pred": "G",
+   "cat": "math",
+   "raw": "G>J>F p=0.379 d=0.028"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "B>C>A p=0.985 d=0.979"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "health",
+   "raw": "D>B>C p=0.783 d=0.566"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>C>B p=0.776 d=0.636"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>A>B p=0.930 d=0.895"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>J>H p=0.408 d=0.104"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "philosophy",
+   "raw": "B>D>E p=0.561 d=0.209"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>J>B p=0.555 d=0.115"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>J>H p=0.916 d=0.874"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "history",
+   "raw": "B>D>A p=0.672 d=0.349"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "other",
+   "raw": "C>D>B p=0.405 d=0.141"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "business",
+   "raw": "B>D>A p=0.799 d=0.644"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "psychology",
+   "raw": "B>D>A p=0.763 d=0.642"
+  },
+  {
+   "gold": "B",
+   "pred": "H",
+   "cat": "chemistry",
+   "raw": "H>C>B p=0.514 d=0.212"
+  },
+  {
+   "gold": "I",
+   "pred": "A",
+   "cat": "physics",
+   "raw": "A>B>D p=0.529 d=0.295"
+  },
+  {
+   "gold": "G",
+   "pred": "J",
+   "cat": "business",
+   "raw": "J>A>C p=0.225 d=0.031"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>B>C p=0.949 d=0.899"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>H>C p=0.599 d=0.305"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>F>E p=0.806 d=0.698"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>B>F p=0.929 d=0.881"
+  },
+  {
+   "gold": "G",
+   "pred": "C",
+   "cat": "business",
+   "raw": "C>B>D p=0.998 d=0.996"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "business",
+   "raw": "B>D>J p=0.948 d=0.901"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "biology",
+   "raw": "B>D>C p=0.752 d=0.511"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "law",
+   "raw": "B>D>E p=0.901 d=0.817"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "computer science",
+   "raw": "D>A>B p=0.428 d=0.115"
+  },
+  {
+   "gold": "G",
+   "pred": "C",
+   "cat": "engineering",
+   "raw": "C>B>D p=0.601 d=0.360"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>E>F p=0.951 d=0.907"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "law",
+   "raw": "J>D>H p=0.996 d=0.993"
+  },
+  {
+   "gold": "I",
+   "pred": "F",
+   "cat": "math",
+   "raw": "F>B>J p=0.666 d=0.569"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "business",
+   "raw": "F>D>J p=0.998 d=0.996"
+  },
+  {
+   "gold": "G",
+   "pred": "F",
+   "cat": "other",
+   "raw": "F>D>C p=0.975 d=0.960"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>H>J p=0.980 d=0.964"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>J>B p=0.783 d=0.612"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "biology",
+   "raw": "C>D>B p=0.997 d=0.995"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>J>C p=0.982 d=0.967"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>B>H p=0.770 d=0.625"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>B>A p=0.793 d=0.622"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "engineering",
+   "raw": "G>B>C p=0.704 d=0.440"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "history",
+   "raw": "D>H>J p=0.715 d=0.539"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>C>B p=0.517 d=0.035"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "physics",
+   "raw": "C>D>B p=0.514 d=0.077"
+  },
+  {
+   "gold": "F",
+   "pred": "B",
+   "cat": "law",
+   "raw": "B>D>H p=0.792 d=0.588"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>J>C p=0.967 d=0.956"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>A>B p=0.965 d=0.944"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "chemistry",
+   "raw": "H>D>E p=0.541 d=0.160"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>J>B p=0.538 d=0.091"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "chemistry",
+   "raw": "J>D>H p=0.997 d=0.994"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>B>A p=0.993 d=0.988"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "D>B>J p=0.538 d=0.300"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "B>D>C p=0.988 d=0.977"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "engineering",
+   "raw": "H>B>D p=0.971 d=0.947"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "health",
+   "raw": "D>E>J p=0.586 d=0.360"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "B>D>C p=0.988 d=0.976"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "health",
+   "raw": "C>D>J p=0.947 d=0.898"
+  },
+  {
+   "gold": "A",
+   "pred": "J",
+   "cat": "physics",
+   "raw": "J>D>F p=0.748 d=0.510"
+  },
+  {
+   "gold": "H",
+   "pred": "A",
+   "cat": "biology",
+   "raw": "A>D>C p=0.496 d=0.122"
+  },
+  {
+   "gold": "D",
+   "pred": "J",
+   "cat": "math",
+   "raw": "J>D>C p=0.823 d=0.695"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "physics",
+   "raw": "C>D>B p=0.307 d=0.023"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>J>B p=0.915 d=0.884"
+  },
+  {
+   "gold": "C",
+   "pred": "J",
+   "cat": "engineering",
+   "raw": "J>D>C p=0.598 d=0.225"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>J>B p=0.570 d=0.387"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "philosophy",
+   "raw": "D>B>H p=0.819 d=0.683"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>B>C p=0.985 d=0.978"
+  },
+  {
+   "gold": "C",
+   "pred": "H",
+   "cat": "chemistry",
+   "raw": "H>C>D p=0.949 d=0.915"
+  },
+  {
+   "gold": "A",
+   "pred": "J",
+   "cat": "engineering",
+   "raw": "J>B>D p=0.983 d=0.974"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "health",
+   "raw": "B>D>J p=1.000 d=1.000"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>B>J p=0.487 d=0.210"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "D>B>J p=0.957 d=0.914"
+  },
+  {
+   "gold": "I",
+   "pred": "J",
+   "cat": "economics",
+   "raw": "J>B>D p=0.757 d=0.615"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>B>C p=0.736 d=0.498"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "business",
+   "raw": "B>D>C p=1.000 d=0.999"
+  },
+  {
+   "gold": "A",
+   "pred": "C",
+   "cat": "chemistry",
+   "raw": "C>D>G p=0.892 d=0.861"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>C>F p=0.991 d=0.983"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "philosophy",
+   "raw": "D>C>H p=0.754 d=0.562"
+  },
+  {
+   "gold": "F",
+   "pred": "J",
+   "cat": "math",
+   "raw": "J>B>D p=0.368 d=0.007"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "math",
+   "raw": "C>D>H p=0.983 d=0.971"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>H>B p=0.995 d=0.992"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>B>J p=0.987 d=0.978"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "D>B>J p=1.000 d=1.000"
+  },
+  {
+   "gold": "H",
+   "pred": "F",
+   "cat": "psychology",
+   "raw": "F>B>H p=0.990 d=0.981"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "history",
+   "raw": "D>H>B p=0.482 d=0.095"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>B>H p=0.702 d=0.501"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>B>C p=0.713 d=0.577"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>H p=0.989 d=0.984"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>J>B p=1.000 d=1.000"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "B>D>J p=0.878 d=0.824"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>H>G p=0.514 d=0.152"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>B>J p=0.536 d=0.168"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "D>E>H p=0.759 d=0.624"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>E>B p=0.557 d=0.206"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>D>A p=0.990 d=0.982"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>C>B p=0.785 d=0.603"
+  },
+  {
+   "gold": "H",
+   "pred": "A",
+   "cat": "engineering",
+   "raw": "A>H>B p=0.834 d=0.676"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "law",
+   "raw": "B>A>D p=0.983 d=0.971"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "biology",
+   "raw": "H>B>D p=0.531 d=0.077"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "chemistry",
+   "raw": "G>B>D p=0.712 d=0.535"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>B>F p=0.946 d=0.892"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>F>E p=0.772 d=0.648"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>F>B p=0.847 d=0.741"
+  },
+  {
+   "gold": "C",
+   "pred": "A",
+   "cat": "math",
+   "raw": "A>D>B p=0.355 d=0.032"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>B>H p=0.538 d=0.326"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "law",
+   "raw": "B>D>E p=0.579 d=0.174"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>D>C p=0.536 d=0.266"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "computer science",
+   "raw": "D>C>A p=0.548 d=0.105"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>B>F p=0.570 d=0.141"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "philosophy",
+   "raw": "C>D>B p=0.509 d=0.292"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>C>B p=0.525 d=0.087"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>B>C p=0.805 d=0.696"
+  },
+  {
+   "gold": "G",
+   "pred": "F",
+   "cat": "law",
+   "raw": "F>D>C p=0.967 d=0.939"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>B>C p=0.611 d=0.263"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "economics",
+   "raw": "G>D>J p=0.658 d=0.413"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>B>A p=0.979 d=0.963"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>B>C p=0.978 d=0.958"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>B>C p=0.427 d=0.007"
+  },
+  {
+   "gold": "C",
+   "pred": "F",
+   "cat": "history",
+   "raw": "F>D>J p=0.772 d=0.588"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>C p=0.404 d=0.025"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "psychology",
+   "raw": "H>D>B p=0.979 d=0.960"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "engineering",
+   "raw": "F>D>J p=0.976 d=0.960"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>J>E p=0.871 d=0.787"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "law",
+   "raw": "C>D>B p=0.998 d=0.996"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "computer science",
+   "raw": "B>F>D p=0.857 d=0.722"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>G>J p=0.551 d=0.201"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>B>F p=0.484 d=0.172"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "computer science",
+   "raw": "B>D>J p=0.799 d=0.631"
+  },
+  {
+   "gold": "F",
+   "pred": "G",
+   "cat": "economics",
+   "raw": "G>D>J p=0.824 d=0.755"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>J>H p=0.542 d=0.084"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "psychology",
+   "raw": "H>D>F p=0.477 d=0.120"
+  },
+  {
+   "gold": "E",
+   "pred": "G",
+   "cat": "engineering",
+   "raw": "G>D>J p=1.000 d=1.000"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>B>A p=0.782 d=0.608"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "economics",
+   "raw": "C>D>B p=0.791 d=0.689"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>J>D p=0.594 d=0.378"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>C>D p=0.690 d=0.542"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "health",
+   "raw": "D>B>C p=0.700 d=0.555"
+  },
+  {
+   "gold": "F",
+   "pred": "J",
+   "cat": "physics",
+   "raw": "J>D>B p=0.931 d=0.864"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "business",
+   "raw": "F>B>D p=0.989 d=0.984"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>B>C p=1.000 d=1.000"
+  },
+  {
+   "gold": "J",
+   "pred": "F",
+   "cat": "psychology",
+   "raw": "F>C>D p=0.540 d=0.177"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "health",
+   "raw": "D>E>B p=0.445 d=0.142"
+  },
+  {
+   "gold": "E",
+   "pred": "C",
+   "cat": "math",
+   "raw": "C>B>D p=0.745 d=0.527"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "economics",
+   "raw": "A>C>D p=0.757 d=0.626"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>B>J p=0.816 d=0.666"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>E>B p=0.931 d=0.891"
+  },
+  {
+   "gold": "H",
+   "pred": "J",
+   "cat": "engineering",
+   "raw": "J>D>H p=0.517 d=0.153"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>B>J p=0.941 d=0.884"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "computer science",
+   "raw": "D>B>G p=0.910 d=0.835"
+  },
+  {
+   "gold": "F",
+   "pred": "B",
+   "cat": "philosophy",
+   "raw": "B>A>D p=0.780 d=0.570"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>B>J p=0.746 d=0.512"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "health",
+   "raw": "B>D>E p=0.499 d=0.014"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "health",
+   "raw": "G>D>B p=0.802 d=0.709"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>C>B p=0.888 d=0.786"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "business",
+   "raw": "C>D>B p=0.997 d=0.995"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>B>F p=0.982 d=0.970"
+  },
+  {
+   "gold": "A",
+   "pred": "B",
+   "cat": "biology",
+   "raw": "B>D>C p=0.492 d=0.075"
+  },
+  {
+   "gold": "B",
+   "pred": "J",
+   "cat": "law",
+   "raw": "J>D>B p=0.669 d=0.354"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>B>F p=0.999 d=0.999"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>C>J p=0.665 d=0.460"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "health",
+   "raw": "D>B>C p=0.924 d=0.883"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "economics",
+   "raw": "C>B>D p=0.524 d=0.212"
+  },
+  {
+   "gold": "B",
+   "pred": "F",
+   "cat": "biology",
+   "raw": "F>B>D p=0.640 d=0.333"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "business",
+   "raw": "B>H>D p=0.928 d=0.860"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>B>E p=0.531 d=0.063"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>B>C p=0.734 d=0.518"
+  },
+  {
+   "gold": "A",
+   "pred": "G",
+   "cat": "engineering",
+   "raw": "G>D>J p=0.492 d=0.127"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>J>H p=0.699 d=0.428"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>B>E p=0.826 d=0.656"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "B>E>C p=0.886 d=0.783"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>C p=0.443 d=0.040"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>G>J p=0.823 d=0.713"
+  },
+  {
+   "gold": "G",
+   "pred": "C",
+   "cat": "math",
+   "raw": "C>A>D p=0.617 d=0.377"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>B>H p=0.937 d=0.890"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>D>C p=0.803 d=0.618"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "B>D>A p=0.957 d=0.919"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>E>F p=0.689 d=0.391"
+  },
+  {
+   "gold": "I",
+   "pred": "H",
+   "cat": "health",
+   "raw": "H>B>D p=0.903 d=0.829"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>C>B p=0.588 d=0.194"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>J>F p=0.803 d=0.685"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "other",
+   "raw": "B>D>C p=0.897 d=0.814"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>B>H p=0.554 d=0.138"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>B>C p=0.980 d=0.965"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "computer science",
+   "raw": "F>J>H p=1.000 d=1.000"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>J p=0.974 d=0.956"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "B>C>D p=0.838 d=0.738"
+  },
+  {
+   "gold": "I",
+   "pred": "G",
+   "cat": "math",
+   "raw": "G>D>B p=0.446 d=0.083"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>A p=0.981 d=0.966"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "B>D>C p=0.996 d=0.993"
+  },
+  {
+   "gold": "I",
+   "pred": "H",
+   "cat": "engineering",
+   "raw": "H>D>C p=0.992 d=0.986"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "other",
+   "raw": "C>D>B p=0.957 d=0.917"
+  },
+  {
+   "gold": "H",
+   "pred": "J",
+   "cat": "math",
+   "raw": "J>D>E p=0.859 d=0.770"
+  },
+  {
+   "gold": "I",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "B>C>D p=0.872 d=0.788"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "law",
+   "raw": "A>D>B p=0.997 d=0.994"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>B>J p=0.831 d=0.682"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>J p=0.911 d=0.861"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>B>F p=0.751 d=0.643"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>C>J p=0.918 d=0.840"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "engineering",
+   "raw": "C>D>J p=0.998 d=0.996"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>B>C p=0.619 d=0.436"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "computer science",
+   "raw": "D>B>J p=0.429 d=0.014"
+  },
+  {
+   "gold": "E",
+   "pred": "J",
+   "cat": "health",
+   "raw": "J>D>F p=0.717 d=0.474"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>C>B p=0.815 d=0.711"
+  },
+  {
+   "gold": "G",
+   "pred": "C",
+   "cat": "economics",
+   "raw": "C>G>D p=0.987 d=0.979"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "health",
+   "raw": "B>D>E p=0.964 d=0.932"
+  },
+  {
+   "gold": "G",
+   "pred": "C",
+   "cat": "other",
+   "raw": "C>D>B p=0.651 d=0.326"
+  },
+  {
+   "gold": "E",
+   "pred": "C",
+   "cat": "psychology",
+   "raw": "C>E>D p=0.375 d=0.067"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>E>F p=0.949 d=0.901"
+  },
+  {
+   "gold": "F",
+   "pred": "C",
+   "cat": "math",
+   "raw": "C>D>B p=0.838 d=0.715"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>J>B p=0.518 d=0.305"
+  },
+  {
+   "gold": "A",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "B>D>J p=0.452 d=0.040"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>B>G p=0.621 d=0.449"
+  },
+  {
+   "gold": "I",
+   "pred": "H",
+   "cat": "physics",
+   "raw": "H>D>J p=0.579 d=0.404"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "D>H>A p=0.936 d=0.904"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>C>H p=0.471 d=0.033"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "computer science",
+   "raw": "H>D>B p=0.994 d=0.989"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>H>C p=0.765 d=0.554"
+  },
+  {
+   "gold": "F",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>D>C p=0.999 d=0.998"
+  },
+  {
+   "gold": "B",
+   "pred": "J",
+   "cat": "math",
+   "raw": "J>D>B p=0.528 d=0.183"
+  },
+  {
+   "gold": "A",
+   "pred": "E",
+   "cat": "other",
+   "raw": "E>D>F p=0.866 d=0.777"
+  },
+  {
+   "gold": "C",
+   "pred": "A",
+   "cat": "philosophy",
+   "raw": "A>D>B p=0.943 d=0.901"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>H>B p=0.864 d=0.765"
+  },
+  {
+   "gold": "D",
+   "pred": "J",
+   "cat": "history",
+   "raw": "J>D>B p=0.957 d=0.916"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>F>B p=0.354 d=0.057"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "health",
+   "raw": "D>B>C p=0.940 d=0.916"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "B>G>D p=0.998 d=0.998"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>J>H p=1.000 d=1.000"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>B>C p=0.838 d=0.765"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "law",
+   "raw": "B>D>F p=0.998 d=0.995"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "philosophy",
+   "raw": "D>E>F p=0.330 d=0.011"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>B>G p=0.865 d=0.743"
+  },
+  {
+   "gold": "H",
+   "pred": "G",
+   "cat": "economics",
+   "raw": "G>D>J p=0.983 d=0.976"
+  },
+  {
+   "gold": "F",
+   "pred": "H",
+   "cat": "math",
+   "raw": "H>F>J p=0.584 d=0.307"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "B>E>D p=0.911 d=0.874"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "B>J>D p=0.804 d=0.658"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>H>J p=0.767 d=0.608"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>J>A p=0.902 d=0.864"
+  },
+  {
+   "gold": "F",
+   "pred": "C",
+   "cat": "philosophy",
+   "raw": "C>D>J p=0.841 d=0.696"
+  },
+  {
+   "gold": "B",
+   "pred": "C",
+   "cat": "physics",
+   "raw": "C>D>B p=0.440 d=0.125"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "other",
+   "raw": "B>D>H p=0.604 d=0.381"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>D>A p=0.997 d=0.995"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>J>B p=0.814 d=0.646"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "B>D>J p=0.464 d=0.027"
+  },
+  {
+   "gold": "A",
+   "pred": "G",
+   "cat": "engineering",
+   "raw": "G>F>D p=0.381 d=0.057"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "other",
+   "raw": "I>D>J p=0.754 d=0.576"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "business",
+   "raw": "H>A>D p=0.929 d=0.862"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>E>H p=0.959 d=0.936"
+  },
+  {
+   "gold": "H",
+   "pred": "C",
+   "cat": "economics",
+   "raw": "C>D>B p=0.650 d=0.392"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "health",
+   "raw": "D>J>H p=0.999 d=0.999"
+  },
+  {
+   "gold": "C",
+   "pred": "J",
+   "cat": "math",
+   "raw": "J>H>B p=0.611 d=0.230"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "other",
+   "raw": "B>D>J p=0.949 d=0.900"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>B>C p=0.999 d=0.999"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>C p=0.632 d=0.403"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "computer science",
+   "raw": "D>B>A p=0.895 d=0.836"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>B>C p=0.530 d=0.118"
+  },
+  {
+   "gold": "F",
+   "pred": "J",
+   "cat": "physics",
+   "raw": "J>F>D p=0.537 d=0.095"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "health",
+   "raw": "D>E>B p=0.979 d=0.957"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "law",
+   "raw": "B>D>J p=0.998 d=0.996"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "biology",
+   "raw": "B>C>D p=0.998 d=0.996"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>J>A p=0.776 d=0.553"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "chemistry",
+   "raw": "F>J>D p=0.786 d=0.599"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "other",
+   "raw": "C>D>B p=0.943 d=0.887"
+  },
+  {
+   "gold": "I",
+   "pred": "J",
+   "cat": "engineering",
+   "raw": "J>D>B p=0.868 d=0.737"
+  },
+  {
+   "gold": "I",
+   "pred": "H",
+   "cat": "law",
+   "raw": "H>D>B p=0.693 d=0.415"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>J>B p=0.985 d=0.980"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>H>B p=0.704 d=0.591"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>B>F p=0.647 d=0.322"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>D>J p=0.524 d=0.080"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "B>D>J p=1.000 d=1.000"
+  },
+  {
+   "gold": "F",
+   "pred": "H",
+   "cat": "physics",
+   "raw": "H>D>C p=0.973 d=0.952"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "D>A>F p=1.000 d=1.000"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "math",
+   "raw": "G>D>J p=1.000 d=1.000"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>A>B p=0.474 d=0.049"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>B>C p=0.824 d=0.720"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "law",
+   "raw": "B>D>J p=0.988 d=0.976"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>C>A p=0.383 d=0.232"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>B>J p=0.530 d=0.189"
+  },
+  {
+   "gold": "I",
+   "pred": "J",
+   "cat": "chemistry",
+   "raw": "J>D>C p=0.740 d=0.610"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>J>H p=0.769 d=0.588"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "computer science",
+   "raw": "F>D>G p=0.994 d=0.990"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>F>J p=1.000 d=1.000"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "business",
+   "raw": "B>D>C p=0.584 d=0.268"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>B>H p=0.723 d=0.449"
+  },
+  {
+   "gold": "D",
+   "pred": "J",
+   "cat": "chemistry",
+   "raw": "J>B>D p=0.809 d=0.637"
+  },
+  {
+   "gold": "B",
+   "pred": "C",
+   "cat": "biology",
+   "raw": "C>D>B p=0.995 d=0.992"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "biology",
+   "raw": "B>D>F p=0.954 d=0.910"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "psychology",
+   "raw": "F>D>J p=1.000 d=1.000"
+  },
+  {
+   "gold": "I",
+   "pred": "C",
+   "cat": "other",
+   "raw": "C>D>J p=1.000 d=1.000"
+  },
+  {
+   "gold": "C",
+   "pred": "H",
+   "cat": "chemistry",
+   "raw": "H>C>B p=0.492 d=0.146"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "law",
+   "raw": "E>D>B p=0.735 d=0.492"
+  },
+  {
+   "gold": "G",
+   "pred": "J",
+   "cat": "math",
+   "raw": "J>B>A p=0.438 d=0.022"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "chemistry",
+   "raw": "A>B>D p=0.657 d=0.506"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>B>C p=0.582 d=0.456"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "philosophy",
+   "raw": "D>F>B p=0.561 d=0.289"
+  },
+  {
+   "gold": "C",
+   "pred": "J",
+   "cat": "math",
+   "raw": "J>H>D p=0.935 d=0.896"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>J>C p=0.922 d=0.901"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>J>H p=1.000 d=1.000"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>F>G p=0.478 d=0.250"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "history",
+   "raw": "D>F>C p=0.997 d=0.995"
+  },
+  {
+   "gold": "H",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>D>C p=0.745 d=0.562"
+  },
+  {
+   "gold": "H",
+   "pred": "B",
+   "cat": "other",
+   "raw": "B>D>A p=0.531 d=0.142"
+  },
+  {
+   "gold": "J",
+   "pred": "C",
+   "cat": "physics",
+   "raw": "C>D>J p=1.000 d=1.000"
+  },
+  {
+   "gold": "A",
+   "pred": "J",
+   "cat": "other",
+   "raw": "J>G>B p=0.601 d=0.289"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>A>B p=0.895 d=0.839"
+  },
+  {
+   "gold": "G",
+   "pred": "H",
+   "cat": "economics",
+   "raw": "H>D>J p=0.453 d=0.100"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "psychology",
+   "raw": "E>F>D p=0.984 d=0.975"
+  },
+  {
+   "gold": "F",
+   "pred": "C",
+   "cat": "physics",
+   "raw": "C>B>D p=0.638 d=0.294"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>F>B p=0.499 d=0.094"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "engineering",
+   "raw": "J>D>F p=0.857 d=0.715"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "health",
+   "raw": "C>D>B p=0.981 d=0.962"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "health",
+   "raw": "D>C>H p=0.863 d=0.810"
+  },
+  {
+   "gold": "H",
+   "pred": "B",
+   "cat": "computer science",
+   "raw": "B>D>J p=0.953 d=0.910"
+  },
+  {
+   "gold": "D",
+   "pred": "J",
+   "cat": "physics",
+   "raw": "J>D>B p=0.975 d=0.951"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "physics",
+   "raw": "J>D>H p=0.998 d=0.997"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>C>B p=0.987 d=0.974"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>B>C p=0.962 d=0.932"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "math",
+   "raw": "J>F>C p=0.999 d=0.999"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "D>C>B p=0.887 d=0.822"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "engineering",
+   "raw": "C>D>B p=0.861 d=0.751"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "health",
+   "raw": "B>D>C p=0.562 d=0.123"
+  },
+  {
+   "gold": "A",
+   "pred": "C",
+   "cat": "economics",
+   "raw": "C>D>B p=0.948 d=0.917"
+  },
+  {
+   "gold": "C",
+   "pred": "J",
+   "cat": "physics",
+   "raw": "J>D>B p=0.988 d=0.982"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>F>H p=0.735 d=0.486"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>A>C p=1.000 d=1.000"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>B>A p=0.867 d=0.771"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "biology",
+   "raw": "J>F>D p=1.000 d=1.000"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "B>C>D p=0.624 d=0.375"
+  },
+  {
+   "gold": "G",
+   "pred": "J",
+   "cat": "physics",
+   "raw": "J>D>B p=0.755 d=0.630"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "business",
+   "raw": "B>D>J p=1.000 d=0.999"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>C p=0.545 d=0.121"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "biology",
+   "raw": "H>D>J p=0.988 d=0.977"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "B>D>F p=0.529 d=0.090"
+  },
+  {
+   "gold": "D",
+   "pred": "C",
+   "cat": "philosophy",
+   "raw": "C>B>D p=0.860 d=0.721"
+  },
+  {
+   "gold": "A",
+   "pred": "G",
+   "cat": "law",
+   "raw": "G>D>J p=0.746 d=0.536"
+  },
+  {
+   "gold": "B",
+   "pred": "H",
+   "cat": "math",
+   "raw": "H>C>D p=0.598 d=0.302"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "D>J>H p=1.000 d=1.000"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>J>G p=0.567 d=0.145"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "health",
+   "raw": "B>D>G p=0.697 d=0.428"
+  },
+  {
+   "gold": "H",
+   "pred": "F",
+   "cat": "math",
+   "raw": "F>C>H p=0.310 d=0.124"
+  },
+  {
+   "gold": "F",
+   "pred": "A",
+   "cat": "math",
+   "raw": "A>H>F p=0.976 d=0.952"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>H>C p=0.475 d=0.235"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>H p=0.516 d=0.151"
+  },
+  {
+   "gold": "I",
+   "pred": "B",
+   "cat": "other",
+   "raw": "B>D>C p=0.900 d=0.814"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "chemistry",
+   "raw": "G>D>J p=0.951 d=0.936"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "biology",
+   "raw": "B>H>D p=0.993 d=0.989"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "economics",
+   "raw": "A>D>B p=0.362 d=0.019"
+  },
+  {
+   "gold": "F",
+   "pred": "C",
+   "cat": "engineering",
+   "raw": "C>D>B p=0.687 d=0.394"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "health",
+   "raw": "A>D>B p=0.603 d=0.232"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>H>C p=0.665 d=0.399"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "law",
+   "raw": "B>G>D p=0.542 d=0.319"
+  },
+  {
+   "gold": "H",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "B>D>H p=0.903 d=0.817"
+  },
+  {
+   "gold": "H",
+   "pred": "C",
+   "cat": "history",
+   "raw": "C>D>J p=0.990 d=0.983"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "B>C>D p=0.543 d=0.240"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>B>J p=0.694 d=0.427"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "B>C>D p=0.989 d=0.978"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "computer science",
+   "raw": "D>B>J p=0.614 d=0.275"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>B>C p=0.628 d=0.259"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "B>C>D p=0.997 d=0.995"
+  },
+  {
+   "gold": "D",
+   "pred": "A",
+   "cat": "engineering",
+   "raw": "A>D>B p=0.992 d=0.985"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>H>J p=1.000 d=1.000"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "D>B>H p=1.000 d=1.000"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "D>C>B p=0.568 d=0.271"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "biology",
+   "raw": "E>D>B p=0.979 d=0.961"
+  },
+  {
+   "gold": "G",
+   "pred": "J",
+   "cat": "computer science",
+   "raw": "J>D>H p=0.960 d=0.929"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "computer science",
+   "raw": "D>E>H p=0.494 d=0.020"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "other",
+   "raw": "G>H>D p=0.466 d=0.072"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "philosophy",
+   "raw": "B>D>H p=0.695 d=0.391"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>C>G p=0.972 d=0.949"
+  },
+  {
+   "gold": "E",
+   "pred": "C",
+   "cat": "business",
+   "raw": "C>D>B p=0.835 d=0.674"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>A>C p=0.991 d=0.987"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "philosophy",
+   "raw": "D>J>C p=0.750 d=0.611"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>B>C p=0.343 d=0.001"
+  },
+  {
+   "gold": "F",
+   "pred": "H",
+   "cat": "math",
+   "raw": "H>J>I p=0.325 d=0.053"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>B>C p=0.992 d=0.988"
+  },
+  {
+   "gold": "I",
+   "pred": "C",
+   "cat": "economics",
+   "raw": "C>B>J p=0.988 d=0.981"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "B>D>C p=0.969 d=0.937"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "computer science",
+   "raw": "D>B>E p=0.551 d=0.398"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>B>C p=0.469 d=0.202"
+  },
+  {
+   "gold": "E",
+   "pred": "J",
+   "cat": "math",
+   "raw": "J>B>A p=0.571 d=0.391"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>D>C p=0.582 d=0.250"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>J>A p=0.837 d=0.738"
+  },
+  {
+   "gold": "A",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>D>H p=0.503 d=0.072"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "computer science",
+   "raw": "H>D>B p=0.986 d=0.974"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>C>A p=0.998 d=0.996"
+  },
+  {
+   "gold": "E",
+   "pred": "H",
+   "cat": "math",
+   "raw": "H>D>B p=0.999 d=0.999"
+  },
+  {
+   "gold": "D",
+   "pred": "C",
+   "cat": "math",
+   "raw": "C>D>J p=0.695 d=0.433"
+  },
+  {
+   "gold": "E",
+   "pred": "H",
+   "cat": "other",
+   "raw": "H>D>E p=0.957 d=0.932"
+  },
+  {
+   "gold": "D",
+   "pred": "A",
+   "cat": "biology",
+   "raw": "A>D>F p=0.824 d=0.681"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "health",
+   "raw": "D>H>C p=0.519 d=0.105"
+  },
+  {
+   "gold": "H",
+   "pred": "J",
+   "cat": "law",
+   "raw": "J>D>F p=0.999 d=0.999"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>C p=0.574 d=0.370"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>D>C p=0.989 d=0.983"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>B>C p=0.601 d=0.321"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "biology",
+   "raw": "F>D>J p=1.000 d=1.000"
+  },
+  {
+   "gold": "D",
+   "pred": "C",
+   "cat": "physics",
+   "raw": "C>B>D p=0.934 d=0.886"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "B>D>J p=0.570 d=0.316"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>J>C p=0.855 d=0.751"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "chemistry",
+   "raw": "E>D>J p=0.916 d=0.842"
+  },
+  {
+   "gold": "F",
+   "pred": "H",
+   "cat": "economics",
+   "raw": "H>F>D p=0.588 d=0.312"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "B>C>A p=0.973 d=0.960"
+  },
+  {
+   "gold": "C",
+   "pred": "F",
+   "cat": "biology",
+   "raw": "F>J>D p=0.997 d=0.995"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "physics",
+   "raw": "E>D>B p=0.676 d=0.425"
+  },
+  {
+   "gold": "E",
+   "pred": "G",
+   "cat": "law",
+   "raw": "G>D>J p=0.968 d=0.953"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>B>C p=0.993 d=0.987"
+  },
+  {
+   "gold": "A",
+   "pred": "F",
+   "cat": "other",
+   "raw": "F>J>D p=0.390 d=0.136"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>C>B p=0.735 d=0.509"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>C>B p=0.950 d=0.918"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>C>B p=0.989 d=0.983"
+  },
+  {
+   "gold": "A",
+   "pred": "F",
+   "cat": "biology",
+   "raw": "F>D>B p=0.821 d=0.657"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>H>J p=0.970 d=0.942"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "biology",
+   "raw": "G>C>B p=0.918 d=0.849"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "business",
+   "raw": "J>D>H p=0.935 d=0.871"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "health",
+   "raw": "D>C>B p=0.997 d=0.995"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "history",
+   "raw": "B>D>J p=0.997 d=0.995"
+  },
+  {
+   "gold": "H",
+   "pred": "B",
+   "cat": "law",
+   "raw": "B>D>F p=0.963 d=0.927"
+  },
+  {
+   "gold": "B",
+   "pred": "J",
+   "cat": "engineering",
+   "raw": "J>B>D p=0.980 d=0.969"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "health",
+   "raw": "B>D>C p=0.877 d=0.786"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>B>H p=0.705 d=0.522"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "physics",
+   "raw": "J>D>E p=0.869 d=0.746"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>J>C p=0.562 d=0.308"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>A p=0.594 d=0.314"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "computer science",
+   "raw": "D>H>B p=0.984 d=0.978"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>J>H p=0.508 d=0.018"
+  },
+  {
+   "gold": "E",
+   "pred": "J",
+   "cat": "physics",
+   "raw": "J>D>B p=0.787 d=0.607"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>G>F p=0.283 d=0.036"
+  },
+  {
+   "gold": "E",
+   "pred": "C",
+   "cat": "math",
+   "raw": "C>D>B p=1.000 d=1.000"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>J>B p=0.480 d=0.218"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "other",
+   "raw": "B>D>H p=0.771 d=0.563"
+  },
+  {
+   "gold": "A",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "B>D>C p=0.586 d=0.272"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>B>J p=0.796 d=0.715"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "psychology",
+   "raw": "B>D>C p=1.000 d=1.000"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>C>B p=0.996 d=0.994"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "philosophy",
+   "raw": "D>B>F p=0.980 d=0.968"
+  },
+  {
+   "gold": "A",
+   "pred": "B",
+   "cat": "psychology",
+   "raw": "B>J>A p=0.514 d=0.325"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>H>B p=0.834 d=0.683"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>B>C p=0.918 d=0.877"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>B>J p=0.688 d=0.480"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>B>C p=0.949 d=0.921"
+  },
+  {
+   "gold": "I",
+   "pred": "E",
+   "cat": "chemistry",
+   "raw": "E>D>J p=0.975 d=0.955"
+  },
+  {
+   "gold": "A",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "B>F>D p=0.461 d=0.084"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "business",
+   "raw": "J>B>D p=0.364 d=0.064"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "psychology",
+   "raw": "F>D>C p=0.998 d=0.997"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>G>J p=1.000 d=1.000"
+  },
+  {
+   "gold": "G",
+   "pred": "E",
+   "cat": "business",
+   "raw": "E>G>D p=0.899 d=0.839"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "computer science",
+   "raw": "D>B>A p=0.674 d=0.499"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>H p=0.572 d=0.394"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>B>J p=0.487 d=0.051"
+  },
+  {
+   "gold": "E",
+   "pred": "F",
+   "cat": "biology",
+   "raw": "F>E>D p=0.998 d=0.996"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>B>J p=0.992 d=0.987"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "B>A>D p=0.999 d=0.999"
+  },
+  {
+   "gold": "A",
+   "pred": "B",
+   "cat": "business",
+   "raw": "B>D>C p=0.638 d=0.437"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "computer science",
+   "raw": "D>C>H p=0.916 d=0.885"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>A>D p=0.966 d=0.939"
+  },
+  {
+   "gold": "D",
+   "pred": "A",
+   "cat": "chemistry",
+   "raw": "A>D>J p=0.517 d=0.165"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>H>C p=0.998 d=0.998"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "health",
+   "raw": "G>J>D p=0.977 d=0.962"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>C>B p=0.876 d=0.780"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>B>H p=0.983 d=0.971"
+  },
+  {
+   "gold": "B",
+   "pred": "H",
+   "cat": "physics",
+   "raw": "H>D>B p=0.764 d=0.642"
+  },
+  {
+   "gold": "B",
+   "pred": "C",
+   "cat": "physics",
+   "raw": "C>D>H p=0.432 d=0.128"
+  },
+  {
+   "gold": "A",
+   "pred": "H",
+   "cat": "psychology",
+   "raw": "H>A>D p=0.952 d=0.919"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>B>E p=0.849 d=0.808"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>J>B p=0.719 d=0.586"
+  },
+  {
+   "gold": "I",
+   "pred": "J",
+   "cat": "law",
+   "raw": "J>D>C p=0.914 d=0.833"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>F>C p=0.401 d=0.054"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>H p=0.459 d=0.163"
+  },
+  {
+   "gold": "A",
+   "pred": "B",
+   "cat": "other",
+   "raw": "B>C>D p=0.952 d=0.910"
+  },
+  {
+   "gold": "H",
+   "pred": "C",
+   "cat": "chemistry",
+   "raw": "C>D>H p=0.666 d=0.430"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "history",
+   "raw": "B>J>D p=0.471 d=0.054"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>H>F p=0.717 d=0.562"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>J>H p=0.978 d=0.961"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>B>J p=0.856 d=0.764"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "math",
+   "raw": "I>D>J p=0.984 d=0.975"
+  },
+  {
+   "gold": "A",
+   "pred": "J",
+   "cat": "chemistry",
+   "raw": "J>D>B p=0.933 d=0.866"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>B>H p=0.657 d=0.494"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>A>B p=0.859 d=0.786"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>B>C p=0.609 d=0.396"
+  },
+  {
+   "gold": "F",
+   "pred": "H",
+   "cat": "computer science",
+   "raw": "H>D>J p=0.518 d=0.133"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>B>C p=0.975 d=0.961"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>B>J p=0.851 d=0.708"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>B>C p=0.567 d=0.377"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "philosophy",
+   "raw": "B>A>D p=0.818 d=0.674"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "health",
+   "raw": "D>B>E p=0.958 d=0.932"
+  },
+  {
+   "gold": "I",
+   "pred": "J",
+   "cat": "chemistry",
+   "raw": "J>D>H p=0.617 d=0.317"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>E>J p=0.718 d=0.543"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>D>J p=0.942 d=0.911"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "chemistry",
+   "raw": "C>B>D p=0.798 d=0.627"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>C>D p=0.891 d=0.813"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>B>C p=0.989 d=0.981"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "engineering",
+   "raw": "C>D>F p=0.499 d=0.265"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>B>J p=0.944 d=0.910"
+  },
+  {
+   "gold": "F",
+   "pred": "B",
+   "cat": "computer science",
+   "raw": "B>D>J p=0.453 d=0.178"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>F>H p=0.996 d=0.994"
+  },
+  {
+   "gold": "B",
+   "pred": "J",
+   "cat": "business",
+   "raw": "J>B>D p=0.679 d=0.364"
+  },
+  {
+   "gold": "A",
+   "pred": "C",
+   "cat": "physics",
+   "raw": "C>B>D p=0.840 d=0.700"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>A>J p=0.453 d=0.182"
+  },
+  {
+   "gold": "H",
+   "pred": "J",
+   "cat": "law",
+   "raw": "J>D>H p=0.999 d=0.998"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>G>B p=0.660 d=0.442"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "computer science",
+   "raw": "D>A>B p=0.896 d=0.850"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>C>H p=0.768 d=0.622"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>B>C p=0.800 d=0.610"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "B>D>J p=0.485 d=0.107"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "philosophy",
+   "raw": "B>D>F p=0.602 d=0.225"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "B>C>H p=0.450 d=0.037"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "economics",
+   "raw": "C>B>D p=0.941 d=0.909"
+  },
+  {
+   "gold": "E",
+   "pred": "H",
+   "cat": "math",
+   "raw": "H>D>B p=0.561 d=0.166"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "computer science",
+   "raw": "J>G>D p=0.724 d=0.454"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "philosophy",
+   "raw": "B>H>D p=0.579 d=0.202"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>E>C p=0.850 d=0.751"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "B>D>A p=0.999 d=0.998"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "health",
+   "raw": "D>J>B p=0.982 d=0.973"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>B>J p=0.491 d=0.072"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>D>F p=0.839 d=0.679"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "B>D>C p=0.926 d=0.856"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "economics",
+   "raw": "A>B>D p=0.792 d=0.649"
+  },
+  {
+   "gold": "D",
+   "pred": "H",
+   "cat": "computer science",
+   "raw": "H>D>J p=0.976 d=0.956"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>C p=0.985 d=0.976"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>F>A p=1.000 d=0.999"
+  },
+  {
+   "gold": "B",
+   "pred": "C",
+   "cat": "other",
+   "raw": "C>D>B p=0.727 d=0.456"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "B>H>C p=0.369 d=0.113"
+  },
+  {
+   "gold": "F",
+   "pred": "A",
+   "cat": "economics",
+   "raw": "A>D>B p=0.735 d=0.575"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>B>E p=0.998 d=0.997"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>J>B p=0.999 d=0.998"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>G>C p=0.590 d=0.323"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>C p=0.789 d=0.583"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>B>H p=0.847 d=0.742"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "D>H>J p=0.989 d=0.983"
+  },
+  {
+   "gold": "E",
+   "pred": "F",
+   "cat": "engineering",
+   "raw": "F>D>J p=0.996 d=0.994"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "D>A>H p=0.565 d=0.197"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "history",
+   "raw": "D>C>B p=0.984 d=0.972"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>J p=0.975 d=0.957"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "health",
+   "raw": "D>E>B p=0.753 d=0.522"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>B>F p=0.990 d=0.985"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "B>D>C p=0.705 d=0.457"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "math",
+   "raw": "H>E>D p=0.449 d=0.201"
+  },
+  {
+   "gold": "J",
+   "pred": "C",
+   "cat": "math",
+   "raw": "C>B>D p=0.326 d=0.023"
+  },
+  {
+   "gold": "B",
+   "pred": "H",
+   "cat": "history",
+   "raw": "H>D>J p=1.000 d=0.999"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "biology",
+   "raw": "G>D>H p=0.976 d=0.961"
+  },
+  {
+   "gold": "E",
+   "pred": "C",
+   "cat": "business",
+   "raw": "C>D>B p=0.707 d=0.436"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "health",
+   "raw": "J>D>A p=0.917 d=0.836"
+  },
+  {
+   "gold": "A",
+   "pred": "J",
+   "cat": "business",
+   "raw": "J>D>A p=0.994 d=0.989"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "law",
+   "raw": "B>D>C p=0.890 d=0.780"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>J>C p=0.926 d=0.891"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>E>B p=0.995 d=0.992"
+  },
+  {
+   "gold": "B",
+   "pred": "G",
+   "cat": "chemistry",
+   "raw": "G>D>H p=0.342 d=0.101"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "history",
+   "raw": "D>A>J p=0.889 d=0.849"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>B>C p=0.997 d=0.994"
+  },
+  {
+   "gold": "D",
+   "pred": "H",
+   "cat": "chemistry",
+   "raw": "H>D>C p=0.726 d=0.484"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>J>G p=0.331 d=0.004"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "B>D>C p=0.934 d=0.876"
+  },
+  {
+   "gold": "H",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "B>C>D p=0.874 d=0.789"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>B>F p=0.999 d=0.999"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>B>J p=0.937 d=0.914"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>A>B p=0.622 d=0.259"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "engineering",
+   "raw": "C>B>D p=0.877 d=0.775"
+  },
+  {
+   "gold": "G",
+   "pred": "C",
+   "cat": "health",
+   "raw": "C>B>D p=0.969 d=0.941"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>H>B p=0.906 d=0.852"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>J p=0.912 d=0.830"
+  },
+  {
+   "gold": "I",
+   "pred": "H",
+   "cat": "economics",
+   "raw": "H>D>J p=0.966 d=0.936"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>J>B p=0.794 d=0.700"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>B>J p=0.803 d=0.695"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>J>A p=0.942 d=0.895"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "philosophy",
+   "raw": "C>D>J p=0.547 d=0.380"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>H>G p=0.874 d=0.818"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>C p=0.997 d=0.994"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>B>C p=0.617 d=0.243"
+  },
+  {
+   "gold": "B",
+   "pred": "E",
+   "cat": "math",
+   "raw": "E>D>B p=0.403 d=0.168"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>G>B p=0.352 d=0.002"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>E>C p=0.875 d=0.813"
+  },
+  {
+   "gold": "A",
+   "pred": "J",
+   "cat": "philosophy",
+   "raw": "J>D>A p=0.993 d=0.986"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>B>C p=0.567 d=0.224"
+  },
+  {
+   "gold": "H",
+   "pred": "B",
+   "cat": "other",
+   "raw": "B>D>J p=0.641 d=0.365"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>J>E p=0.334 d=0.114"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "D>C>J p=0.721 d=0.465"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>C>B p=0.549 d=0.163"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>B>H p=0.963 d=0.933"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>J>B p=0.330 d=0.095"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "B>G>D p=0.545 d=0.328"
+  },
+  {
+   "gold": "G",
+   "pred": "E",
+   "cat": "health",
+   "raw": "E>D>A p=0.553 d=0.242"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "B>H>D p=0.804 d=0.636"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "B>D>J p=0.982 d=0.966"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>D>C p=0.565 d=0.151"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "D>J>E p=0.990 d=0.981"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>B>C p=1.000 d=1.000"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>B>J p=0.483 d=0.058"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>C p=0.613 d=0.253"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "chemistry",
+   "raw": "H>D>B p=0.959 d=0.919"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>F>G p=0.751 d=0.617"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>B>A p=0.529 d=0.278"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>A>C p=0.937 d=0.886"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>C>B p=0.657 d=0.354"
+  },
+  {
+   "gold": "F",
+   "pred": "B",
+   "cat": "other",
+   "raw": "B>D>C p=0.608 d=0.377"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>J p=0.801 d=0.726"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "psychology",
+   "raw": "C>D>J p=0.697 d=0.401"
+  },
+  {
+   "gold": "I",
+   "pred": "B",
+   "cat": "business",
+   "raw": "B>A>J p=0.999 d=0.999"
+  },
+  {
+   "gold": "I",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "B>D>J p=0.973 d=0.952"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>B>H p=0.999 d=0.999"
+  },
+  {
+   "gold": "J",
+   "pred": "H",
+   "cat": "physics",
+   "raw": "H>D>J p=0.598 d=0.290"
+  },
+  {
+   "gold": "A",
+   "pred": "C",
+   "cat": "biology",
+   "raw": "C>D>B p=0.971 d=0.943"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "B>D>J p=0.997 d=0.994"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "other",
+   "raw": "B>D>A p=0.468 d=0.013"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "physics",
+   "raw": "G>J>D p=0.660 d=0.540"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "psychology",
+   "raw": "C>D>B p=1.000 d=0.999"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>C>J p=0.563 d=0.344"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>J>E p=0.782 d=0.678"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>A>C p=0.990 d=0.986"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "business",
+   "raw": "B>D>J p=0.574 d=0.256"
+  },
+  {
+   "gold": "H",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "B>D>J p=0.992 d=0.984"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>B>C p=0.945 d=0.908"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>B>C p=0.781 d=0.584"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "math",
+   "raw": "G>D>C p=0.999 d=0.998"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>E>B p=0.864 d=0.735"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>H>C p=0.706 d=0.499"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "math",
+   "raw": "H>D>B p=0.797 d=0.621"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "B>D>A p=0.678 d=0.362"
+  },
+  {
+   "gold": "B",
+   "pred": "C",
+   "cat": "other",
+   "raw": "C>B>D p=0.823 d=0.647"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>J>H p=0.666 d=0.346"
+  },
+  {
+   "gold": "C",
+   "pred": "J",
+   "cat": "biology",
+   "raw": "J>D>G p=0.924 d=0.859"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>B>H p=0.998 d=0.996"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>B>A p=0.822 d=0.739"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>B>C p=0.512 d=0.061"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>J>C p=0.630 d=0.486"
+  },
+  {
+   "gold": "B",
+   "pred": "C",
+   "cat": "math",
+   "raw": "C>J>B p=0.827 d=0.736"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "chemistry",
+   "raw": "G>D>B p=0.717 d=0.448"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>B>F p=0.949 d=0.907"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>J>B p=0.829 d=0.679"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>J>B p=0.937 d=0.907"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>J>B p=0.710 d=0.427"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "B>D>H p=0.346 d=0.029"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "business",
+   "raw": "B>D>J p=0.997 d=0.995"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>H>J p=0.829 d=0.713"
+  },
+  {
+   "gold": "D",
+   "pred": "J",
+   "cat": "law",
+   "raw": "J>D>H p=0.977 d=0.955"
+  },
+  {
+   "gold": "F",
+   "pred": "H",
+   "cat": "business",
+   "raw": "H>D>B p=0.629 d=0.305"
+  },
+  {
+   "gold": "I",
+   "pred": "A",
+   "cat": "math",
+   "raw": "A>D>J p=0.403 d=0.113"
+  },
+  {
+   "gold": "C",
+   "pred": "J",
+   "cat": "math",
+   "raw": "J>D>B p=0.796 d=0.676"
+  },
+  {
+   "gold": "J",
+   "pred": "C",
+   "cat": "other",
+   "raw": "C>D>J p=0.941 d=0.885"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>H>J p=0.676 d=0.368"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "math",
+   "raw": "J>B>C p=0.272 d=0.038"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "B>G>D p=0.756 d=0.542"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>J>B p=1.000 d=0.999"
+  },
+  {
+   "gold": "H",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "B>D>E p=0.595 d=0.198"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>H p=0.570 d=0.214"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>F>E p=1.000 d=1.000"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>B>H p=0.973 d=0.948"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "business",
+   "raw": "C>D>J p=0.998 d=0.995"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>B>C p=0.832 d=0.668"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>J>C p=0.386 d=0.017"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>C>B p=0.894 d=0.827"
+  },
+  {
+   "gold": "A",
+   "pred": "B",
+   "cat": "business",
+   "raw": "B>D>A p=0.941 d=0.886"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "history",
+   "raw": "D>F>A p=0.915 d=0.883"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "business",
+   "raw": "B>D>C p=0.494 d=0.194"
+  },
+  {
+   "gold": "I",
+   "pred": "G",
+   "cat": "math",
+   "raw": "G>D>J p=0.500 d=0.314"
+  },
+  {
+   "gold": "I",
+   "pred": "B",
+   "cat": "other",
+   "raw": "B>D>J p=0.481 d=0.246"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>C p=1.000 d=1.000"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>J>B p=0.794 d=0.617"
+  },
+  {
+   "gold": "J",
+   "pred": "C",
+   "cat": "math",
+   "raw": "C>D>B p=0.679 d=0.480"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>B>C p=0.493 d=0.058"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "biology",
+   "raw": "C>D>B p=0.999 d=0.999"
+  },
+  {
+   "gold": "F",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "B>D>H p=0.719 d=0.605"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>C p=0.984 d=0.970"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "law",
+   "raw": "B>D>H p=0.685 d=0.534"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "law",
+   "raw": "B>D>H p=0.900 d=0.805"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>J>B p=0.964 d=0.941"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>B>J p=0.506 d=0.067"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "business",
+   "raw": "J>D>B p=0.599 d=0.207"
+  },
+  {
+   "gold": "C",
+   "pred": "G",
+   "cat": "math",
+   "raw": "G>C>D p=0.615 d=0.309"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "math",
+   "raw": "J>C>D p=0.547 d=0.328"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "physics",
+   "raw": "J>D>F p=0.999 d=0.999"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "B>D>A p=0.999 d=0.999"
+  },
+  {
+   "gold": "F",
+   "pred": "J",
+   "cat": "engineering",
+   "raw": "J>D>B p=0.864 d=0.745"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "economics",
+   "raw": "H>J>D p=0.410 d=0.128"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "D>A>B p=0.999 d=0.998"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>B>C p=0.926 d=0.852"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "law",
+   "raw": "J>D>H p=0.997 d=0.994"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "other",
+   "raw": "G>D>C p=0.694 d=0.458"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>H>F p=0.532 d=0.074"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "computer science",
+   "raw": "D>J>H p=1.000 d=1.000"
+  },
+  {
+   "gold": "C",
+   "pred": "J",
+   "cat": "math",
+   "raw": "J>C>D p=0.778 d=0.564"
+  },
+  {
+   "gold": "I",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "B>D>C p=0.718 d=0.488"
+  },
+  {
+   "gold": "B",
+   "pred": "C",
+   "cat": "law",
+   "raw": "C>D>B p=0.991 d=0.982"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>C>B p=0.924 d=0.877"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "other",
+   "raw": "B>D>A p=1.000 d=1.000"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>G>F p=0.947 d=0.914"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>F p=0.655 d=0.374"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "health",
+   "raw": "D>C>H p=1.000 d=1.000"
+  },
+  {
+   "gold": "I",
+   "pred": "F",
+   "cat": "math",
+   "raw": "F>D>H p=0.979 d=0.965"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>B>C p=0.743 d=0.593"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "D>B>C p=0.740 d=0.502"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "health",
+   "raw": "B>D>A p=0.871 d=0.801"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "history",
+   "raw": "D>E>B p=0.663 d=0.472"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "B>J>D p=0.961 d=0.927"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>B>J p=0.824 d=0.649"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>J>B p=0.450 d=0.006"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "business",
+   "raw": "H>C>B p=0.865 d=0.807"
+  },
+  {
+   "gold": "A",
+   "pred": "B",
+   "cat": "law",
+   "raw": "B>D>H p=0.420 d=0.025"
+  },
+  {
+   "gold": "I",
+   "pred": "C",
+   "cat": "law",
+   "raw": "C>D>E p=0.369 d=0.117"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "biology",
+   "raw": "G>D>J p=0.992 d=0.988"
+  },
+  {
+   "gold": "G",
+   "pred": "F",
+   "cat": "economics",
+   "raw": "F>D>J p=0.965 d=0.947"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>C>B p=0.921 d=0.884"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>D>C p=0.578 d=0.390"
+  },
+  {
+   "gold": "E",
+   "pred": "J",
+   "cat": "law",
+   "raw": "J>D>H p=0.952 d=0.905"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>B>A p=0.884 d=0.802"
+  },
+  {
+   "gold": "G",
+   "pred": "J",
+   "cat": "physics",
+   "raw": "J>H>D p=0.617 d=0.404"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "D>E>B p=0.913 d=0.852"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>C>B p=0.929 d=0.861"
+  },
+  {
+   "gold": "I",
+   "pred": "B",
+   "cat": "law",
+   "raw": "B>D>A p=0.816 d=0.638"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "math",
+   "raw": "F>D>J p=1.000 d=1.000"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>B>C p=0.339 d=0.001"
+  },
+  {
+   "gold": "E",
+   "pred": "C",
+   "cat": "engineering",
+   "raw": "C>B>D p=0.358 d=0.082"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>B>J p=0.945 d=0.897"
+  },
+  {
+   "gold": "I",
+   "pred": "B",
+   "cat": "business",
+   "raw": "B>D>J p=0.910 d=0.822"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>J>F p=0.605 d=0.430"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "other",
+   "raw": "B>G>D p=0.754 d=0.587"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>J>B p=0.999 d=0.998"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "law",
+   "raw": "J>D>B p=0.975 d=0.957"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>B>C p=0.567 d=0.178"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "business",
+   "raw": "B>D>J p=0.584 d=0.182"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "math",
+   "raw": "H>D>J p=0.470 d=0.107"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "engineering",
+   "raw": "C>D>B p=0.585 d=0.319"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>H>J p=0.625 d=0.461"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "philosophy",
+   "raw": "B>D>C p=0.975 d=0.953"
+  },
+  {
+   "gold": "J",
+   "pred": "C",
+   "cat": "law",
+   "raw": "C>D>J p=0.987 d=0.975"
+  },
+  {
+   "gold": "H",
+   "pred": "C",
+   "cat": "business",
+   "raw": "C>D>B p=0.468 d=0.168"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>F>E p=0.531 d=0.209"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>J>C p=0.920 d=0.851"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "biology",
+   "raw": "B>D>A p=0.942 d=0.909"
+  },
+  {
+   "gold": "D",
+   "pred": "A",
+   "cat": "biology",
+   "raw": "A>B>D p=0.837 d=0.696"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "philosophy",
+   "raw": "B>D>A p=0.898 d=0.811"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "history",
+   "raw": "B>D>C p=1.000 d=1.000"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "business",
+   "raw": "B>D>A p=0.706 d=0.469"
+  },
+  {
+   "gold": "G",
+   "pred": "F",
+   "cat": "law",
+   "raw": "F>D>B p=0.923 d=0.850"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>B>H p=0.968 d=0.936"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "philosophy",
+   "raw": "D>B>G p=0.549 d=0.260"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>B>A p=0.994 d=0.992"
+  },
+  {
+   "gold": "G",
+   "pred": "J",
+   "cat": "law",
+   "raw": "J>D>B p=0.993 d=0.988"
+  },
+  {
+   "gold": "A",
+   "pred": "H",
+   "cat": "law",
+   "raw": "H>D>C p=0.889 d=0.795"
+  },
+  {
+   "gold": "A",
+   "pred": "J",
+   "cat": "chemistry",
+   "raw": "J>B>G p=0.577 d=0.265"
+  },
+  {
+   "gold": "I",
+   "pred": "A",
+   "cat": "math",
+   "raw": "A>J>D p=0.454 d=0.146"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>J>F p=0.970 d=0.957"
+  },
+  {
+   "gold": "H",
+   "pred": "C",
+   "cat": "chemistry",
+   "raw": "C>D>B p=0.994 d=0.989"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "D>F>J p=0.962 d=0.924"
+  },
+  {
+   "gold": "H",
+   "pred": "C",
+   "cat": "engineering",
+   "raw": "C>H>D p=0.864 d=0.796"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>D>J p=0.999 d=0.998"
+  },
+  {
+   "gold": "A",
+   "pred": "H",
+   "cat": "physics",
+   "raw": "H>D>B p=0.993 d=0.987"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "math",
+   "raw": "C>D>B p=0.890 d=0.835"
+  },
+  {
+   "gold": "H",
+   "pred": "J",
+   "cat": "computer science",
+   "raw": "J>D>A p=0.436 d=0.113"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>C>A p=0.721 d=0.613"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "physics",
+   "raw": "C>A>D p=0.940 d=0.885"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "psychology",
+   "raw": "C>D>A p=0.988 d=0.979"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>B>C p=0.876 d=0.779"
+  },
+  {
+   "gold": "B",
+   "pred": "H",
+   "cat": "law",
+   "raw": "H>D>J p=0.946 d=0.901"
+  },
+  {
+   "gold": "I",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "B>D>C p=0.954 d=0.916"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>H>F p=0.885 d=0.837"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "engineering",
+   "raw": "J>D>B p=0.951 d=0.905"
+  },
+  {
+   "gold": "A",
+   "pred": "B",
+   "cat": "philosophy",
+   "raw": "B>C>D p=0.906 d=0.860"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>F>J p=0.996 d=0.995"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>C>B p=0.722 d=0.446"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>B>A p=0.945 d=0.898"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "B>D>C p=0.575 d=0.349"
+  },
+  {
+   "gold": "B",
+   "pred": "J",
+   "cat": "physics",
+   "raw": "J>D>G p=0.539 d=0.164"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>E>F p=0.942 d=0.919"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>C>J p=0.950 d=0.904"
+  },
+  {
+   "gold": "H",
+   "pred": "B",
+   "cat": "other",
+   "raw": "B>C>D p=0.837 d=0.680"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "history",
+   "raw": "B>D>H p=0.553 d=0.283"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "biology",
+   "raw": "J>D>F p=0.992 d=0.987"
+  },
+  {
+   "gold": "A",
+   "pred": "J",
+   "cat": "engineering",
+   "raw": "J>D>B p=0.951 d=0.903"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>B>J p=0.479 d=0.156"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "B>D>E p=0.988 d=0.982"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>H>B p=0.811 d=0.660"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "history",
+   "raw": "B>D>C p=0.625 d=0.290"
+  },
+  {
+   "gold": "H",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>A>H p=0.281 d=0.051"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>A>B p=0.867 d=0.781"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "computer science",
+   "raw": "A>D>B p=0.863 d=0.750"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>H>B p=0.684 d=0.388"
+  },
+  {
+   "gold": "F",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "B>D>A p=0.372 d=0.022"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>B>A p=0.876 d=0.822"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>H>J p=0.572 d=0.398"
+  },
+  {
+   "gold": "G",
+   "pred": "A",
+   "cat": "math",
+   "raw": "A>B>C p=0.464 d=0.179"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "math",
+   "raw": "B>F>D p=0.739 d=0.561"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>E>H p=0.924 d=0.877"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "computer science",
+   "raw": "C>D>B p=1.000 d=0.999"
+  },
+  {
+   "gold": "J",
+   "pred": "H",
+   "cat": "chemistry",
+   "raw": "H>D>B p=0.401 d=0.008"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "other",
+   "raw": "H>D>J p=0.485 d=0.109"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "D>J>H p=0.866 d=0.736"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "other",
+   "raw": "B>D>C p=0.991 d=0.984"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "biology",
+   "raw": "A>D>B p=0.824 d=0.658"
+  },
+  {
+   "gold": "E",
+   "pred": "F",
+   "cat": "law",
+   "raw": "F>D>G p=0.985 d=0.973"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "D>A>F p=0.993 d=0.987"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>A>B p=0.444 d=0.064"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "B>D>C p=1.000 d=1.000"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>B>F p=0.516 d=0.076"
+  },
+  {
+   "gold": "A",
+   "pred": "F",
+   "cat": "engineering",
+   "raw": "F>D>B p=0.997 d=0.995"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>C>B p=0.758 d=0.518"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "B>D>C p=0.731 d=0.470"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "D>B>C p=0.999 d=0.999"
+  },
+  {
+   "gold": "A",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "B>D>G p=0.903 d=0.852"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "other",
+   "raw": "D>J>H p=0.657 d=0.501"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "B>D>J p=0.915 d=0.846"
+  },
+  {
+   "gold": "J",
+   "pred": "G",
+   "cat": "history",
+   "raw": "G>C>D p=0.863 d=0.779"
+  },
+  {
+   "gold": "D",
+   "pred": "A",
+   "cat": "health",
+   "raw": "A>D>J p=0.579 d=0.363"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>E>F p=0.506 d=0.042"
+  },
+  {
+   "gold": "G",
+   "pred": "A",
+   "cat": "math",
+   "raw": "A>D>J p=0.399 d=0.116"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "other",
+   "raw": "B>D>H p=0.607 d=0.226"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>H p=0.874 d=0.779"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "business",
+   "raw": "D>J>F p=0.995 d=0.991"
+  },
+  {
+   "gold": "C",
+   "pred": "J",
+   "cat": "philosophy",
+   "raw": "J>D>A p=1.000 d=0.999"
+  },
+  {
+   "gold": "J",
+   "pred": "C",
+   "cat": "math",
+   "raw": "C>J>D p=0.644 d=0.520"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "D>B>A p=0.665 d=0.574"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "law",
+   "raw": "D>J>B p=0.991 d=0.984"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "engineering",
+   "raw": "G>D>J p=0.999 d=0.999"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "B>D>A p=0.746 d=0.518"
+  },
+  {
+   "gold": "H",
+   "pred": "B",
+   "cat": "psychology",
+   "raw": "B>D>H p=0.716 d=0.495"
+  },
+  {
+   "gold": "E",
+   "pred": "C",
+   "cat": "other",
+   "raw": "C>B>F p=0.925 d=0.880"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>H>F p=0.982 d=0.965"
+  },
+  {
+   "gold": "I",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "B>D>H p=0.402 d=0.123"
+  },
+  {
+   "gold": "A",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "B>D>C p=0.584 d=0.240"
+  },
+  {
+   "gold": "D",
+   "pred": "J",
+   "cat": "physics",
+   "raw": "J>D>G p=0.707 d=0.417"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "economics",
+   "raw": "A>D>B p=1.000 d=0.999"
+  },
+  {
+   "gold": "A",
+   "pred": "G",
+   "cat": "economics",
+   "raw": "G>D>F p=0.990 d=0.983"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "math",
+   "raw": "D>B>J p=0.759 d=0.528"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "health",
+   "raw": "D>H>F p=0.477 d=0.108"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "psychology",
+   "raw": "F>A>D p=0.853 d=0.749"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "biology",
+   "raw": "B>D>H p=0.611 d=0.320"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "biology",
+   "raw": "B>A>D p=0.495 d=0.154"
+  },
+  {
+   "gold": "C",
+   "pred": "J",
+   "cat": "math",
+   "raw": "J>D>B p=0.543 d=0.207"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "business",
+   "raw": "J>H>D p=0.720 d=0.590"
+  },
+  {
+   "gold": "H",
+   "pred": "C",
+   "cat": "engineering",
+   "raw": "C>B>A p=0.655 d=0.434"
+  },
+  {
+   "gold": "A",
+   "pred": "F",
+   "cat": "physics",
+   "raw": "F>B>D p=0.959 d=0.932"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "D>B>C p=0.966 d=0.942"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "math",
+   "raw": "A>J>B p=0.571 d=0.394"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>B>E p=0.992 d=0.987"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>C>B p=0.941 d=0.919"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "health",
+   "raw": "D>E>A p=0.971 d=0.945"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>B>C p=0.767 d=0.541"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "D>B>C p=0.768 d=0.629"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "D>J>E p=0.973 d=0.959"
+  },
+  {
+   "gold": "I",
+   "pred": "H",
+   "cat": "chemistry",
+   "raw": "H>D>J p=1.000 d=1.000"
+  }
+ ]
+}

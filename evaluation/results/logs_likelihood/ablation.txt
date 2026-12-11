@@ -1,0 +1,20 @@
+Ablation on 865 held-out questions
+
+Base             86/865    9.94%  [8.12, 12.12]
+Base + SFT      123/865   14.22%  [12.05, 16.71]
+Base + CPT      159/865   18.38%  [15.94, 21.10]
+CPT + SFT       139/865   16.07%  [13.77, 18.67]
+
+Pairwise, two-sided exact McNemar on discordant pairs
+Base vs Base + SFT                +4.28 pp   b=62 c=99   p=0.0044  significant
+Base vs Base + CPT                +8.44 pp   b=62 c=135   p=0.0000  significant
+Base vs CPT + SFT                 +6.13 pp   b=51 c=104   p=0.0000  significant
+Base + SFT vs Base + CPT          +4.16 pp   b=66 c=102   p=0.0068  significant
+Base + SFT vs CPT + SFT           +1.85 pp   b=15 c=31   p=0.0259  significant
+Base + CPT vs CPT + SFT           -2.31 pp   b=103 c=83   p=0.1634
+
+Attributable to each stage, percentage points
+SFT on the base model        +4.28
+CPT on the base model        +8.44
+SFT on top of CPT            -2.31
+CPT on top of SFT            +1.85

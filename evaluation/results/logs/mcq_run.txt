@@ -1,0 +1,85 @@
+[data] 865 distinct questions (0 record(s) with no parseable gold letter)
+[data] gold letter distribution: {'A': 88, 'B': 105, 'C': 103, 'D': 92, 'E': 86, 'F': 68, 'G': 99, 'H': 75, 'I': 72, 'J': 77}
+[data] random-guess baseline: 10.0%
+[model] /workspace/atsbaha_tigrinya/checkpoints/sft_v1/final
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]Loading weights:  36%|███▋      | 753/2076 [00:00<00:01, 1108.31it/s]Loading weights:  42%|████▏     | 864/2076 [00:00<00:01, 1082.05it/s]Loading weights:  47%|████▋     | 968/2076 [00:00<00:01, 1071.39it/s]Loading weights:  52%|█████▏    | 1072/2076 [00:00<00:00, 1064.06it/s]Loading weights:  57%|█████▋    | 1180/2076 [00:01<00:00, 1045.66it/s]Loading weights:  62%|██████▏   | 1282/2076 [00:01<00:00, 999.98it/s] Loading weights:  66%|██████▋   | 1380/2076 [00:01<00:00, 965.64it/s]Loading weights: 100%|██████████| 2076/2076 [00:01<00:00, 1456.09it/s]
+  [eval] 16/865  acc so far 31.2%
+  [eval] 32/865  acc so far 31.2%
+  [eval] 48/865  acc so far 31.2%
+  [eval] 64/865  acc so far 35.9%
+  [eval] 80/865  acc so far 40.0%
+  [eval] 96/865  acc so far 38.5%
+  [eval] 112/865  acc so far 36.6%
+  [eval] 128/865  acc so far 35.9%
+  [eval] 144/865  acc so far 34.7%
+  [eval] 160/865  acc so far 34.4%
+  [eval] 176/865  acc so far 34.7%
+  [eval] 192/865  acc so far 33.9%
+  [eval] 208/865  acc so far 32.7%
+  [eval] 224/865  acc so far 32.6%
+  [eval] 240/865  acc so far 32.9%
+  [eval] 256/865  acc so far 33.2%
+  [eval] 272/865  acc so far 33.8%
+  [eval] 288/865  acc so far 34.0%
+  [eval] 304/865  acc so far 34.5%
+  [eval] 320/865  acc so far 35.6%
+  [eval] 336/865  acc so far 35.1%
+  [eval] 352/865  acc so far 35.8%
+  [eval] 368/865  acc so far 36.4%
+  [eval] 384/865  acc so far 36.7%
+  [eval] 400/865  acc so far 37.2%
+  [eval] 416/865  acc so far 36.8%
+  [eval] 432/865  acc so far 36.6%
+  [eval] 448/865  acc so far 36.6%
+  [eval] 464/865  acc so far 36.4%
+  [eval] 480/865  acc so far 37.1%
+  [eval] 496/865  acc so far 37.1%
+  [eval] 512/865  acc so far 37.3%
+  [eval] 528/865  acc so far 37.3%
+  [eval] 544/865  acc so far 37.5%
+  [eval] 560/865  acc so far 37.3%
+  [eval] 576/865  acc so far 37.3%
+  [eval] 592/865  acc so far 37.7%
+  [eval] 608/865  acc so far 37.7%
+  [eval] 624/865  acc so far 37.8%
+  [eval] 640/865  acc so far 38.1%
+  [eval] 656/865  acc so far 38.1%
+  [eval] 672/865  acc so far 38.1%
+  [eval] 688/865  acc so far 38.2%
+  [eval] 704/865  acc so far 38.1%
+  [eval] 720/865  acc so far 38.6%
+  [eval] 736/865  acc so far 38.7%
+  [eval] 752/865  acc so far 38.4%
+  [eval] 768/865  acc so far 37.9%
+  [eval] 784/865  acc so far 37.5%
+  [eval] 800/865  acc so far 37.9%
+  [eval] 816/865  acc so far 37.9%
+  [eval] 832/865  acc so far 37.6%
+  [eval] 848/865  acc so far 37.4%
+  [eval] 864/865  acc so far 37.3%
+  [eval] 865/865  acc so far 37.2%
+
+============================================================
+  correct              : 322 / 865
+  ACCURACY             : 37.23%  +/- 3.22 pp
+  random baseline      : 10.0%
+  unparseable outputs  : 0 (0.0%)  <- counted as wrong
+============================================================
+
+  by category (>=10 items only; smaller strata not reportable):
+    math                           40/125     32.0%
+    physics                        39/94      41.5%
+    law                            22/89      24.7%
+    chemistry                      32/83      38.6%
+    engineering                    37/75      49.3%
+    business                       28/72      38.9%
+    economics                      25/66      37.9%
+    other                          13/60      21.7%
+    biology                        32/53      60.4%
+    psychology                     21/41      51.2%
+    health                         14/35      40.0%
+    computer science               13/29      44.8%
+    philosophy                      5/24      20.8%
+    history                         1/19       5.3%
+
+[out] /workspace/atsbaha_tigrinya/logs/mcq_accuracy.json

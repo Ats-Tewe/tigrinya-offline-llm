@@ -1,0 +1,5202 @@
+{
+ "model": "google/gemma-4-E4B-it",
+ "testset": "/workspace/atsbaha_tigrinya/sft_data/eval/mcq_split/mcq_test_heldout.jsonl",
+ "n_questions": 865,
+ "n_correct": 1,
+ "accuracy": 0.0012,
+ "ci95_pp": 0.23,
+ "random_baseline": 10.0,
+ "unparseable": 852,
+ "predictions": [
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ \"Combinatorics\""
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "ናይ He$_2$ን He$_2^+$ን"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ዝተጠየቐሉ መፍት"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ ኣብ **"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "ኣብዚ ሓሳብ ዝተሰጥዎ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ ብመሰረት ናይ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "ናይ 25ን 55ን GCD ("
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እዚ ሓሳብ እዚ ንምርኣ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እዚ ሓሳብ እዚ ንምቕራ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "law",
+   "raw": "ካብዞም ኣማራጺታት እቲ ቅ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "ናይ ሓደ ብ50 ሴንቲ ሜ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ቀጥተኛ የልቀቅ ("
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሓሳብ እዚ (ካብዞ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እዚ ሕቶ እዚ ንምርኣይ፣"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሕቶ ቀጥተኛ መረጃን (T"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "ኣብዚ ሕቶ፣ ንኣሪስቶት"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ብፊዚክስ (ሜካ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሓሳብ ብዝምልከት ዝ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ መረጃታት"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ትክክለኛው መልሲ **B)**"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እባክዎ ጥያቄውን በግልጽ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ እዚ (200"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "history",
+   "raw": "ኣብዚ ሕቶ ዝተሰጣቐሉ ኣ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "ናይ 1.75 ኢንች AISI-C"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እባክዎ ዝተጠየቀሉ ዝርዝ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "**ትክክለኝ መልስ:** **A)"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሓሳብ እዚ ኣብቲ ሕጊ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ዕብዳን ዝብል ቃል ("
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "**ትክክለ ዝመረጽካዮ ፊ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እዚ ሓሳብ እዚ ንምርኣ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓተተ እዚ ምሕላው"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓተም ዝተሰጥዎ ሕ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "history",
+   "raw": "እቲ ቅኑዕ መልሲ **B) ብቐ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "other",
+   "raw": "ናይዚ ጥራይ ዝተሰጥዎ መ"
+  },
+  {
+   "gold": "J",
+   "pred": "A",
+   "cat": "business",
+   "raw": "**ትክክለኛው መልስ: A) $"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "ናይዚ ሓበሬታ ዝተሰጥ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሕቶ እዚ የጠይቀን ካ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ እዚ ንምፍታ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "business",
+   "raw": "ናይ ምርጫ ሕቶ እዚ ንኽትረ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ትክክለኛው መልስ **I)"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ ብዛዕባ ሕጊ ንግ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሕቶ ዝተጠየቐሉ መረጃ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝተጠየቐ ጥራይ ዝተ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "business",
+   "raw": "ትክክለኛው መልስ **B)** እዩ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እዚ ሓሳብ (ምሳሌ) \"ሓ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እዚ ሓሳብ ብዛዕባ **Binary"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "ናይዚ ሕቶ ኣብቲ ጽሑፍ ዝ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ ብሕጊ (legal) ዝተ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "law",
+   "raw": "ኣብዚ ሓደ ሕጋዊ/ኣካ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ (problem) ብ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "business",
+   "raw": "**ትክክለኝ መልስ:** **F)"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሓሳብ ዝተሰጥዎ ጥ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ ብዛዕባ ናይ ንግ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "biology",
+   "raw": "**C) ናይ ነፍሲ ወከፍ ሰ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ መፍትሒ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ ብሕጊዊ (legal) ኣ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሓሳብ እዚ ብመሰረት"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "history",
+   "raw": "እዚ ሕቶ እዚ ንምርካብ፣"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "law",
+   "raw": "ኣብዚ ሕቶ ዝተሰጥዎ ዝር"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ ግዜ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሓሳብ እዚ ንምርኣ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሓሳብ እዚ ንምርኣ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ ግዜ፣"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሕቶ እዚ ንምርካብ፣"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ (chemical equilibrium problem"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "business",
+   "raw": "**ትክክለኛው መልስ:** **D)"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "biology",
+   "raw": "ኣብዚ ዝተሰጥመሉ መግለ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ \"ና"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "health",
+   "raw": "ናይዚ ሕቶ ብምርኣይ፣ እ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሓሳብ ብዝምልከት ዝ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "health",
+   "raw": "እባክዎ ዝተጠየቀሉ ሕቶ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "biology",
+   "raw": "**H**\n\n**ማብራሪያ:**\n\nተ"
+  },
+  {
+   "gold": "D",
+   "pred": "J",
+   "cat": "math",
+   "raw": "**ትክክለይ መልሲ: J) "
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "physics",
+   "raw": "**ምርኣይ፡**\n\nእዚ ሕቶ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ብዘይ ምስል (diagram)"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ ዝኾ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "math",
+   "raw": "**መፍትሔ:**\n\n**1. ከምኡ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እዚ ሓሳብ እዚ (Ethical Theory"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ እዚ ንምርካብ፣"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ (∆H)"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሓሳብ እዚ ንምምላ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "health",
+   "raw": "ትክክለኛው መልስ **B) ናብ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "math",
+   "raw": "**ትክክለኛው መልስ:**\n\n**A"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "biology",
+   "raw": "**ትክክለኛው መልስ: D**\n\n"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "economics",
+   "raw": "**ትክክለኛው መልስ:** **J)"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "business",
+   "raw": "**ምርመራ:**\n\nእዚ ሕቶ እ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "**ምርመራ:**\n\nይህ ጥያቄ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እዚ ሓሳብ ብሎጂክ (propositional"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ ብዛዕባ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓደ ጥያቄ እዩ።\n\n"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እዚ ሕቶ ኣዝዩ ስውርን "
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሓደ ሕጋዊ ጉዳይ (case"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ ዝተፈላ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "ትክክለኛው መልስ **F) EEG**"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "history",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ ጽ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "other",
+   "raw": "እባክዎ ጥያቄውን በግልጽ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሕቶ ዝተጠየቐሉ ዝም"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ብዛዕባ **የተን"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሓሳብ እዚ ንመዓል"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ ብዝምልከት ዝ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እባክዎ ጥያቄውን በግልጽ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ ንምግላጽ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "biology",
+   "raw": "ኣብዚ ሓሳብ ዘሎ ጥራይ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ መሠረ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ እዚ ኣብቲ **Functional Analysis**"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሓሳብ እዚ ንመሰረ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ንምልስካ፣ ንሕ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ቅኑዕ መልሲ **B** እዩ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "biology",
+   "raw": "ኣብቲ ዝተሰጥዎ መግለጺ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ ብሳይንስ (ቴር"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝኸበደ መከላኸሊ (The"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ ጽሑ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እባክዎ ጥያቄውን በግልጽ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ብሒሳብ (mathematical calculation"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እዚ ሓሳብ እዚ (ብዛዕ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ ናይ  liné"
+  },
+  {
+   "gold": "D",
+   "pred": "C",
+   "cat": "computer science",
+   "raw": "**ትክክለኛው መልስ: C) "
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "**ምላሽ:** D) $7.61"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እባክዎ ጥያቄውን በግልጽ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ንኽመሊስካ፣ ን"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሕቶ ብኬሚስትሪ (Gas Laws"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "law",
+   "raw": "ኣብዚ ሕቶ፣ እቲ ዝተጠቐ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "economics",
+   "raw": "ኣብቲ ዝተጠቐመ ሕቶ \"ካ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ መሠረት"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ መረጃ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ ንምፍታ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "history",
+   "raw": "እዚ ሕቶ እዚ ንምርኣይ ዝ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ንምልስካ፣ እቲ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "ካብ ዝተሰጣጡ ኣማራጺታት"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሓሳብ ብሳይንስ (ኤሌ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሓሳብ እዚ ንምርመ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "law",
+   "raw": "ናይ ኬልሰን ናይ ሕጊ "
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "ትክክለይ መልሲ **B) እቲ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሕቶ ብዛዕባ **Financial Forecasting**"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ መረጃታት"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እዚ ሕቶ ብዛዕባ **ተለዋ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ ኣብ ኢ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ መልክዕ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "ናይ መረጃታት ዝተሰጥዎ መሠ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሓሳብ እዚ ንኽንፈል"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "economics",
+   "raw": "**ትክክለይ መልሲ፡ C**\n\n"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "**ምርመራ:**\n\n1. **ቦታ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓደ ስታቲስቲካዊ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "health",
+   "raw": "ናይዚ ሕሙም ሕማም (Squamous"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "physics",
+   "raw": "**ትክክለኛው መልስ:** **J)"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ንምልስካ፣ ኩሉ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "economics",
+   "raw": "ኣብቲ ዝተጠቐመ ሕቶ፣ \""
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "ትክክለኛው መልስ **F) ኒ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "health",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ መሠረት"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ እዚ ስለ ዝተሰጠሉ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "economics",
+   "raw": "ኣብዚ ሓደ ጥራይ መልሲ ም"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ዝተጠየቐሉ መፍት"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ ግዜ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሓሳብ እዚ ንምርኣ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ ሕጋዊ (legal) ዝም"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እዚ ሓሳብ እዚ ግልጽ ኣ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "business",
+   "raw": "**ትክክለይ መልሲ፡ B) $"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "health",
+   "raw": "ትክክለኛው መልስ **G) BMI "
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሓሳብ እዚ ንምርኣ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝበዝሐ ልክዕ ዝኾነ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "biology",
+   "raw": "**ትክክለኛው መልስ:** **B)"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝተመረጽካዮ ፊደል"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሓሳባት ዝምልከት ጥራ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "**ትክክለይ መልሲ፡ B) "
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "health",
+   "raw": "እባክዎ ጥያቄውን በግልጽ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "economics",
+   "raw": "ትክክለኛው መልስ **A) ብሰ"
+  },
+  {
+   "gold": "B",
+   "pred": "F",
+   "cat": "biology",
+   "raw": "**ትክክለኛው መልስ: F)**\n\n"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "economics",
+   "raw": "**ትክክለኒ መልሲ፡ B) ("
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሕቶ ንምልስካ፣ ንዓ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ን **ቅደም ተከተል ("
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "business",
+   "raw": "**ትክክለኛው መልስ፡ B) ወ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሕቶ ምላስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "ይህ ጥያቄ የስታቲስቲክስ ("
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "**ትክክለኒ መልሲ፡ A) "
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "other",
+   "raw": "ናይዚ ሕቶ ንምርካብ፣ ን"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ንምልስካ ንኽት"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "**ትክክለኝ መልስ፡**\n\n**"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ ኣማ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "math",
+   "raw": "**ትክክለኛው መልስ:** **C)"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "ይህ ጥያቄ የካላን (Fourier Transform"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ \"ኣ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እዚ ሓሳብ እዚ ንምርኣ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "ይህ ጥያቄ የኳንተም ሜካ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እዚ ሓሳብታት ዝተሰጣዎ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓደ ፊዚክስ (Physics"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ ብሳይንስ (Physics/"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "**ምርመራ:**\n\nእዚ ሓሳ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "ኣብዚ ሕቶ ዝተጠቐመሉ መ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ መሠረት"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ ቀመር እ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "economics",
+   "raw": "ናይ እዚ ሓበሬታ ዝተሰ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሓሳብ እዚ ንምርኣ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ እዚ (question) ኣብ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓተም ብሳይንስ (thermod"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "ናይ ላፕላስ ቀመር (Laplace'"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "law",
+   "raw": "**C**\n\n**ምኽንያት:**\n\nኣ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ ግዜ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ እዚ ተኸታታሊ ("
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሕቶ እዚ የፍልጥን ("
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "health",
+   "raw": "እዚ ሓሳብ እዚ ኣብቲ ባዮ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ዝተመረጽካዮ ፊደል"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ ንምግላጽ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "**ትክክለኛው መልስ:** **G)"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ብሳይንስ (thermodynamics)"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ መረጃ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "biology",
+   "raw": "ትክክለኛው መልስ **A)** እዩ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ ብሳይንስ (Physics)"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እዚ ሓሳብ እዚ ንምርኣ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ንምምላስ ንኽን"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ (5.2"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ እዚ ብሒሳብ (mathemat"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "The given argument in predicate logic is:\n1. $(\\"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሕቶ እዚ ናይ ኬሚስት"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "history",
+   "raw": "ናይዚ ሕቶ እዚ ዝስዕብ "
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "health",
+   "raw": "እዚ ሓሳብ ዝተጠቐሰሉ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ ብፊዚክስ ("
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "ትክክለኛው መልስ **D** እዩ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "business",
+   "raw": "ናይዚ ሕቶ ምላሽ ንምግላ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "ኣብዚ ሕቶ ዝተጠቐሰሉ መ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ ሎጂ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ ግዜ፣"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓተተ ብሒሳብ (Calcul"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "**ምላሽ:**\n\nትክክለኛው መል"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ ምላሽ ም"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ ንኽትመልስ፣ እቲ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "physics",
+   "raw": "**ምርመራ:**\n\n1. **ክብ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "The given proposition is:\n$$(\\forall x)[Ax"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ እዚ ብዛዕባ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "other",
+   "raw": "ምኽንያቱ እዚ ሕቶ ዝተጠቐ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ \"Birthday Problem\""
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ንምቕላል ዘድልየ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "ናይዚ ሕቶ ንምርካብ፣ ን"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሕቶ ብኢኮኖሚክስ ("
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ዝበለጸ ገምጋም ናይ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "**ትክክለኒ መልሲ፡ H**\n\n"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "other",
+   "raw": "ትክክለኛው መልስ **B)** እዩ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "ትክክለኛው መልስ **D) 0"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ እዚ (እቲ ን"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እዚ ሓሳብታት ዝስዕቡ ብ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓተም እዚ ንምርካ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "health",
+   "raw": "ትክክለይ መልሲ **E)** እዩ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "law",
+   "raw": "ኣብዚ ሕጊ ዝስዕብ ሕጊ ("
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "ትክክለኛው መልስ **D) 7"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሕቶ Chemistry (ኬሚስትሪ) ዝ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ትክክለኛው መልሲ **C**"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሓተም ብዝምልከት ዝ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "law",
+   "raw": "**ትክክለኛው መልስ:** **I)"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሓሳብ እዚ ንምርኣ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ መረጃ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ጽሑፍ እዚ ኣብ ፍርዲ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓደ ስምዒታዊ (vector)"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "physics",
+   "raw": "**ትክክለኛው መልስ:** **H)**"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "biology",
+   "raw": "**መሊስካ:** **D**\n\n**ም"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ዝተጠየቐሉ \"ስ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ቀጥተኛ መረጃ ኣይሰ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እባክዎ ጥያቄውን በግልጽ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ እዚ ብዝምልከት ሕ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "math",
+   "raw": "እባክዎ **\"ናይ ማትሪክስ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ ግል"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓበሬታ እዚ Thermodynamics (ሙ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "ይህ ጥያቄ የኤሌክትሮማግ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "ትክክለይ መልሲ **F) ኩሎ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሓሳብ እዚ ንመዓር"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "**ምርመራ:**\n\nእዚ ሕቶ ን"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "**ትክክለይ መልሲ: B) "
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "biology",
+   "raw": "ትክክለኛው መልስ **C) እቲ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "**ነዚ ሕቶ መሊስካ እቲ ዝ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሕቶ እዚ የርዳእዎም"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተገልጸሉ ባህሪታት (ኣ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "law",
+   "raw": "ኣብዚ ጉዳይ ዝተሰርሐ ዝር"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "**ትክክለኛው መልስ:** **B)"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ ንምቕራ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ንምልስካ ንኽት"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እባክዎ \"ነዚ ሕቶ መሊስ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ብሒሳብ (Combinatorics)"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ ግዜ፣"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "ኣብቲ ቅኑዕ መልሲ (Standard Definition)"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "history",
+   "raw": "ኣብዚ ሕቶ ዝተሰጥዎ ሓ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ ስታቲስ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "other",
+   "raw": "ኣብ ናይ ተለፎን ጠርኒፍ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "physics",
+   "raw": "ትክክለኛው መልስ **C** እዩ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሓሳብ እዚ (Present Value of"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ዝተጠየቐሉ መል"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሓሳብ \"ናይ ሸማ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "**E**\n\n**ምኽንያት:**\n\nኣ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "physics",
+   "raw": "ትክክለኛው መልስ **C) ኮር"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "ናይ ሕቶኡ መሊስካ እቲ ዝ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ንምልስካ፣ ንዓ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "health",
+   "raw": "እዚ ሕቶ ብሕክምናዊ ዕውቀት ዝ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "**ምርመራ:**\n\nናይ ምቅል"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ብሳይንስ (Astronomy) ዝ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እባክዎ ጥያቄውን በግልጽ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ መረጃ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ ግሪ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "biology",
+   "raw": "ትክክለኛው መልስ **I) ኢኖ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሓሳብ ብዝምልከት ዝ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "health",
+   "raw": "ትክክለይ መልሲ **B) ኣብ ው"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ እዚ ናይ **ተ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሓሳብ ብዛዕባ **\""
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሓደ ሕጋዊ ጉዳይ (legal"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ጥያቄ \"ካብዞም ኣማ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሓሳብ ብዝምልከት ዝ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ ብፊዚክስ ("
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ፣ እቲ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "biology",
+   "raw": "ኣብዚ ሕቶ ዝተጠቐሰሉ ኣ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ብሳይንስ (ፊዚክስ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "ኣብዚ ሕቶ ዝተሰጠሉ መሠ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ ብዛዕባ **ገበና"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ እዚ ንመግለጺታት"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "biology",
+   "raw": "ኣብቲ ዝተሰጥመሉ ጥራይ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ እዩ"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "health",
+   "raw": "**ትክክለይ መልሲ: B) ና"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ስርዓት ናይ $S_3 \\times"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "**ትክክለኝ መልሲ:**\n\n**A"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓተም እዚ ንምርካ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሓሳብ እዚ ብዝምል"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ ብሳይንስ ("
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "biology",
+   "raw": "**ትክክለ ዝምርምር ኣማ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "economics",
+   "raw": "ትክክለኛው መልስ **A** ነው።\n\n"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ምላስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሓደ ሕጋዊ ጉዳይ (case"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ ብሕግ (Contract Law) ዝ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሓሳብ ብዝምልከት ዝ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "history",
+   "raw": "ናይ እዚ ሓበሬታ ዝስዕ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "**ትክክለኛው መልስ፡ I) ኣ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ ብዝ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "ኣብቲ ዝተሰጥዎ ዝርከብ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "**ትክክለኛው መልስ፡ B) "
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "**ትክክለኛው መልስ:**\n\n**A"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "ናይ ማትሪክስ A =\n$$\n\\"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "biology",
+   "raw": "ትክክለኛው መልስ **D** እዩ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "biology",
+   "raw": "ይህ ጥያቄ የጄኔቲክስ (Gen"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እዚ ሓሳብ ዝተሰጠሉ ጥ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እቲ መስርሕ ብምስጢር ምጅ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "ናይ እዚ ሓበሬታ ዝተሰ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሓሳብ እዚ ብዝምል"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "ኣብዚ ሕቶ ዝተሰጠሉ መሠ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝተጠየቀሉ ግብሪ መጠን"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "business",
+   "raw": "ኣብዚ ጽሑፍ ዝተጠቐመ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሓሳብ ብዝምልከት ዝ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "ትክክለኛው መልስ هو **I) $(\\"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ ግዜ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "ካብ ዝተሰጥመሉ መግለጺ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "economics",
+   "raw": "ናይዚ ሕቶ ዝተሰጠሉ ግዜ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ ዝተ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "**ንዚ ሕቶ መሊስካ እቲ ዝ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ ንምምላ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ ንምፍታ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ ብስምዒ"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "**ትክክለኛው መልስ: D) "
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ ብዛዕባ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "ካብዞም ኣማራጺታት እቲ **"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "business",
+   "raw": "ትክክለኛው መልስ **D)** እዩ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ እዚ የድልዮ ግምት"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "math",
+   "raw": "**ትክክለኛው መልስ:** **C)"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ዝበለጸ መረዳእታ ናይ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "health",
+   "raw": "**ምርመራን ትንታን:**\n\n"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝተመረጽካዮ ፊደል"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ንኤሌክትሮን (electron"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ፡\n\n"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ (question) ኣብ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "biology",
+   "raw": "ኣብዚ ሕቶ ዝተሰጥዎ፣ \""
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "physics",
+   "raw": "ናይዚ ሕቶ ንምርካብ፣ ኣ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "physics",
+   "raw": "**ምርመራ:**\n\n1. **ዝም"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሓሳብ እዚ (ሚትቸ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሕቶ ንምልስካ፣ ክሎ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሓሳብ ብዝምልከት ዝ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ ግምት"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "biology",
+   "raw": "ኣብዚ ሕቶ ዝተሰጥዎ መረጃ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ Physics (ሙቀትና ጸቕ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ ብዛዕባ ናይ ሕገ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "other",
+   "raw": "ትክክለኛው መልስ **F) ኒ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ ግዜ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ እዚ የጠይቀን ን"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሕቶ ብሕግ (Law) ዝም"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝተመረጽካዮ ፊደል"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝተመረጽካዮ ፊደል"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "health",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ ኣገ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "history",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ መርኣ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ እዚ ሕጋዊ ጉዳይ ስለ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሓሳብ እዚ ኤሌክትሪ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ዝተጠየቐ ጥራይ ዝም"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "other",
+   "raw": "ምኽንያቱ እዚ ሕቶ ብዝያዳ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ ብዛዕባ ምሕ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ ግዜ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ እዚ (Electrical Circuit Problem"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "ናይ ሃሽ ሰንጠረዥታት (Hash"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ ሕግታዊ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ እዚ ብዛዕባ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ዝተጠየቐሉን መ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ንምልስካ፣ እቲ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "other",
+   "raw": "ናይ እዚ ሕቶ ዝተጠቐሰሉ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ብዛዕባ **ምቅላ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሕቶ ዝተጠየቐሉ ግዜ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ንምልስካ ንኽእ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "ትክክለኛው መልስ **F) $(\\forall"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ መሠረ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሕቶ ንምልስካ፣ ንና"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "other",
+   "raw": "እባክዎ ጥያቄውን በግልጽ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ 28 x 42 ዝብል"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "economics",
+   "raw": "ትክክለኛው መልስ **A) ንጹ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ ንምርኣ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ትክክለኛው መልስ **F)**"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሓሳብ እዚ ንምርኣ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "ትክክለኛው መልስ **F) ኣብ ምር"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሓበሬታ እዚ ንምር"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ንምልስ፣ ንዓይ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "ናይ \"Count and/or Compare\" ሜላ ተ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "physics",
+   "raw": "**ትክክለይ መልሲ፡ H) "
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "business",
+   "raw": "**ትክክለይ መልሲ: B) "
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እዚ ሕቶ እዚ ኣብቲ ዘለዎ ግ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓተተ እዩ። ንዓይ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "**ምላሽ:**\n\nትክክለኛው መል"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሓሳብ እዚ ናይ **Black"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እዚ ሓሳብ እዚ ብዛዕባ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "**መፍትሒ:**\n\nእዚ ሓተተ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ ንምቕያ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "math",
+   "raw": "ይህ ጥያቄ ውስብስብ የሆኑ የሁለት"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "health",
+   "raw": "ትክክለኛው መልስ **G) ቪ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ተሰጥሞልዎ ዝርከበ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ ብሕግዊ ኣገባብ ("
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ الفيزياء (Physics) ዝምልከት"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "**H**\n\n**ምኽንያት:**\n\n*"
+  },
+  {
+   "gold": "J",
+   "pred": "A",
+   "cat": "law",
+   "raw": "**ትክክለኛው መልስ: A) ኣ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሓሳብ እዚ ንምሕባ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሓሳብ እዚ (case study)"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓበሬታ እዚ ብዝያ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሓሳብ እዚ ንምርኣ"
+  },
+  {
+   "gold": "H",
+   "pred": "C",
+   "cat": "chemistry",
+   "raw": "**ትክክለይ መልሲ: C) "
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "history",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "physics",
+   "raw": "**ትክክለኛው መልስ:** **F)"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ቀጥተኛ ቁጥራዊ ትር"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ንምልስካ እቲ ዝ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "**ትክክለይ መልሲ፡ J) $\\"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ቀመርን መረጃን ተጠ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "ኣብ ናይ ስክተርግራም ዘሎ "
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እዚ ሓሳብ እዚ ብዝምል"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ ብዛዕባ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እዚ ሕቶ ብዛዕባ **ምስጢ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሓሳብ ዝተሰጥዎ ግ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "ትክክለኛው መልስ **A) ናይ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "health",
+   "raw": "ትክክለኛው መልስ **E) ብዙሓ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "**ትክክለይ መልሲ፡ I) "
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "ኣብዚ ሓደ ጥራይ ዝተጠ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ (probability problem)"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሕቶ ብኬሚስትሪ ምጥን"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ እዚ ስለ ራድዮኣ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "ትክክለኛው መልስ **D) 2"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ብኤሌክትሪካል ኢንጂ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ብሒሳብ (calculation) ዝ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እዚ ሕቶ እዚ የርዳእኩም"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "ኣብዚ ዝተሰጥመሉ ሁኔታ፣ እ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ዝተጠየቐሉ መረጃ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "ኣብቲ ዝተጠቐመ መደብ፣"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ ዝተፈላ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓተተ እዚ Poisson process (Poisson"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እዚ ሓሳብ (grammar) ንምር"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ (CH4 ("
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ ግዜ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓተም ብፊዚክስ ("
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እዚ ሕቶ ብሎጂክ (Propositional Logic)"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሕቶ ንምልስካ፣ እቲ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "economics",
+   "raw": "ነዚ ሕቶ እዚ ኣብቲ **ናይ ም"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ እዚ የጠይቅናዮ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እዚ ሕቶ ንምርኣይ፣ እቲ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "business",
+   "raw": "**ትክክለኛው መልስ E) 1"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ መረጃ ("
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "health",
+   "raw": "ትክክለኛው መልስ **G) ኣው"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "**ነዚ ሕቶ መሊስካ እቲ ዝ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "math",
+   "raw": "**ዝምርምር:**\n\nንሕና ዝ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሕቶ ምላስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ቁጠ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "**ትክክለኛው መልስ H) ነው።**"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **D) ኤለ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ንመድሕን (Insurance)"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሓሳብ እዚ ንምርኣ"
+  },
+  {
+   "gold": "C",
+   "pred": "H",
+   "cat": "engineering",
+   "raw": "**ትክክለኛው መልስ: H) "
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "economics",
+   "raw": "**ትክክለኛው መልስ: A**\n\n"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ ብዛዕባ ሕጋዊ መ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ ኣገ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ብዛዕባ **Markov Chain**"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ብፊዚክስ (ኤክ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ ኣገ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "biology",
+   "raw": "ትክክለኛው መልስ **D) እቲ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እቲ ተሰጥሞ ዝርከብ ኤሌ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **A) እቲ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "history",
+   "raw": "እቲ ዝተመረጽካዮ ፊደል"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "**መልስካ:**\n\n**D) 2"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "economics",
+   "raw": "ኣብዚ ሓደ ጥራይ ዝተሰ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ዝተጠየቐሉ ዝር"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ብዛዕባ **የተወሰ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "history",
+   "raw": "ትክክለኛው መልስ **H) ቮ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "biology",
+   "raw": "ኣብዚ ሓደ ጥራይ ዝተሓ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሓሳብ እዚ ንምቁጽ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ብዛዕባ **Co-payment"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "law",
+   "raw": "ኣብዚ ሓደ ናይ መኪና "
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "**ትክክለኛው መልስ: D) "
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሓሳብ ዝተሰጥዎ ጥ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝተመረጽካዮ ፊደል"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "history",
+   "raw": "ናይዚ ሓበሬታ ዝስዕብ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "business",
+   "raw": "**ትክክለኝ መልሲ፡ D**\n\n"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሕቶ ንምልስካ፣ ንዓ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ብኤሌክትሮስታቲክስ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ንምልስካ፣ ንዓ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "ኣብቲ ዝተሰጥዎ ዝርከብ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ እዚ ኣብ ሕጊ ውልድ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "ይህ ጥያቄ የጋዝ (ፕሮፔን"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ትክክለኛው መልስ **C)"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ መሠረት"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "physics",
+   "raw": "**ምርመራ:**\n\n**1. መረጃ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "economics",
+   "raw": "ናይ ስፍሓት ኣታዊታት ምስ ናይ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ ንምርም"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሕቶ ንምርኣይ፣ ንኽ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "**ትክክለኛው መልስ:** **A)"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ዝተሰጠ መግለጺ፡ **"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ ግዜ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶታት ብኤሌክትሮማግ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ ሓ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓደ ሪኩርሲቭ ("
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "ኣብዚ ሓደ መጽናዕቲ ብ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "ናይዚ ሕቶ ዝምልከት፣ ንም"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ ዝተ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ መረጃ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "biology",
+   "raw": "ትክክለኛው መልስ **I** እዩ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "law",
+   "raw": "ኣብዚ ሕቶ ዝተሰጥዎ መል"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "other",
+   "raw": "**ትክክለይ መልሲ፡ D) $"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "other",
+   "raw": "ናይ ምርጫ ሕቶ እዚ ሓበሬ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "health",
+   "raw": "**ትክክለኛው መልስ: A**\n\n"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ትክክለኛ መልሲ **H)** እ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ምላስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ ንምፍታ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እዚ ሓደ ሓሳባዊ (probability"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "economics",
+   "raw": "ናይዚ ሕቶ ዝስዕብ ሰንጠ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "ናይ ምርጫ ሕቶ እዚ ሓደ ው"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "ትክክለይ መልሲ **E) ንኣ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓተተ ዝተሰጠሉ መ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሓሳብ እዚ (problem) ብ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "law",
+   "raw": "ኣብዚ ሓደ ክስራሕ ዝተ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሓሳብ እዚ (ኣብ "
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ ግዜ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "ናይ ፍሮይድ (Sigmund Freud) ና"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ ፍጻ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ጥያቄ እዚ ብዛዕባ ኣ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "other",
+   "raw": "ኣብዚ ሓደ ጥራይ ዝተሰ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ፡\n\n**"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እዚ ሓሳብ እዚ ኣብቲ **Hard"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "**ምላሽ:**\n\nትክክለኛው መል"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "other",
+   "raw": "ምክንያቱ እዚ ሕቶ ዝተጠቐ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ እዚ ብፊዚክ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "ትክክለኛው መልስ **C)** እዩ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "ናይዚ ሕቶ ንምርካብ፣ እ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "**ዝምርምር:**\n\n1. **ነ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "business",
+   "raw": "ናይዚ ሕቶ ንምርካብ፣ ን"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "economics",
+   "raw": "ኣብቲ ዝተሰጥዎ ዝርከብ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሕቶ ንኢኮኖሚክስ ("
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ መረጃ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ ንመዓል"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "ኣብዚ ሕቶ \"ገንዘብ እንታ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ መፍት"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "**ትክክለይ መልሲ፡ B) ሳ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "other",
+   "raw": "ኣብዚ ኩነታት፣ ቀዳማይ ክ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሓበሬታ እዚ ንምር"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "biology",
+   "raw": "ኣብዚ ሕቶ ዝተሰጠሉ መረጃ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሕቶ ብዛዕባ ናይ ሞያ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "ትክክለይ መልሲ **A)** እዩ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ቅኑዕ መልሲ ንምግላጽ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ ንምግላጽ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ ናይ **ት"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "**ትክክለኛው መልስ:** **G)"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ ናይ ፖ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "law",
+   "raw": "ኣብዚ ሕቶ ዝተሰጠሉ ጽ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ዝተመረጽካዮ ፊደል"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ዝተጠየቐሉን መ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ ንምርኣ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሓሳብ እዚ (እቲ ተ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ ብመዓል"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ጥያቄ እዚ ኣብቲ **ሕገ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ መሠረ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "other",
+   "raw": "ኣብቲ ዝተሰጥዎ ሕቶ \"ካ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "**ትክክለኛው መልስ:** **B)"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ብዝርዝር መረጃታት ("
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሓደ ሕጋዊ ጉዳይ (legal"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ ኬ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ እዚ ብዛዕባ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "ኣብዚ ሕቶ ዝተጠቐመሉ "
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ ግዜ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ቅኑዕ መልሲ **C) ዋጋ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ብኢንጂኒሪንግ ("
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሓበሬታ እዚ ብዝም"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "other",
+   "raw": "ናይ ምድብ B (Category B) ወኪ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ብዛዕባ ናይ ፌ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "history",
+   "raw": "እዚ ሕቶ እዚ ዝስዕብ ሓ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ መረጃን"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ብዛዕባ **ምዕራ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሓበሬታ እዚ ንምር"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ንምርካብ፣ ንዓ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ ብሕግዊ ኣገዳስ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሓሳብ እዚ (ካብዞ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝተሰጠ ግዜን መረጃን"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ እዚ \"ዶፕለ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ እዚ ብዛዕባ **የ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "law",
+   "raw": "ናይ እዚ ሓሳብ ዝተሰጥ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሓደ ሕጋዊ ጉዳይ (case"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ ግዜ"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "**ትክክለይ መልሲ: B) $"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ብዛዕባ **የወለ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ ንምግላጽ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "ይህ ጥያቄ በግራፍ ቲዎሪ ("
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ንምልስካ፣ ንና"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እባክዎ \"እቲ ናይ ምብስባ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "biology",
+   "raw": "ኣብዚ ሓሳብ ዝተሰጥዎ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝበለጸ ናይ ምትእም"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ ብሕግ ኣመርካዊ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ ንም"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ ግዜ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "ትክክለኛው መልስ **D)** እዩ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "**ትክክለይ መልሲ፡ C) "
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "physics",
+   "raw": "**ትክክለኛው መልስ:** **B)"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "other",
+   "raw": "ኣብዚ ሕቶ ዝተጠቐመ \"ካ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓደ ሓሳብ (problem)"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "health",
+   "raw": "ናይ ከብዲ ምንቅስቓስ ብነ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "math",
+   "raw": "ኣብዚ ሕቶ ዝተጠቐመ ዝር"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ ግዜን"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "biology",
+   "raw": "ትክክለኛው መልስ **I) እቲ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "health",
+   "raw": "ናይ ቅልጡፍ ምቅልጣፍ ፋ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "history",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ ሓበ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "economics",
+   "raw": "ትክክለኛው መልስ **A) ሞኖ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሓሳብ እዚ ንኽንፈል"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሓሳብ እዚ ንምፍታት"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ ኣገ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሓደ ሕጋዊ ጉዳይ (legal"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "biology",
+   "raw": "ትክክለይ መልሲ **G) ኦክ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሕቶ እዚ ንኢኮኖሚክ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "ይህ ጥያቄ የሙቀት ፍሰት ("
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ ንምርኣ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "law",
+   "raw": "**ትክክለኛው መልስ:** **J)"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "**ትክክለይ መልሲ፡**\n\n**"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ እዚ ብሳይንስ ("
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እዚ ሕቶ እዚ \"Association\" (ምስ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "**D) ናይ ሓጺር ግዜ ዝ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "law",
+   "raw": "ካብ ዝተሰጣቐሉ ኣማራጺ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ ንምምላ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ንምቕራብ ናይ **"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ብኤሌክትሪካል ኢንጂ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሓሳብ እዚ ንምፍታ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "law",
+   "raw": "ኣብዚ ሕቶ፣ እቲ ዝመረጽካ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "other",
+   "raw": "ምክንያቱ እዚ ሕቶ ዝተጠቐ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝተመረጽካዮ ፊደል"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "law",
+   "raw": "ኣብቲ ዝተሰጥሞ ጉዳይ፣ እ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ብዝርዝር መረጃታት ኣ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ እዚ የድልዮ ግም"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እባክዎ ጥያቄውን በግልጽ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሓሳብ ብሕጊ (Legal)"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "ናይ ምርጫ ሕቶ እዚ ሓሳብ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "law",
+   "raw": "**ትክክለኛው መልስ: C**\n\n"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ዝተጠየቐሉ ግዜ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ መሠረት"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ ሕግ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "biology",
+   "raw": "ትክክለኛው መልስ **A) ዑ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "history",
+   "raw": "ኣብዚ ሓበሬታ ዝተሰጥ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "law",
+   "raw": "**F**"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሓሳብ እዚ ናይ ሕጊ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እቲ ቅኑዕ መልሲ **G) ዲፓ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "law",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ጉዳይ ኣብ ሕጋዊ ፍልጠት ("
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሕቶ ንምልስካ፣ እቲ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ እዚ ናይ ካል"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ ብምርኣይ፣"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ ብሳይንስ ("
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ ዝተ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ብዛዕባ **የኃይል"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "ናይ 1,224/9 ሕደ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "physics",
+   "raw": "**ትክክለኛው መልስ:** **H)**"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓሳብ ብዝምልከት ዝ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "እዚ ሓሳብ እዚ ንምርኣ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓተም ብግልጽ ዝተ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ቅኑዕ መልሲ **A) ጨረ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "ነዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ኣገዳሲ እዩ ስለ ዝ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ ብዛዕባ **ሕግዊ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ዝተጠየቐሉ ግዜ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሓደ ሕጋዊ ጉዳይ (legal"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሓሳብ ብዝምልከት ም"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "ናይ ካንት ናይ ዩኒቨር"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሓሳብ እዚ (case) ኣብ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "law",
+   "raw": "ትክክለይ መልሲ **C) ኣህ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ ብምርኣ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "physics",
+   "raw": "**ትክክለይ መልሲ፡ C) $"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ብዛዕባ **ብርሃን"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ መረጃን"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "law",
+   "raw": "ኣብዚ ሕቶ ዝተሰጥዎ፣ እ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሕቶ ዝመረጽካዮ ፊደ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "history",
+   "raw": "እዚ ሕቶ ዝተጠቐሰ \"ካብ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ብኤሌክትሪካል ኢንጂ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ዝተጠየቐሉ ግምት"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ ዝኾ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "history",
+   "raw": "እዚ ሕቶ እዚ ንምርኣይ፣"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "math",
+   "raw": "**ትክክለይ መልሲ:**\n\n**B"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "business",
+   "raw": "**ትክክለኒ መልሲ፡ A) $"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "ናይ ሓደ ተጠቃሚ ውልቃዊ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሓሳብ ብዝምልከት ዝ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሓሳብ (ጥያቄ) ብ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ (mixture problem)"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ ንምግላጽ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሕቶ ዝስዕብ ናይ ኦይ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ እዚ ብዛዕባ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "computer science",
+   "raw": "ትክክለኛው መልስ **C) SYN ስ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "**ምርመራ:**\n\n1. **የኬ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሓሳብ እዚ ንኽንገ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሕቶ ብዛዕባ **ዓለምለ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ቅኑዕ መልሲ **A)** እዩ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "law",
+   "raw": "እዚ ሕቶ እዚ ኣብ ሕጊ ኣሜሪ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሕቶ ዝተጠየቀሉን መ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ቅኑዕ መልሲ **B)** እዩ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "law",
+   "raw": "ኣብዚ ሕቶ ዝተጠቐሰሉ ዝ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "other",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እርስዎ የሰጡት ጥያቄ የኬሚ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሓሳብ እዚ (Hypothesis Testing"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ (problem) ና"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሓሳብ እዚ ብዛዕባ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ እዚ ብዛዕባ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "history",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "health",
+   "raw": "ትክክለኛው መልስ **A) ቺ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "law",
+   "raw": "ነዚ ሕቶ መሊስካ እቲ ዝመረ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "math",
+   "raw": "**ትክክለኛው መልስ:** **A)"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "other",
+   "raw": "እዚ ሓበሬታ እዚ ንምር"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ብዛዕባ **የኳን"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "business",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "philosophy",
+   "raw": "እዚ ሓሳብ ዝተሰጥዎ ጥ"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "math",
+   "raw": "ናይ'ቲ ተግባር $h(x) ="
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እባክዎ ዝርዝር መረጃታት (data"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "law",
+   "raw": "ኣብዚ ሕጊዊ ጉዳይ፣ እቲ ኩ"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "ኣብዚ ሕቶ ዝተሰጥዎ መር"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "ኣብዚ ሕቶ ዝተጠቐሰሉ ኣ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "other",
+   "raw": "እባክዎ ጥያቄውን እና አውድ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሕቶ ዝተጠየቐሉ ግብ"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ ንምርካ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሕቶ ዝተጠቐመሉ ዝተ"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ ዝተጠቐሰሉ ብርሃ"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሕቶታት ክመልስካ እዩ።"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "economics",
+   "raw": "እዚ ሕቶ ንኽመልስ ንሓደ ዓይነት"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "math",
+   "raw": "እቲ ቅኑዕ መልሲ **B) 0"
+  },
+  {
+   "gold": "D",
+   "pred": null,
+   "cat": "health",
+   "raw": "እዚ ሕቶ ዝተሰጠሉ ዝተፈላ"
+  },
+  {
+   "gold": "F",
+   "pred": null,
+   "cat": "psychology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እባክህ ጥያቄውን በግልጽ"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "math",
+   "raw": "**ትክክለኒ መልሲ:**\n\n**B"
+  },
+  {
+   "gold": "J",
+   "pred": null,
+   "cat": "business",
+   "raw": "እዚ ሓሳብ እዚ (ካብዞ"
+  },
+  {
+   "gold": "H",
+   "pred": null,
+   "cat": "engineering",
+   "raw": "እዚ ሓሳብ (question) ብዝም"
+  },
+  {
+   "gold": "A",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "biology",
+   "raw": "እዚ ሓሳብ እዚ (ጋላክ"
+  },
+  {
+   "gold": "B",
+   "pred": null,
+   "cat": "math",
+   "raw": "እዚ ሓተም ዝተሰኣለ ዝ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ (problem) ብ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "G",
+   "pred": null,
+   "cat": "health",
+   "raw": "እቲ ዝመረጽካዮ ፊደል **"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሕቶ እዚ የርዳእኩም"
+  },
+  {
+   "gold": "C",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ ብምርኣ"
+  },
+  {
+   "gold": "E",
+   "pred": null,
+   "cat": "physics",
+   "raw": "እዚ ሓሳብ እዚ ብመዓል"
+  },
+  {
+   "gold": "I",
+   "pred": null,
+   "cat": "chemistry",
+   "raw": "እዚ ሓሳብ እዚ (C-C"
+  }
+ ]
+}

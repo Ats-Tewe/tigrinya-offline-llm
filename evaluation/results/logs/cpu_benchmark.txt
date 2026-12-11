@@ -1,0 +1,16 @@
+CPU inference benchmark
+measured 2026-08-30T16:53:15+00:00 on Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+12 logical cores, 34.0 GB RAM
+
+unlabelled  5.302 GB
+    4 threads   prefill     52.6 tok/s   generate     13.4 tok/s
+   12 threads   prefill     66.5 tok/s   generate     14.1 tok/s
+  a 150-word Tigrinya answer: 38.5 s
+
+Key-value cache, computed from config.json
+  context   2048: 37.7 to 66.1 MB
+  context   4096: 54.5 to 95.4 MB
+  18 layers share KV projections. The upper bound ignores that sharing; the lower bound assumes the shared layers are the last 18 in layer_types order. config.json does not say which they are.
+
+Notes
+  - llama.cpp commit hash not found. The binary is not inside a git checkout, so record the build identifier by hand for the reproducibility appendix and for reference 50.

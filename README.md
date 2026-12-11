@@ -1,67 +1,84 @@
 # An offline Tigrinya language model
 
-**Status: code release in progress.**
+Code, evaluation splits and measurements for *An offline Tigrinya language
+model: corpus construction, staged adaptation, and deployment-aware
+evaluation*.
 
-This repository will hold the full pipeline behind an offline Tigrinya
-language model: a 144.6-million-token corpus assembled from 21 native and
-5 machine-translated sources, a 57,198-record Tigrinya instruction set, a
-two-stage adaptation of a 7.94-billion-parameter multilingual model, and
-a deployment benchmark on consumer laptops with no graphics hardware.
+Tigrinya is spoken by about ten million people and has very little language
+technology. Most modern systems need a network connection and capable
+hardware, and across much of the region where Tigrinya is spoken neither can
+be assumed. This repository holds the pipeline, harnesses and measurements
+behind a Tigrinya model that runs offline on an ordinary laptop with no
+graphics card.
 
-The code is written and the measurements are taken. What remains is the
-release hygiene that has to happen before a research pipeline becomes a
-public repository: removing credentials from history, pinning the
-dependency set, and checking that every released data file is one the
-source licence permits us to redistribute. That work is underway and the
-repository will be populated when the accompanying paper is accepted.
+**Status: in progress.** The paper is under review.
 
-## Already available
+## What is here
 
-| | |
+| Folder | Contents |
 |---|---|
-| Corpus | https://huggingface.co/datasets/Ha-Te-21/tigrinya-corpus |
-| Model weights (bf16) | https://huggingface.co/Ha-Te-21/tigrinya-Gemma_4_E4B |
-| Four-bit build for CPU inference | https://huggingface.co/Ha-Te-21/sft_v1_q4km |
+| `pipeline/` | Corpus construction, in twelve stages. See `pipeline/README.md` for what each does: `extract`, `ocr`, `clean`, `language_id`, `dedup`, `translate`, `filter`, `llm_assist`, `assemble`, `audit`, `benchmarks`, `scratch` |
+| `training/` | Both continued-pre-training stages, their configs, and the run-time argument check |
+| `sft/` | Instruction-set construction and the supervised fine-tuning harness |
+| `evaluation/` | Both evaluation harnesses, the ablation harness, the split builders and the tokenizer-fertility benchmark |
+| `evaluation/splits/` | The held-out evaluation sets and their split manifests |
+| `evaluation/results/` | Benchmark result files: generative and calibrated-likelihood scoring, all ablation arms |
+| `trainer_state/` | Loss curves for both pre-training stages and for instruction tuning |
+| `quantization/` | The four-bit GGUF export step |
+| `deployment/` | The CPU benchmark, the memory probe, the interactive runner and the deployment measurements on three machines |
+| `transcripts/` | Captured open-ended exchanges and the coding sheet |
+| `figures/` | The figure-generating script |
+| `models/` | Where the trained Amharic drift detector belongs |
+| `docs/` | Reproduction guide, run protocols, preprocessing documentation, split audit, script-name map |
 
-The corpus is released per source, because the constituent sources carry
-different licences and several do not permit redistribution as a single
-archive.
+Where a script had several versions, only the one that produced the published
+results is here. The raw training console logs are not: the result files they
+summarise are in `evaluation/results/`.
 
-## What will land here
+## Where the data and weights live
 
-- The corpus collection and cleaning pipeline: Ge'ez-script OCR repair,
-  script-level language identification, near-duplicate removal, and the
-  round-trip translation filter.
-- The instruction-set construction scripts, including the four task types
-  built deterministically from existing text.
-- Both continued-pre-training stages and the supervised fine-tuning run.
-- The four-arm ablation harness and both scoring harnesses, generative and
-  calibrated likelihood, with each correction switchable so the documented
-  failure modes can be reproduced.
-- The 865-item evaluation set and its leakage audit, covering exact
-  overlap, near-duplicate overlap, and the case where a passage used to
-  generate an instruction item also appears in the pre-training corpus.
-- The quantisation step and the deployment benchmark, with the raw result
-  files from all three test machines.
-- Pinned dependency versions and a reproduction guide.
+Not in this repository, by design.
+
+- **Corpus** — <https://huggingface.co/datasets/Ha-Te-21/tigrinya-corpus>, released per source because the constituent sources carry different licences and several do not permit redistribution as a single archive.
+- **Model weights** — <https://huggingface.co/Ha-Te-21/tigrinya-Gemma_4_E4B>
+- **Four-bit build used for the deployment measurements** — <https://huggingface.co/Ha-Te-21/sft_v1_q4km>
+
+The training halves of the instruction splits are also excluded; only the
+held-out evaluation halves are here. The model is a derivative of Gemma and
+its redistribution is governed by the Gemma Terms of Use.
+
+## Reproducing the figures
+
+Every value plotted in the paper is read from a measurement file at build
+time rather than transcribed. `figures/make_thesis_figures.py` reads the
+files in `evaluation/results/` and `trainer_state/` and regenerates the
+figures. No figure contains a hand-copied constant.
+
+## Credentials
+
+No API key, token or credential belongs in this repository. Scripts that need
+one read it from the environment:
+
+```bash
+export GEMINI_API_KEY="..."
+```
+
+`.gitignore` blocks key files, tokens, session files and service-account JSON.
+If you fork this and add a script, keep secrets out of the source.
+
+## Collection scripts
+
+The scripts that downloaded or scraped each source are not published here.
+For every source, the Hugging Face dataset repository provides the collection
+script, the source identifier and the cleaning code that produced the text
+used, so a reader with access to the same sources can rebuild an equivalent
+corpus. `docs/_excluded_collectors.txt` lists what was held back.
 
 ## Licence
 
-Code will be released under the MIT licence. The adapted model is a
-derivative of Gemma and its redistribution is governed by the Gemma Terms
-of Use. Corpus sources retain their own licences, recorded per source.
+MIT, for the code and the evaluation splits in this repository. See `LICENSE`.
+The corpus sources carry their own licences; see the dataset repository.
 
-## A condition on use
+## Citation
 
-This model should not be presented as a source of factual information
-about the world. Its hallucination rate has not been measured. It is a
-Tigrinya language model that follows instructions and formats output
-reliably, and it is at its best when the answer is in the text supplied to
-it rather than in its weights.
-
-## Contact
-
-Atsbaha Teweldemedhn Hagos — atsbaha.teweldemedhn@mu.edu.et
-Software Engineering, Mekelle University, Mekelle, Ethiopia
-
-Watch this repository to be notified when the code lands.
+See `CITATION.cff`.

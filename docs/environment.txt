@@ -1,0 +1,41 @@
+=== date ===
+2026-08-29T13:53:52+00:00
+=== host ===
+Linux divc-h-training 7.0.0-29-generic #29-Ubuntu SMP PREEMPT_DYNAMIC Fri Jul 17 20:52:35 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+48
+               total        used        free      shared  buff/cache   available
+Mem:              30           2           2           0          24          27
+Swap:              7           0           7
+=== gpu ===
+Sat Aug 29 13:53:52 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.84                 Driver Version: 595.84         CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA RTX PRO 6000 Blac...    On  |   00000000:01:00.0 Off |                  Off |
+| 30%   29C    P8             23W /  550W |       2MiB /  97887MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+=== python ===
+Python 3.10.20
+accelerate                   1.14.0
+datasets                     5.0.1
+ollama                       0.6.2
+safetensors                  0.8.0
+sentencepiece                0.2.2
+tokenizers                   0.22.2
+torch                        2.11.0+cu128
+torchaudio                   2.11.0+cu128
+torchvision                  0.26.0+cu128
+transformers                 5.14.1

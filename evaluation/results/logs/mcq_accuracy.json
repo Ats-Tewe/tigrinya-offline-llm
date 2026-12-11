@@ -1,0 +1,5202 @@
+{
+ "model": "/workspace/atsbaha_tigrinya/checkpoints/sft_v1/final",
+ "testset": "/workspace/atsbaha_tigrinya/sft_data/eval/mcq_split/mcq_test_heldout.jsonl",
+ "n_questions": 865,
+ "n_correct": 322,
+ "accuracy": 0.3723,
+ "ci95_pp": 3.22,
+ "random_baseline": 10.0,
+ "unparseable": 0,
+ "predictions": [
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "A",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "F",
+   "pred": "H",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "I",
+   "pred": "G",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "G",
+   "pred": "C",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: D\n\nኦፕሽን D"
+  },
+  {
+   "gold": "A",
+   "pred": "I",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: J\n\nእቲ ተኻ"
+  },
+  {
+   "gold": "F",
+   "pred": "G",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "G",
+   "pred": "J",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: G\n\nኣማራጺ"
+  },
+  {
+   "gold": "C",
+   "pred": "A",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣማራጺ"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: E\n\nእቲ ፕ"
+  },
+  {
+   "gold": "G",
+   "pred": "A",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "B",
+   "pred": "I",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: I\n\nኣሪስቶ"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "A",
+   "pred": "B",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: B\n\nኣማራጺ"
+  },
+  {
+   "gold": "A",
+   "pred": "I",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "J",
+   "pred": "E",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "F",
+   "pred": "I",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "history",
+   "raw": "ቅኑዕ መልሲ: B\n\nኦፕሽን B"
+  },
+  {
+   "gold": "A",
+   "pred": "E",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "G",
+   "pred": "H",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "G",
+   "pred": "I",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: I\n\nሓደ እዋ"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: D\n\nኦፕሽን D"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "D",
+   "pred": "A",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣማራጺ"
+  },
+  {
+   "gold": "C",
+   "pred": "J",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "G",
+   "pred": "I",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "history",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "J",
+   "pred": "A",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣብ መወዳ"
+  },
+  {
+   "gold": "B",
+   "pred": "C",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "G",
+   "pred": "H",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "H",
+   "pred": "C",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "A",
+   "pred": "I",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: I\n\nኣብ ዓመት"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: C\n\nእቲ ሰብ"
+  },
+  {
+   "gold": "B",
+   "pred": "F",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "G",
+   "pred": "C",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: G\n\n\"ሓደ ተ"
+  },
+  {
+   "gold": "D",
+   "pred": "H",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: H\n\nሓዊ ብሓ"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "H",
+   "pred": "F",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "J",
+   "pred": "F",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: F\n\nሓደ ድኳ"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: D\n\nኦዲተር ካ"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: I\n\nኦፕሬተር"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: C\n\nኣማራጺ"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "E",
+   "pred": "I",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: I\n\nሓበሬታ"
+  },
+  {
+   "gold": "A",
+   "pred": "J",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "D",
+   "pred": "C",
+   "cat": "history",
+   "raw": "ቅኑዕ መልሲ: C\n\nሊንከን"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: C\n\nእቲ ጎረ"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "F",
+   "pred": "B",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: B\n\nዓንቀጽ"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: A\n\nMRPL ቀዋ"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "J",
+   "pred": "C",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: B\n\nኣብ ዝሓ"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: D\n\nተመሃሮ"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "A",
+   "pred": "F",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "H",
+   "pred": "I",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: I\n\nእቲ ተወ"
+  },
+  {
+   "gold": "D",
+   "pred": "I",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "C",
+   "pred": "G",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "D",
+   "pred": "I",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "I",
+   "pred": "C",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: C\n\nሓርስታውስ"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: D\n\nኣብ 6"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "A",
+   "pred": "G",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "D",
+   "pred": "C",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "E",
+   "pred": "A",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: B\n\nኣብ ላቦ"
+  },
+  {
+   "gold": "I",
+   "pred": "G",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: G\n\nሃሮድ-"
+  },
+  {
+   "gold": "C",
+   "pred": "I",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "A",
+   "pred": "I",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: D\n\nምክፍፋ"
+  },
+  {
+   "gold": "B",
+   "pred": "C",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "F",
+   "pred": "I",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "F",
+   "pred": "I",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: I\n\nኣብ መንጎ"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣማራጺ"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "H",
+   "pred": "F",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "A",
+   "pred": "H",
+   "cat": "history",
+   "raw": "ቅኑዕ መልሲ: H\n\nእቲ ናጽ"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "I",
+   "pred": "A",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "C",
+   "pred": "H",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "E",
+   "pred": "A",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "D",
+   "pred": "E",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "G",
+   "pred": "I",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: E\n\nቫይረሳት"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: B\n\nሕጽረት ኣብ"
+  },
+  {
+   "gold": "B",
+   "pred": "J",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣማራጺ"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "F",
+   "pred": "A",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣማራጺ"
+  },
+  {
+   "gold": "B",
+   "pred": "I",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: I\n\nሓኪም ና"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "C",
+   "pred": "A",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: J\n\nኣብ ዝኽ"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: E\n\nእቲ ወዲ"
+  },
+  {
+   "gold": "E",
+   "pred": "F",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "I",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "C",
+   "pred": "A",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "G",
+   "pred": "F",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: F\n\nኣብ እዋ"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: D\n\nተኸሳሲ"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: B\n\nኣማራጺ"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: D\n\nኣብ መበ"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "history",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: H\n\nኣማራጺ"
+  },
+  {
+   "gold": "F",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "H",
+   "pred": "F",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: C\n\nኦፕሽን C"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: B\n\nኣማራጺ"
+  },
+  {
+   "gold": "A",
+   "pred": "E",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "G",
+   "pred": "F",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "C",
+   "pred": "G",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "F",
+   "pred": "I",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "H",
+   "pred": "A",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "C",
+   "pred": "H",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: H\n\nኣብ ሶቭ"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "B",
+   "pred": "E",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "F",
+   "pred": "C",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "J",
+   "pred": "F",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: F\n\nሓደ ብሞ"
+  },
+  {
+   "gold": "J",
+   "pred": "F",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: F\n\nኣማራጺ"
+  },
+  {
+   "gold": "B",
+   "pred": "C",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: C\n\nኣብ መንእ"
+  },
+  {
+   "gold": "E",
+   "pred": "G",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "I",
+   "pred": "A",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "F",
+   "pred": "E",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: E\n\nምኽንያቱ"
+  },
+  {
+   "gold": "I",
+   "pred": "G",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "F",
+   "pred": "A",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣማራጺ"
+  },
+  {
+   "gold": "G",
+   "pred": "H",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "C",
+   "pred": "A",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "B",
+   "pred": "G",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: G\n\nእቲ ጋዜ"
+  },
+  {
+   "gold": "A",
+   "pred": "H",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "B",
+   "pred": "E",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: E\n\nሓምሻይ"
+  },
+  {
+   "gold": "G",
+   "pred": "F",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: F\n\nኣማራጺ"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: C\n\nኣማራጺ"
+  },
+  {
+   "gold": "B",
+   "pred": "J",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: J\n\nኣብ ባክ"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "D",
+   "pred": "C",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "A",
+   "pred": "F",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "J",
+   "pred": "A",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "G",
+   "pred": "E",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "B",
+   "pred": "F",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "E",
+   "pred": "A",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣማራጺ"
+  },
+  {
+   "gold": "G",
+   "pred": "A",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "I",
+   "pred": "E",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "C",
+   "pred": "H",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "B",
+   "pred": "J",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: E\n\nድምጺ ኣብ"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "A",
+   "pred": "I",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "H",
+   "pred": "F",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "B",
+   "pred": "G",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "I",
+   "pred": "G",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "I",
+   "pred": "H",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "C",
+   "pred": "F",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: F\n\nምክንያቱ"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "I",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "J",
+   "pred": "F",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "G",
+   "pred": "C",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: C\n\nሓደ ፌ"
+  },
+  {
+   "gold": "I",
+   "pred": "E",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "E",
+   "pred": "G",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "C",
+   "pred": "A",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "G",
+   "pred": "H",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: H\n\nኣብ ስል"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: E\n\nኣንፈት"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: D\n\nእቲ ወዲ"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "A",
+   "pred": "H",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "C",
+   "pred": "G",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "I",
+   "pred": "F",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: D\n\nኣብ ባክ"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "G",
+   "pred": "H",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "F",
+   "pred": "I",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "B",
+   "pred": "J",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "A",
+   "pred": "E",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: E\n\nኣማራጺ"
+  },
+  {
+   "gold": "C",
+   "pred": "A",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "D",
+   "pred": "A",
+   "cat": "history",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: D\n\nኦዲፕል"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: B\n\nውሳነ "
+  },
+  {
+   "gold": "H",
+   "pred": "E",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "H",
+   "pred": "I",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: G\n\nእቲ ሰብ"
+  },
+  {
+   "gold": "F",
+   "pred": "I",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "F",
+   "pred": "J",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "J",
+   "pred": "G",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "C",
+   "pred": "F",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "A",
+   "pred": "I",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "I",
+   "pred": "J",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "H",
+   "pred": "A",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "H",
+   "pred": "C",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "D",
+   "pred": "A",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣማራጺ"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: B\n\nኣብ ብል"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "C",
+   "pred": "A",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣማራጺ"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: E\n\nኣማራጺ"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: B\n\nሓደ ሰብ"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: B\n\nሊፒድ ኣብ"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "C",
+   "pred": "A",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣማራጺ"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: I\n\nእቲ ተኻ"
+  },
+  {
+   "gold": "I",
+   "pred": "H",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "F",
+   "pred": "B",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "I",
+   "pred": "F",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: F\n\nኣብ ቤት ፍ"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: B\n\nኣብ እዋ"
+  },
+  {
+   "gold": "F",
+   "pred": "H",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: H\n\nኦዞን ካ"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: D\n\nሰብ ክሮማ"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "F",
+   "pred": "D",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "J",
+   "pred": "H",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: B\n\nኣማራጺ"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: F\n\nቢትማፕ"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: B\n\nሓደ ሞኖ"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "D",
+   "pred": "E",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: B\n\nY ክሮሞ"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: B\n\nኣብ ሓ"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "I",
+   "pred": "C",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "C",
+   "pred": "H",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "E",
+   "pred": "H",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: H\n\nሓደ ተኸ"
+  },
+  {
+   "gold": "G",
+   "pred": "E",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "H",
+   "pred": "G",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: G\n\nካረንስ ሊ"
+  },
+  {
+   "gold": "C",
+   "pred": "J",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: D\n\nኦብጀክት"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "I",
+   "pred": "H",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "A",
+   "pred": "E",
+   "cat": "history",
+   "raw": "ቅኑዕ መልሲ: E\n\nኣብ ትሕ"
+  },
+  {
+   "gold": "H",
+   "pred": "A",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "H",
+   "pred": "I",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "J",
+   "pred": "C",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: C\n\nኣማራጺ"
+  },
+  {
+   "gold": "A",
+   "pred": "G",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "D",
+   "pred": "G",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "G",
+   "pred": "C",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: C\n\nሓደ ሸ"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: E\n\nኣማራጺ"
+  },
+  {
+   "gold": "F",
+   "pred": "C",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "C",
+   "pred": "A",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "B",
+   "pred": "I",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "H",
+   "pred": "A",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "D",
+   "pred": "C",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "B",
+   "pred": "C",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: C\n\nእቲ ማእ"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "C",
+   "pred": "J",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "D",
+   "pred": "G",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: G\n\nኣማራጺ"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣብ 1"
+  },
+  {
+   "gold": "D",
+   "pred": "A",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "B",
+   "pred": "C",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: H\n\nኣብ ምድ"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "D",
+   "pred": "C",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: C\n\nኣብ ኣን"
+  },
+  {
+   "gold": "A",
+   "pred": "C",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: C\n\nእቲ ሰብ"
+  },
+  {
+   "gold": "B",
+   "pred": "C",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "F",
+   "pred": "A",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "E",
+   "pred": "H",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "I",
+   "pred": "C",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "C",
+   "pred": "I",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "A",
+   "pred": "I",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: I\n\nኣማራጺ"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: B\n\nኣማራጺ"
+  },
+  {
+   "gold": "I",
+   "pred": "H",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: H\n\nሓደ ሰብ"
+  },
+  {
+   "gold": "J",
+   "pred": "A",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣብ ሓ"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "H",
+   "pred": "C",
+   "cat": "history",
+   "raw": "ቅኑዕ መልሲ: C\n\nኣማራጺ"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "E",
+   "pred": "C",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: I\n\nኣማራጺ"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "D",
+   "pred": "A",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "H",
+   "pred": "I",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "C",
+   "pred": "E",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: E\n\nኣማራጺ"
+  },
+  {
+   "gold": "G",
+   "pred": "H",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: H\n\nመስርሕ ና"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: C\n\nኣብ ሓ"
+  },
+  {
+   "gold": "G",
+   "pred": "E",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "E",
+   "pred": "H",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: D\n\nኣማራጺ"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "C",
+   "pred": "E",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "F",
+   "pred": "I",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "A",
+   "pred": "F",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "I",
+   "pred": "H",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "E",
+   "pred": "A",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "F",
+   "pred": "I",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "H",
+   "pred": "G",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "A",
+   "pred": "G",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: H\n\nኣማራጺ"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "E",
+   "pred": "H",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "D",
+   "pred": "E",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "E",
+   "pred": "H",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "D",
+   "pred": "A",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "C",
+   "pred": "I",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "H",
+   "pred": "I",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: I\n\nብሽክለ"
+  },
+  {
+   "gold": "B",
+   "pred": "I",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "D",
+   "pred": "G",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "D",
+   "pred": "I",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "D",
+   "pred": "A",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "B",
+   "pred": "C",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "C",
+   "pred": "F",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "E",
+   "pred": "G",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: G\n\nኣብ ዓን"
+  },
+  {
+   "gold": "I",
+   "pred": "G",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: G\n\nዶክተር ሃ"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "F",
+   "pred": "C",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "C",
+   "pred": "F",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "A",
+   "pred": "F",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: F\n\nኣማራጺ"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: H\n\nብራውን ኣብ"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: G\n\nኣማራጺ"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "B",
+   "pred": "H",
+   "cat": "history",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "H",
+   "pred": "I",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: I\n\nእቲ ናይ"
+  },
+  {
+   "gold": "B",
+   "pred": "J",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "E",
+   "pred": "A",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣማራጺ"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "J",
+   "pred": "E",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "J",
+   "pred": "A",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "D",
+   "pred": "H",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: H\n\nሓደ ቁል"
+  },
+  {
+   "gold": "D",
+   "pred": "H",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: H\n\nሓደ ሰብ"
+  },
+  {
+   "gold": "E",
+   "pred": "J",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "A",
+   "pred": "H",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "B",
+   "pred": "E",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "A",
+   "pred": "H",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "G",
+   "pred": "A",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: B\n\nኣብ ግጭ"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣማራጺ"
+  },
+  {
+   "gold": "G",
+   "pred": "H",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "I",
+   "pred": "J",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "F",
+   "pred": "C",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: C\n\nኣብ ምርም"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "A",
+   "pred": "F",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "E",
+   "pred": "F",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: F\n\nኣብ ሓ"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "C",
+   "pred": "I",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "D",
+   "pred": "G",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "D",
+   "pred": "C",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: E\n\nእቲ ናይታ"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "B",
+   "pred": "H",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "J",
+   "pred": "C",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: C\n\nኣብ ክል"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "I",
+   "pred": "F",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: F\n\nኣብ ሓ"
+  },
+  {
+   "gold": "H",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "A",
+   "pred": "H",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "A",
+   "pred": "B",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: B\n\nኣማራጺ"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "history",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "A",
+   "pred": "C",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "C",
+   "pred": "I",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: B\n\nኣብ ናይ"
+  },
+  {
+   "gold": "F",
+   "pred": "B",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "D",
+   "pred": "I",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "C",
+   "pred": "J",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: J\n\nሓደ መንእ"
+  },
+  {
+   "gold": "F",
+   "pred": "C",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "H",
+   "pred": "E",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: E\n\nኣማራጺ"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "J",
+   "pred": "G",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "C",
+   "pred": "H",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "D",
+   "pred": "A",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "F",
+   "pred": "A",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "A",
+   "pred": "G",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: I\n\nኒውሮ ት"
+  },
+  {
+   "gold": "H",
+   "pred": "A",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: A\n\nክፍሊ "
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "G",
+   "pred": "H",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "B",
+   "pred": "I",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "B",
+   "pred": "H",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: C\n\nካብዞም"
+  },
+  {
+   "gold": "E",
+   "pred": "H",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "B",
+   "pred": "H",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: B\n\nምዕባለ"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "E",
+   "pred": "I",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: I\n\nኣማራጺ"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "B",
+   "pred": "I",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "E",
+   "pred": "C",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: C\n\nኣማራጺ"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "B",
+   "pred": "C",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: C\n\nኣማራጺ"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "F",
+   "pred": "A",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣብ ካፒ"
+  },
+  {
+   "gold": "I",
+   "pred": "A",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣማራጺ"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: I\n\nኣብ ቋ"
+  },
+  {
+   "gold": "J",
+   "pred": "G",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "E",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "G",
+   "pred": "H",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: D\n\nኣንስተይ"
+  },
+  {
+   "gold": "E",
+   "pred": "H",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: E\n\nኣብ ኒ"
+  },
+  {
+   "gold": "G",
+   "pred": "E",
+   "cat": "history",
+   "raw": "ቅኑዕ መልሲ: E\n\nኣብ ካል"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "H",
+   "pred": "I",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "J",
+   "pred": "H",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "B",
+   "pred": "H",
+   "cat": "history",
+   "raw": "ቅኑዕ መልሲ: H\n\nቮልቴር"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "E",
+   "pred": "C",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "J",
+   "pred": "A",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "D",
+   "pred": "A",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣብ ሓ"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: D\n\nኣማራጺ"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "J",
+   "pred": "A",
+   "cat": "history",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "D",
+   "pred": "F",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: J\n\nኣማራጺ"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣማራጺ"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "G",
+   "pred": "I",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "I",
+   "pred": "A",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣብ ሓ"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "I",
+   "pred": "F",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "J",
+   "pred": "A",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "C",
+   "pred": "G",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "D",
+   "pred": "F",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "D",
+   "pred": "A",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "E",
+   "pred": "A",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣማራጺ"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣማራጺ"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: B\n\nኣማራጺ"
+  },
+  {
+   "gold": "H",
+   "pred": "G",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: G\n\nሓፈሻዊ"
+  },
+  {
+   "gold": "C",
+   "pred": "F",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: F\n\nሓደ ማስታ"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: C\n\nኣፖኢን"
+  },
+  {
+   "gold": "H",
+   "pred": "C",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: C\n\nእቲ ውዕ"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "C",
+   "pred": "G",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "C",
+   "pred": "I",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: G\n\nቫይታሚን"
+  },
+  {
+   "gold": "J",
+   "pred": "A",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣማራጺ"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "J",
+   "pred": "G",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "G",
+   "pred": "A",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "F",
+   "pred": "G",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "H",
+   "pred": "I",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: I\n\nሓደ ሰራ"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "F",
+   "pred": "A",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣብ 1"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "I",
+   "pred": "C",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "I",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: D\n\nኣማራጺ"
+  },
+  {
+   "gold": "J",
+   "pred": "I",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: I\n\nፕላነታት"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "B",
+   "pred": "H",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: H\n\n\"ግብሪ "
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "I",
+   "pred": "F",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "G",
+   "pred": "F",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "A",
+   "pred": "B",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: H\n\nሓረስታይ"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣማራጺ"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "C",
+   "pred": "G",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: G\n\nኣርካያን"
+  },
+  {
+   "gold": "F",
+   "pred": "H",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: H\n\nሓደ ሞያ"
+  },
+  {
+   "gold": "F",
+   "pred": "C",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: C\n\nኣማራጺ"
+  },
+  {
+   "gold": "H",
+   "pred": "C",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "B",
+   "pred": "E",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "F",
+   "pred": "A",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "J",
+   "pred": "A",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: H\n\nዶክተር "
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "D",
+   "pred": "A",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: D\n\nኣማራጺ"
+  },
+  {
+   "gold": "F",
+   "pred": "H",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "I",
+   "pred": "A",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "C",
+   "pred": "J",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: D\n\nኣማራጺ"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: D\n\nእቲ ጠበ"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "F",
+   "pred": "B",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: B\n\nምኽንያቱ"
+  },
+  {
+   "gold": "H",
+   "pred": "E",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "E",
+   "pred": "J",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: D\n\nኣማራጺ"
+  },
+  {
+   "gold": "A",
+   "pred": "F",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "F",
+   "pred": "G",
+   "cat": "history",
+   "raw": "ቅኑዕ መልሲ: G\n\nሓደ ሓ"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "J",
+   "pred": "E",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: E\n\nእቲ ተመ"
+  },
+  {
+   "gold": "J",
+   "pred": "I",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "F",
+   "pred": "H",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "D",
+   "pred": "F",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: F\n\nእቲ ተኻ"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: B\n\nሓደ መራ"
+  },
+  {
+   "gold": "E",
+   "pred": "F",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "G",
+   "pred": "A",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "C",
+   "pred": "G",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "J",
+   "pred": "A",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "G",
+   "pred": "F",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "F",
+   "pred": "I",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "H",
+   "pred": "J",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "D",
+   "pred": "A",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣብ ውሽ"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: J\n\nሓደ ሰኔ"
+  },
+  {
+   "gold": "G",
+   "pred": "C",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: D\n\nD እቲ መ"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "B",
+   "pred": "C",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "E",
+   "pred": "F",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: F\n\nሓላፍነት"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: D\n\nሓደ ግዝ"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: D\n\nኣማራጺ"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: I\n\nኣብ ሓ"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: B\n\nኣክሶን"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "D",
+   "pred": "G",
+   "cat": "history",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: G\n\nሞኖፖላት"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "E",
+   "pred": "J",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "A",
+   "pred": "C",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: C\n\nኣማራጺ"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: I\n\nሓደ ግዝ"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: G\n\nኦክስጅ"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "D",
+   "pred": "F",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "E",
+   "pred": "J",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: J\n\nሓለፍቲ"
+  },
+  {
+   "gold": "C",
+   "pred": "A",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "I",
+   "pred": "A",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: D\n\nሓጺር ግ"
+  },
+  {
+   "gold": "I",
+   "pred": "B",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: B\n\nኣማራጺ"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "E",
+   "pred": "C",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "A",
+   "pred": "I",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "C",
+   "pred": "G",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: G\n\nእቲ ፕሮፌ"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: B\n\nሓደ ሰብ"
+  },
+  {
+   "gold": "F",
+   "pred": "A",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "J",
+   "pred": "A",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "H",
+   "pred": "C",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "C",
+   "pred": "F",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: B\n\nሓደ ሓ"
+  },
+  {
+   "gold": "B",
+   "pred": "G",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: G\n\nኣማራጺ"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: J\n\nእቲ ገዚ"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣማራጺ"
+  },
+  {
+   "gold": "C",
+   "pred": "D",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "C",
+   "pred": "J",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: J\n\nሓደ ኣብ ነ"
+  },
+  {
+   "gold": "D",
+   "pred": "C",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: C\n\nኣማራጺ"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: D\n\nኣማራጺ"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "history",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "D",
+   "pred": "B",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "G",
+   "pred": "F",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: F\n\nምኽንያቱ"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: D\n\nምክንያቱ"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "A",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "G",
+   "pred": "B",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "A",
+   "pred": "C",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: C\n\nምኽንያቱ"
+  },
+  {
+   "gold": "A",
+   "pred": "G",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "I",
+   "pred": "D",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "I",
+   "pred": "F",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "H",
+   "pred": "C",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "G",
+   "pred": "D",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "B",
+   "pred": "F",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "H",
+   "pred": "E",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "G",
+   "pred": "E",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "C",
+   "pred": "A",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣማራጺ"
+  },
+  {
+   "gold": "C",
+   "pred": "A",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "A",
+   "pred": "C",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "B",
+   "pred": "H",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: H\n\nሓደ ሰበ"
+  },
+  {
+   "gold": "I",
+   "pred": "B",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "E",
+   "pred": "F",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: F\n\nእቲ ሰብ"
+  },
+  {
+   "gold": "J",
+   "pred": "D",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "A",
+   "pred": "B",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: B\n\nካንት ና"
+  },
+  {
+   "gold": "G",
+   "pred": "I",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: I\n\nኣብ ሕጊ"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: D\n\nኣህጉራዊ"
+  },
+  {
+   "gold": "B",
+   "pred": "G",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "G",
+   "pred": "E",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: A\n\nሓደ ተኸ"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "D",
+   "pred": "J",
+   "cat": "history",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "J",
+   "pred": "J",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: J\n\nኣማራጺ"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "A",
+   "pred": "E",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "E",
+   "pred": "F",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "C",
+   "pred": "J",
+   "cat": "history",
+   "raw": "ቅኑዕ መልሲ: J\n\nሮጀር "
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "I",
+   "pred": "I",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "F",
+   "pred": "I",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "F",
+   "pred": "H",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "I",
+   "pred": "J",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "A",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "G",
+   "pred": "C",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "G",
+   "pred": "F",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "H",
+   "pred": "D",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "computer science",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "J",
+   "pred": "H",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: H\n\nጆ ናይ "
+  },
+  {
+   "gold": "F",
+   "pred": "H",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: C\n\nኣማራጺ"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "E",
+   "pred": "A",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: A\n\nሓደ ሰብ"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "E",
+   "pred": "A",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "D",
+   "pred": "C",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: C\n\nእቲ ወዲ"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "B",
+   "pred": "D",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: D\n\nኣማራጺ"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "A",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "A",
+   "pred": "G",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "E",
+   "pred": "F",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: F\n\nዝተዓገ"
+  },
+  {
+   "gold": "J",
+   "pred": "B",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "J",
+   "pred": "I",
+   "cat": "history",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "D",
+   "pred": "I",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "D",
+   "pred": "C",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: C\n\nኣማራጺ"
+  },
+  {
+   "gold": "G",
+   "pred": "A",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "B",
+   "pred": "B",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "E",
+   "pred": "H",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "C",
+   "pred": "H",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "C",
+   "pred": "J",
+   "cat": "philosophy",
+   "raw": "ቅኑዕ መልሲ: J"
+  },
+  {
+   "gold": "J",
+   "pred": "A",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "C",
+   "pred": "A",
+   "cat": "law",
+   "raw": "ቅኑዕ መልሲ: A\n\nኣማራጺ"
+  },
+  {
+   "gold": "G",
+   "pred": "G",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "C",
+   "pred": "B",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: B"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: H\n\nኣማራጺ"
+  },
+  {
+   "gold": "E",
+   "pred": "C",
+   "cat": "other",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "E",
+   "pred": "H",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "I",
+   "pred": "F",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "A",
+   "pred": "C",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "D",
+   "pred": "G",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "A",
+   "pred": "A",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "A",
+   "pred": "G",
+   "cat": "economics",
+   "raw": "ቅኑዕ መልሲ: G"
+  },
+  {
+   "gold": "D",
+   "pred": "I",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "D",
+   "pred": "D",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "F",
+   "pred": "F",
+   "cat": "psychology",
+   "raw": "ቅኑዕ መልሲ: F"
+  },
+  {
+   "gold": "E",
+   "pred": "I",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: I\n\nሚቶኮንድ"
+  },
+  {
+   "gold": "E",
+   "pred": "A",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "C",
+   "pred": "C",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: C"
+  },
+  {
+   "gold": "J",
+   "pred": "H",
+   "cat": "business",
+   "raw": "ቅኑዕ መልሲ: H\n\nሓበሬታ"
+  },
+  {
+   "gold": "H",
+   "pred": "H",
+   "cat": "engineering",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "A",
+   "pred": "F",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: F\n\nኣብ ውሑ"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "biology",
+   "raw": "ቅኑዕ መልሲ: A\n\nጋላክቶ"
+  },
+  {
+   "gold": "B",
+   "pred": "A",
+   "cat": "math",
+   "raw": "ቅኑዕ መልሲ: A"
+  },
+  {
+   "gold": "E",
+   "pred": "D",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: D"
+  },
+  {
+   "gold": "E",
+   "pred": "I",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: I"
+  },
+  {
+   "gold": "G",
+   "pred": "E",
+   "cat": "health",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "C",
+   "pred": "E",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "C",
+   "pred": "H",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: H"
+  },
+  {
+   "gold": "E",
+   "pred": "E",
+   "cat": "physics",
+   "raw": "ቅኑዕ መልሲ: E"
+  },
+  {
+   "gold": "I",
+   "pred": "F",
+   "cat": "chemistry",
+   "raw": "ቅኑዕ መልሲ: F"
+  }
+ ]
+}
