@@ -5,6 +5,7 @@
 *.session-journal
 .env
 .env.*
+!.env.example
 *credentials*.json
 *service-account*.json
 *client_secret*.json
@@ -26,8 +27,9 @@ gemini_keys.txt
 *.pt
 *.tgz
 *.tar.gz
-models/
 checkpoints/
+# NOTE: models/ is deliberately NOT ignored. The Amharic detector
+# (a small .pkl) belongs there. Weight formats are excluded by extension above.
 
 # ---------------------------------------------------------------------------
 # Corpus text and instruction-tuning data. Released per source on Hugging Face.

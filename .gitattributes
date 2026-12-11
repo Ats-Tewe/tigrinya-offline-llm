@@ -1,0 +1,14 @@
+# Normalise line endings in the repository. Without this, a Windows checkout
+# writes CRLF into the .sh files, and bash on the training server then fails
+# with: $'\r': command not found
+* text=auto
+
+*.sh  text eol=lf
+*.py  text eol=lf
+
+*.pdf   binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.pkl   binary
+*.gguf  binary
